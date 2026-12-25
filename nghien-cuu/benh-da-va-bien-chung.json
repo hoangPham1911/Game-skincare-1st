@@ -1,0 +1,3128 @@
+[
+ {
+  "key": "acne-family",
+  "data": {
+   "conditions": [
+    {
+     "name": "Sợi bã nhờn",
+     "englishName": "Sebaceous filaments (normal skin)",
+     "difficulty": 3,
+     "looks": "Rất nhiều chấm nhỏ, phẳng, màu xám, nâu nhạt hoặc vàng nhạt. Rõ nhất ở mũi, trán, cằm và má. Không gồ lên, không đỏ, không đau. Đây là da bình thường, ai cũng có. Nguồn không nêu kích thước.",
+     "lookalikes": [
+      {
+       "condition": "Mụn đầu đen",
+       "howToTell": "Mụn đầu đen sẫm màu hơn, hơi gồ, giống hạt bụi nằm trong nốt và có nút bít. Sợi bã nhờn phẳng, nhạt màu, không có nút bít nên dầu vẫn chảy ra tự do."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Để yên, rửa mặt dịu nhẹ",
+       "kind": "leave_alone",
+       "note": "Không phải bệnh và không thể xoá hẳn. Rửa nước ấm với sữa rửa dịu nhẹ, tẩy trang mỗi tối, dùng sản phẩm không gây bít tắc."
+      },
+      {
+       "what": "Salicylic acid (sữa rửa hoặc lotion)",
+       "kind": "otc",
+       "note": "Làm tan da chết, giúp lỗ chân lông trông bớt rõ."
+      },
+      {
+       "what": "Retinoid bôi (ví dụ adapalene)",
+       "kind": "otc",
+       "note": "Giảm bít tắc. Có thể bong da hoặc đổi màu da; dùng cách ngày hoặc kèm dưỡng ẩm để giảm. Có nơi cần đơn. Tránh khi mang thai."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Nặn, ấn móng tay mạnh",
+       "result": "Ra sợi sáp nhỏ, một chút dầu hoặc không ra gì. Da bị kích ứng hoặc tổn thương. Sau đó lỗ chân lông đầy lại như cũ.",
+       "when": "Đầy lại trong vòng 30 ngày. Thời điểm da đỏ lên: nguồn không nêu."
+      },
+      {
+       "action": "Dán miếng lột mụn",
+       "result": "Có thể kéo sợi bã ra nhưng làm khô da và mở đường cho vi khuẩn vào.",
+       "when": "Bã đầy lại trong vòng 30 ngày. Thời điểm khô da: nguồn không nêu."
+      },
+      {
+       "action": "Rửa mặt quá nhiều, làm da khô quá mức",
+       "result": "Da khô, tuyến bã có thể tiết dầu nhiều hơn.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Bôi kem corticoid kéo dài lên mặt",
+       "result": "Da đang lành thành bệnh: đỏ vùng giữa mặt, nổi sẩn và mụn mủ, nóng rát, ngứa, dần có giãn mạch.",
+       "when": "Sau vài tuần bôi. Có thể bùng nặng khi ngừng."
+      }
+     ],
+     "course": [
+      {
+       "when": "Ngày nào cũng vậy nếu để yên",
+       "state": "Da bình thường, không tiến triển thành bệnh."
+      },
+      {
+       "when": "Trong vòng 30 ngày sau khi nặn",
+       "state": "Lỗ chân lông đầy lại như trước."
+      },
+      {
+       "when": "Khi dùng salicylic acid hoặc retinoid (nguồn không nêu số tuần)",
+       "state": "Chấm trông mờ hơn nhưng không mất hẳn."
+      }
+     ],
+     "patientNotes": [
+      "Hay tự nặn hoặc dùng miếng lột mụn.",
+      "Da dễ khô, dễ kích ứng: cần thận trọng với retinoid.",
+      "Đang mang thai hoặc định có thai: tránh retinoid bôi và salicylic acid nồng độ cao."
+     ],
+     "seeDoctor": [
+      "Đã chăm sóc da và dùng thuốc không kê đơn mà vẫn khó chịu về thẩm mỹ.",
+      "Có thêm mụn viêm nặng đi kèm."
+     ],
+     "sources": [
+      "https://my.clevelandclinic.org/health/body/24571-sebaceous-filaments",
+      "https://dermnetnz.org/topics/steroid-rosacea",
+      "https://dermnetnz.org/topics/acne-in-pregnancy"
+     ]
+    },
+    {
+     "name": "Mụn đầu đen (nhân mở)",
+     "englishName": "Blackheads (open comedones)",
+     "difficulty": 1,
+     "looks": "Nốt nhỏ hơi gồ, ở giữa có chấm đen hoặc nâu sẫm. Hay gặp ở trán và cằm. Màu đen là do sắc tố da ở bề mặt, không phải bụi bẩn. Nốt đơn thuần không đỏ, không có mủ.",
+     "lookalikes": [
+      {
+       "condition": "Sợi bã nhờn",
+       "howToTell": "Sợi bã phẳng, nhạt màu, dày đặc ở mũi, không có nút bít. Mụn đầu đen gồ, sẫm và có nút."
+      },
+      {
+       "condition": "Nhân mụn do nắng (người lớn tuổi)",
+       "howToTell": "Nằm ở má và cằm người lớn tuổi, được cho là do da hư hại vì nắng."
+      },
+      {
+       "condition": "Nhân mụn khổng lồ",
+       "howToTell": "Là một dạng nang có miệng mở rõ giống mụn đầu đen."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Salicylic acid, benzoyl peroxide, azelaic acid hoặc glycolic acid bôi",
+       "kind": "otc",
+       "note": "Bôi lớp mỏng cả vùng bị mụn, không chỉ chấm từng nốt. Một số thuốc có nơi cần đơn."
+      },
+      {
+       "what": "Retinoid bôi (adapalene, tretinoin)",
+       "kind": "prescription",
+       "note": "Ngăn bít tắc. Có nơi adapalene bán không cần đơn. Tránh khi mang thai."
+      },
+      {
+       "what": "Lấy nhân mụn do bác sĩ da liễu làm bằng dụng cụ vô khuẩn",
+       "kind": "procedure",
+       "note": "Thường làm khi cách khác không đủ. Mụn có thể mọc lại nên vẫn cần chăm sóc da."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Tự nặn bằng tay",
+       "result": "Nang lông có thể vỡ, chất bã bị đẩy sâu. Nốt không viêm thành nốt đỏ, đau hơn; có thể nhiễm khuẩn và để lại sẹo vĩnh viễn.",
+       "when": "Nguồn không nêu số giờ hoặc ngày"
+      },
+      {
+       "action": "Chà xát mạnh, cho rằng mụn đen là bụi",
+       "result": "Kích ứng da, vỡ nang lông, mụn nhiều hơn. Chấm đen không mất vì đó là sắc tố.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Chỉ dùng kháng sinh",
+       "result": "Có thể đỡ phần nào, nhưng kháng sinh thường dành cho mụn viêm. Dùng kháng sinh còn là yếu tố nguy cơ của viêm nang lông do nấm men Malassezia.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Bôi kem corticoid mạnh",
+       "result": "Đỏ giữa mặt, sẩn, mụn mủ, nóng rát, ngứa, dần có giãn mạch.",
+       "when": "Sau vài tuần bôi; có thể bùng nặng khi ngừng"
+      },
+      {
+       "action": "Bôi mỹ phẩm hoặc sáp tóc nhiều dầu",
+       "result": "Thêm nhiều nhân mụn, nhất là dọc chân tóc nếu do sản phẩm tóc.",
+       "when": "Nguồn không nêu"
+      }
+     ],
+     "course": [
+      {
+       "when": "Những tuần đầu",
+       "state": "Thay đổi chậm. Retinoid có thể làm da khô, bong nhẹ."
+      },
+      {
+       "when": "Sau 4–6 tuần dùng thuốc không kê đơn",
+       "state": "Nếu vẫn không có kết quả thì nên khám bác sĩ da liễu."
+      },
+      {
+       "when": "Vài tuần đến vài tháng",
+       "state": "Nhân mụn giảm dần."
+      },
+      {
+       "when": "Lâu dài, có khi nhiều năm",
+       "state": "Thường phải duy trì điều trị vì mụn dễ quay lại."
+      }
+     ],
+     "patientNotes": [
+      "Đang mang thai hoặc định có thai: tránh retinoid bôi và salicylic acid nồng độ cao. Benzoyl peroxide, azelaic acid thường được coi là dùng được.",
+      "Dùng sáp tóc hoặc mỹ phẩm nhiều dầu.",
+      "Hút thuốc lá.",
+      "Từng dị ứng với thành phần thuốc bôi mụn."
+     ],
+     "seeDoctor": [
+      "Không đỡ sau 4–6 tuần dùng thuốc không kê đơn.",
+      "Mụn chuyển thành sưng đau, có mủ hoặc để lại sẹo.",
+      "Mụn ảnh hưởng nhiều đến tâm lý."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/comedonal-acne",
+      "https://www.aad.org/public/diseases/acne/skin-care/popping",
+      "https://my.clevelandclinic.org/health/body/24571-sebaceous-filaments",
+      "https://www.nhs.uk/conditions/acne/treatment/",
+      "https://dermnetnz.org/topics/acne-in-pregnancy",
+      "https://dermnetnz.org/topics/steroid-rosacea"
+     ]
+    },
+    {
+     "name": "Mụn ẩn, mụn đầu trắng (nhân đóng)",
+     "englishName": "Closed comedones (whiteheads)",
+     "difficulty": 3,
+     "looks": "Nhiều nốt nhỏ cùng màu da, không có miệng mở, nhiều nhất ở trán và cằm. Da trông sần, không đỏ. Loại lớn hơn 2–3 mm gọi là nhân mụn lớn.",
+     "lookalikes": [
+      {
+       "condition": "Viêm nang lông do nấm men Malassezia",
+       "howToTell": "Nấm men gây các nốt giống hệt nhau, đỏ hoặc có mủ, ngứa và không có nhân mụn. Mụn ẩn thường không ngứa, cùng màu da."
+      },
+      {
+       "condition": "Hạt kê (milia)",
+       "howToTell": "Hạt kê thường là hạt tròn nhỏ, trắng đục, cứng, hay ở quanh mắt. (Kiến thức chung, chưa đối chiếu nguồn.)"
+      },
+      {
+       "condition": "Viêm da quanh miệng",
+       "howToTell": "Có nền đỏ, khô, bong vảy, nóng rát, chừa viền sát môi."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Retinoid bôi (adapalene, tretinoin)",
+       "kind": "prescription",
+       "note": "Bôi cả vùng, không chấm từng nốt. Tránh khi mang thai."
+      },
+      {
+       "what": "Salicylic acid, azelaic acid, glycolic acid hoặc benzoyl peroxide bôi",
+       "kind": "otc",
+       "note": "Cần kiên trì. Một số thuốc có nơi cần đơn."
+      },
+      {
+       "what": "Đổi sang mỹ phẩm không dầu, không gây bít tắc",
+       "kind": "leave_alone",
+       "note": "Bớt lớp kem dưỡng dày làm da quá ẩm."
+      },
+      {
+       "what": "Thủ thuật tại bác sĩ da liễu cho nhân mụn lì (lấy nhân, áp lạnh, đốt điện)",
+       "kind": "procedure",
+       "note": "Chỉ dành cho nhân mụn kéo dài, không đáp ứng thuốc bôi."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Nặn nốt không có miệng",
+       "result": "Khó ra nhân. Nang lông có thể vỡ bên dưới, nốt màu da thành nốt đỏ, đau; có thể nhiễm khuẩn, để lại sẹo.",
+       "when": "Nguồn không nêu số giờ hoặc ngày"
+      },
+      {
+       "action": "Lột da hoá học mạnh, chà xát hoặc laser không phù hợp",
+       "result": "Các tác động này có thể làm vỡ nang lông và sinh thêm nhân mụn.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Thoa thêm nhiều kem dưỡng vì tưởng da khô sần",
+       "result": "Da quá ẩm và bít hơn, thêm nhân mụn.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Bôi kem corticoid hoặc kem trộn có corticoid",
+       "result": "Sau đó da đỏ giữa mặt, nổi sẩn và mụn mủ, nóng rát, dần có giãn mạch.",
+       "when": "Sau vài tuần bôi; ngừng thuốc có thể bùng nặng"
+      },
+      {
+       "action": "Chấm thuốc vài ngày rồi bỏ vì không thấy đỡ",
+       "result": "Mụn ẩn còn nguyên vì thuốc cần vài tuần đến vài tháng.",
+       "when": "Vài tuần đến vài tháng"
+      }
+     ],
+     "course": [
+      {
+       "when": "Vài ngày đầu",
+       "state": "Hầu như chưa đổi. Da có thể khô nhẹ do thuốc."
+      },
+      {
+       "when": "4–6 tuần",
+       "state": "Mốc đánh giá: chưa có kết quả với thuốc không kê đơn thì nên đi khám."
+      },
+      {
+       "when": "Vài tuần đến vài tháng",
+       "state": "Da bớt sần, ít nốt mới."
+      },
+      {
+       "when": "Lâu dài",
+       "state": "Thường cần duy trì, có người phải dùng nhiều năm."
+      }
+     ],
+     "patientNotes": [
+      "Đang mang thai hoặc định có thai: tránh retinoid bôi và uống.",
+      "Vừa đổi kem dưỡng, kem nền hoặc sản phẩm tóc nhiều dầu.",
+      "Mụn nặng lên trước kỳ kinh hoặc khi trời ẩm.",
+      "Hút thuốc lá; ăn nhiều sữa hoặc đồ ngọt."
+     ],
+     "seeDoctor": [
+      "Không đỡ sau 4–6 tuần tự điều trị.",
+      "Nốt lớn, lì, hoặc bắt đầu viêm và để sẹo.",
+      "Không chắc là mụn: nốt ngứa, đỏ rát hoặc nằm sát mắt."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/comedonal-acne",
+      "https://www.aad.org/public/diseases/acne/skin-care/popping",
+      "https://dermnetnz.org/topics/malassezia-folliculitis",
+      "https://dermnetnz.org/topics/acne-in-pregnancy",
+      "https://dermnetnz.org/topics/steroid-rosacea"
+     ]
+    },
+    {
+     "name": "Mụn viêm: sẩn đỏ và mụn mủ",
+     "englishName": "Inflammatory acne: papules and pustules",
+     "difficulty": 2,
+     "looks": "Sẩn là nốt nhỏ, đỏ, chạm vào đau. Mụn mủ là nốt có đầu trắng hoặc vàng trên nền đỏ. Các nốt to nhỏ, mới cũ lẫn lộn và thường có nhân mụn xen kẽ. Có thể thấy vết đỏ hoặc thâm của mụn cũ. Trên da sẫm màu, đỏ khó thấy hơn còn thâm rõ hơn.",
+     "lookalikes": [
+      {
+       "condition": "Viêm nang lông do nấm men Malassezia",
+       "howToTell": "Các nốt giống hệt nhau, ngứa, không có nhân mụn, hay ở trán sát chân tóc."
+      },
+      {
+       "condition": "Trứng cá đỏ",
+       "howToTell": "Đỏ dai dẳng giữa mặt, hay bừng đỏ, có mạch máu nhỏ; thường gặp sau 30 tuổi."
+      },
+      {
+       "condition": "Viêm da quanh miệng",
+       "howToTell": "Nốt rất nhỏ, thường dưới 2 mm, mọc thành cụm quanh miệng, mũi, mắt; chừa viền sát môi; da khô bong vảy và rát."
+      },
+      {
+       "condition": "Mụn do corticoid",
+       "howToTell": "Có tiền sử bôi, uống hoặc tiêm corticoid. Xem ghi chú trên bàn."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Benzoyl peroxide bôi",
+       "kind": "otc",
+       "note": "Có thể gây khô, kích ứng. Thường được coi là dùng được khi mang thai."
+      },
+      {
+       "what": "Retinoid bôi (adapalene, tretinoin)",
+       "kind": "prescription",
+       "note": "Giảm viêm và bít tắc. Tránh khi mang thai."
+      },
+      {
+       "what": "Kháng sinh bôi hoặc uống (clindamycin, doxycycline, lymecycline)",
+       "kind": "prescription",
+       "note": "Dùng cho mụn vừa trở lên, theo đơn. Nhóm tetracycline không dùng khi mang thai."
+      },
+      {
+       "what": "Thuốc nội tiết, như viên tránh thai phối hợp",
+       "kind": "prescription",
+       "note": "Cho một số phụ nữ có mụn vừa, theo bác sĩ."
+      },
+      {
+       "what": "Không nặn, chườm lạnh nốt đau",
+       "kind": "leave_alone",
+       "note": "Giảm đau và viêm."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Nặn mụn mủ",
+       "result": "Mủ ra một phần, phần còn lại có thể bị đẩy sâu. Nốt viêm và đau hơn; có thể nhiễm khuẩn, để sẹo vĩnh viễn hoặc vết thâm.",
+       "when": "Nguồn không nêu số giờ hoặc ngày. Thâm có thể còn rất lâu sau khi mụn hết."
+      },
+      {
+       "action": "Bôi kem corticoid vì thấy đỏ",
+       "result": "Sau đó đỏ lan giữa mặt, nổi sẩn và mụn mủ, nóng rát, ngứa, dần có giãn mạch.",
+       "when": "Sau vài tuần bôi. Ngừng thuốc có thể bùng nặng; phần giãn mạch có thể tồn tại lâu."
+      },
+      {
+       "action": "Chà xát, rửa quá mạnh",
+       "result": "Da kích ứng, mụn nặng hơn.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Uống kháng sinh kéo dài, không theo dõi",
+       "result": "Có thể tạo điều kiện cho nấm men phát triển, nổi thêm nhiều nốt đều nhau và ngứa, dễ tưởng là mụn nặng lên.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Dùng isotretinoin cùng nhóm tetracycline",
+       "result": "Tăng nguy cơ nhức đầu và nhìn mờ. Cần ngừng và đi khám ngay.",
+       "when": "Nguồn không nêu"
+      }
+     ],
+     "course": [
+      {
+       "when": "Dưới 2 tuần",
+       "state": "Phần lớn từng nốt nhỏ tự lặn trong khoảng này, có thể còn vết đỏ hoặc thâm."
+      },
+      {
+       "when": "4–6 tuần",
+       "state": "Mốc đánh giá thuốc không kê đơn. Không thấy kết quả thì nên khám da liễu."
+      },
+      {
+       "when": "Vài tháng",
+       "state": "Sẩn sâu có thể kéo dài đến mức này."
+      },
+      {
+       "when": "Rất lâu sau khi hết mụn (nguồn không nêu số tháng)",
+       "state": "Vết thâm mờ dần, lâu hơn ở da sẫm màu."
+      }
+     ],
+     "patientNotes": [
+      "Mang thai: tránh retinoid bôi, isotretinoin, doxycycline, minocycline, lymecycline. Lựa chọn thường được chấp nhận: benzoyl peroxide, azelaic acid, erythromycin.",
+      "Dị ứng kháng sinh: ghi rõ tên nhóm thuốc.",
+      "Đang dùng corticoid bôi, uống hoặc tiêm.",
+      "Da sẫm màu hoặc từng bị sẹo lồi: nặn dễ để lại thâm hoặc sẹo lồi, nhất là viền hàm.",
+      "Đang uống isotretinoin: không thêm nhóm tetracycline."
+     ],
+     "seeDoctor": [
+      "Mụn sâu, đau hoặc để sẹo.",
+      "Có dấu hiệu nhiễm khuẩn.",
+      "Tự điều trị 4–6 tuần không đỡ.",
+      "Mụn ảnh hưởng đến tâm lý."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/acne-vulgaris",
+      "https://www.nhs.uk/conditions/acne/treatment/",
+      "https://www.aad.org/public/diseases/acne/skin-care/popping",
+      "https://dermnetnz.org/topics/steroid-rosacea",
+      "https://dermnetnz.org/topics/malassezia-folliculitis",
+      "https://dermnetnz.org/topics/isotretinoin",
+      "https://dermnetnz.org/topics/acne-in-pregnancy"
+     ]
+    },
+    {
+     "name": "Mụn bọc, mụn nang (trứng cá nốt nang)",
+     "englishName": "Nodulocystic acne (deep nodules and cysts)",
+     "difficulty": 2,
+     "looks": "Cục to, đỏ, đau, nằm sâu dưới da; có cục chắc, có cục mềm lùng nhùng như có dịch. Một hoặc nhiều cục ở mặt, cổ, ngực, lưng. Thường kèm sẹo lõm hoặc sẹo lồi cũ. Thể rất nặng có ổ mủ thông nhau, rỉ dịch và có mùi. Nguồn đã đọc không nêu kích thước.",
+     "lookalikes": [
+      {
+       "condition": "Mụn viêm thường",
+       "howToTell": "Sẩn và mụn mủ nhỏ, nông, mỗi nốt thường dưới 2 tuần. Cục sâu đau và có thể kéo dài nhiều tháng."
+      },
+      {
+       "condition": "Trứng cá bùng phát cấp tính (acne fulminans)",
+       "howToTell": "Rất nặng, xuất hiện đột ngột, có loét và người bệnh sốt, mệt. (Dấu hiệu này là kiến thức chung, chưa đối chiếu nguồn.) Cần đi khám ngay."
+      },
+      {
+       "condition": "Nhọt, áp xe hoặc nang bã bị viêm",
+       "howToTell": "Thường chỉ một cục, không có nhân mụn xung quanh. (Kiến thức chung, chưa đối chiếu nguồn.)"
+      }
+     ],
+     "helps": [
+      {
+       "what": "Khám bác sĩ da liễu sớm",
+       "kind": "refer",
+       "note": "Điều trị sớm để hạn chế sẹo. Thuốc bôi đơn thuần thường không đủ."
+      },
+      {
+       "what": "Isotretinoin uống",
+       "kind": "prescription",
+       "note": "Lựa chọn chính, ít nhất 5 tháng. Gây quái thai: tuyệt đối không dùng khi mang thai, tránh thai trong lúc dùng và 4 tuần sau khi ngừng."
+      },
+      {
+       "what": "Bác sĩ tiêm corticoid vào một cục đau",
+       "kind": "procedure",
+       "note": "Phần lớn cục xẹp trong 48–72 giờ. Chỉ cho vài cục, không dùng cho cả mặt. Quá liều có thể gây lõm da."
+      },
+      {
+       "what": "Bác sĩ rạch dẫn lưu vô khuẩn",
+       "kind": "procedure",
+       "note": "Cho nang lớn, đau, khi đúng thời điểm."
+      },
+      {
+       "what": "Chườm lạnh, không nặn",
+       "kind": "leave_alone",
+       "note": "Giảm đau trong lúc chờ khám."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Nặn mạnh hoặc chọc cục sâu",
+       "result": "Khó ra gì vì nằm sâu. Chất viêm bị đẩy sâu hơn, sưng đỏ và đau hơn; có thể nhiễm khuẩn, để sẹo lõm hoặc sẹo lồi vĩnh viễn.",
+       "when": "Nguồn không nêu số giờ hoặc ngày"
+      },
+      {
+       "action": "Tiêm corticoid quá nhiều vào mặt",
+       "result": "Cục xẹp nhanh nhưng sau đó da lõm, có mảng trắng hoặc nâu, có thể thấy mạch máu nhỏ.",
+       "when": "Xẹp sau 48–72 giờ. Lõm xuất hiện vài tuần sau và có thể vĩnh viễn."
+      },
+      {
+       "action": "Tiêm corticoid vào chỗ đang nhiễm khuẩn hoặc mụn rộp herpes",
+       "result": "Đây là chống chỉ định. Vết thương chậm lành, có thể có ổ áp xe.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Tiêm corticoid cho người dị ứng triamcinolone hoặc benzyl alcohol",
+       "result": "Rất hiếm: nổi mề đay tại chỗ hoặc toàn thân, nặng thì sốc phản vệ. Benzyl alcohol có thể gây viêm da tiếp xúc tại chỗ tiêm.",
+       "when": "Nguồn không nêu thời gian"
+      },
+      {
+       "action": "Mài da hoặc laser bóc tách khi đang uống isotretinoin",
+       "result": "Da đang khô và mỏng manh; nguồn khuyên tránh các thủ thuật này.",
+       "when": "Tránh trong lúc dùng và 6 tháng sau khi ngừng"
+      },
+      {
+       "action": "Chỉ bôi thuốc ngoài da rồi chờ",
+       "result": "Thường không hiệu quả, cục tiếp tục viêm và để sẹo.",
+       "when": "Cục sâu có thể kéo dài nhiều tháng"
+      }
+     ],
+     "course": [
+      {
+       "when": "48–72 giờ sau khi bác sĩ tiêm corticoid",
+       "state": "Phần lớn cục được tiêm xẹp xuống, bớt đau."
+      },
+      {
+       "when": "Giai đoạn đầu uống isotretinoin (nguồn không nêu số ngày)",
+       "state": "Mụn có thể bùng lên trước khi đỡ. Môi khô nứt, da khô, dễ tổn thương."
+      },
+      {
+       "when": "Ít nhất 5 tháng",
+       "state": "Hoàn thành một đợt isotretinoin. Mụn sạch dần, có người cần thêm đợt."
+      },
+      {
+       "when": "Sau khi hết viêm",
+       "state": "Cục và nang thường để lại sẹo lõm, sẹo phì đại hoặc sẹo lồi."
+      },
+      {
+       "when": "Vài tháng đến vài năm sau khi ngừng thuốc",
+       "state": "Mụn có thể tái phát. Ít nhất một nửa số người đáp ứng lâu dài sau một đợt đủ."
+      }
+     ],
+     "patientNotes": [
+      "Có thai hoặc có thể có thai: không isotretinoin, không retinoid bôi, không nhóm tetracycline.",
+      "Đang dùng doxycycline, minocycline hoặc lymecycline: không uống cùng isotretinoin.",
+      "Đang uống warfarin: isotretinoin cần theo dõi đông máu chặt.",
+      "Đang uống vitamin A liều cao: tác dụng phụ cộng dồn với isotretinoin.",
+      "Dị ứng triamcinolone hoặc benzyl alcohol.",
+      "Tiền sử sẹo lồi.",
+      "Đang dùng steroid đồng hoá hoặc whey tập gym: yếu tố làm mụn nặng.",
+      "Dị ứng đậu nành hoặc đậu phộng: isotretinoin có dầu đậu nành tinh chế. Một nghiên cứu 60 người nhạy cảm đậu phộng không thấy ai phản ứng, nhưng vẫn nên báo bác sĩ."
+     ],
+     "seeDoctor": [
+      "Có cục sâu, đau hoặc bắt đầu để sẹo: nên khám sớm, không tự chữa.",
+      "Có ổ mủ thông nhau, rỉ dịch, có mùi.",
+      "Đang uống isotretinoin mà nhức đầu, nhìn mờ hoặc có thai: liên hệ bác sĩ ngay.",
+      "Mụn nặng kèm sốt, mệt, đau khớp: khám khẩn."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/nodulocystic-acne",
+      "https://www.aad.org/public/diseases/acne/skin-care/popping",
+      "https://dermnetnz.org/topics/isotretinoin",
+      "https://dermnetnz.org/topics/intralesional-steroid-injection",
+      "https://dermnetnz.org/topics/acne-vulgaris",
+      "https://dermnetnz.org/topics/acne-in-pregnancy"
+     ]
+    },
+    {
+     "name": "Viêm nang lông do nấm men Malassezia (hay gọi là mụn nấm)",
+     "englishName": "Malassezia (Pityrosporum) folliculitis",
+     "difficulty": 5,
+     "looks": "Nhiều sẩn đỏ và mụn mủ nhỏ, giống hệt nhau, mọc theo nang lông. Trên mặt hay ở trán, sát chân tóc và cằm. Thường kèm nốt ở lưng trên và ngực. Không có mụn đầu đen hay đầu trắng. Người bệnh kêu ngứa. Soi đèn Wood có ánh vàng xanh. Nguồn không nêu kích thước.",
+     "lookalikes": [
+      {
+       "condition": "Mụn trứng cá",
+       "howToTell": "Mụn trứng cá có nhân mụn, nốt to nhỏ khác nhau, thường không ngứa."
+      },
+      {
+       "condition": "Mụn do corticoid",
+       "howToTell": "Rất giống nhau. Xem tiền sử dùng corticoid; cần soi tìm nấm để phân biệt."
+      },
+      {
+       "condition": "Viêm nang lông do vi khuẩn",
+       "howToTell": "Khó phân biệt bằng mắt. Soi mẫu da thấy nhiều nấm men thì nghiêng về Malassezia."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Soi mẫu da (KOH) để tìm nấm men",
+       "kind": "procedure",
+       "note": "Xác nhận trước khi điều trị vì mắt thường dễ nhầm."
+      },
+      {
+       "what": "Thuốc chống nấm bôi hoặc dầu gội (ketoconazole, selenium sulfide, econazole)",
+       "kind": "otc",
+       "note": "Đỡ trong phần lớn trường hợp nhưng có thể lâu hơn thuốc uống. Một số dạng cần đơn."
+      },
+      {
+       "what": "Thuốc chống nấm uống (fluconazole, itraconazole)",
+       "kind": "prescription",
+       "note": "Cần bác sĩ kê, xem kỹ thuốc đang dùng và tình trạng thai."
+      },
+      {
+       "what": "Giảm yếu tố thuận lợi",
+       "kind": "leave_alone",
+       "note": "Bớt kem dưỡng và chống nắng dày, bít; giảm ẩm, mồ hôi; xem lại kháng sinh và corticoid với bác sĩ."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Dùng kháng sinh vì tưởng là mụn mủ",
+       "result": "Không đỡ và có thể lan thêm, vì kháng sinh làm mất cân bằng hệ vi sinh trên da, giúp nấm men phát triển.",
+       "when": "Nguồn không nêu số ngày"
+      },
+      {
+       "action": "Bôi hoặc uống corticoid vì thấy ngứa",
+       "result": "Corticoid là yếu tố nguy cơ, nấm men dễ phát triển hơn. Bôi lâu trên mặt còn gây đỏ, sẩn mủ, giãn mạch.",
+       "when": "Đỏ mặt do corticoid: sau vài tuần. Thời gian nấm nặng lên: nguồn không nêu."
+      },
+      {
+       "action": "Thoa kem dưỡng dày hoặc dầu",
+       "result": "Làm bít da, tạo điều kiện cho nấm men, thêm nhiều nốt đều nhau.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Nặn từng nốt",
+       "result": "Không giải quyết được nấm; da có thể đau, nhiễm khuẩn và để sẹo.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Chỉ dùng thuốc trị mụn thông thường",
+       "result": "Bệnh kéo dài vì sai chẩn đoán. Trong một nhóm 110 người bệnh, 75% từng được chữa như mụn mà không khỏi.",
+       "when": "Nguồn không nêu"
+      }
+     ],
+     "course": [
+      {
+       "when": "Khoảng 14 ngày (14 ± 4 ngày) với itraconazole uống",
+       "state": "Sẩn xẹp xuống, theo một nghiên cứu nhỏ."
+      },
+      {
+       "when": "Khoảng 27 ngày (27 ± 16 ngày) với ketoconazole bôi",
+       "state": "Sẩn xẹp xuống, theo cùng nghiên cứu."
+      },
+      {
+       "when": "3–4 tháng sau khi ngừng thuốc",
+       "state": "Một nhóm bệnh ghi nhận tái phát trong khoảng này."
+      },
+      {
+       "when": "Lâu dài",
+       "state": "Hay tái phát, có thể cần bôi duy trì hằng tuần."
+      }
+     ],
+     "patientNotes": [
+      "Vừa uống hoặc đang uống kháng sinh trị mụn.",
+      "Đang dùng corticoid hoặc thuốc ức chế miễn dịch, hoặc có HIV.",
+      "Ra nhiều mồ hôi, sống nơi nóng ẩm.",
+      "Dùng kem dưỡng hoặc chống nắng dày.",
+      "Mang thai, bệnh gan hoặc đang uống nhiều thuốc: phải hỏi bác sĩ trước khi uống thuốc chống nấm."
+     ],
+     "seeDoctor": [
+      "Mụn ngứa, đều nhau, không đỡ khi chữa như mụn thường.",
+      "Tái phát nhiều lần.",
+      "Có suy giảm miễn dịch.",
+      "Cần thuốc chống nấm uống."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/malassezia-folliculitis",
+      "https://dermnetnz.org/topics/steroid-rosacea",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3970831/ (chỉ đọc tóm tắt kết quả tìm kiếm)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9750048/ (chỉ đọc tóm tắt kết quả tìm kiếm)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12471122/ (chỉ đọc tóm tắt kết quả tìm kiếm)"
+     ]
+    },
+    {
+     "name": "Trứng cá đỏ",
+     "englishName": "Rosacea",
+     "difficulty": 4,
+     "looks": "Đỏ dai dẳng vùng giữa mặt: má, mũi, trán, cằm, có lúc bừng đỏ hơn. Có mạch máu nhỏ li ti, sẩn hồng đỏ và mụn mủ nhỏ. Lâu năm có thể dày da, mũi to sần. Mắt có thể đỏ, khô, viêm bờ mi. Trên da nâu hoặc đen, đỏ khó thấy hơn. Thường bắt đầu từ 30 đến 60 tuổi.",
+     "lookalikes": [
+      {
+       "condition": "Mụn trứng cá",
+       "howToTell": "Mụn trứng cá có nhân đầu đen, đầu trắng. Trứng cá đỏ nổi bật là nền đỏ, cơn bừng đỏ và giãn mạch."
+      },
+      {
+       "condition": "Đỏ mặt do corticoid",
+       "howToTell": "Rất giống, nhưng có tiền sử bôi corticoid lên mặt vài tuần trở lên."
+      },
+      {
+       "condition": "Viêm da quanh miệng",
+       "howToTell": "Người bệnh thường trẻ hơn; nốt rất nhỏ quanh miệng, mũi, mắt, chừa viền môi."
+      },
+      {
+       "condition": "Viêm da tiết bã",
+       "howToTell": "Có thêm vảy ở da đầu, viền chân tóc và trước ngực."
+      },
+      {
+       "condition": "Lupus ban đỏ",
+       "howToTell": "Cũng gây đỏ hai má. Nghi ngờ thì cần bác sĩ khám và xét nghiệm, không tự đoán bằng mắt."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Chống nắng vật lý SPF 30 trở lên, rửa mặt dịu nhẹ, dưỡng ẩm thường xuyên",
+       "kind": "otc",
+       "note": "Nền tảng hằng ngày. Tránh tẩy tế bào chết và sản phẩm có cồn."
+      },
+      {
+       "what": "Tránh yếu tố làm bừng đỏ",
+       "kind": "leave_alone",
+       "note": "Nắng, nóng, lạnh, rượu, đồ cay, đồ uống nóng, căng thẳng. Ghi nhật ký để tìm yếu tố của riêng mình."
+      },
+      {
+       "what": "Thuốc bôi: ivermectin, metronidazole hoặc azelaic acid",
+       "kind": "prescription",
+       "note": "Cho sẩn và mụn mủ."
+      },
+      {
+       "what": "Kháng sinh uống như doxycycline",
+       "kind": "prescription",
+       "note": "Đợt 6–16 tuần theo bác sĩ. Không dùng nhóm này khi mang thai."
+      },
+      {
+       "what": "Laser mạch máu hoặc ánh sáng xung cường độ cao",
+       "kind": "procedure",
+       "note": "Cho giãn mạch và đỏ dai dẳng, do bác sĩ làm."
+      },
+      {
+       "what": "Khám mắt khi có triệu chứng mắt",
+       "kind": "refer",
+       "note": "Hơn một nửa số người bệnh có biểu hiện ở mắt."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Bôi kem corticoid cho bớt đỏ",
+       "result": "Làm bệnh nặng hơn: đỏ, nóng rát, thêm sẩn, mụn mủ và giãn mạch.",
+       "when": "Đỏ mặt do corticoid xuất hiện sau vài tuần bôi; ngừng thuốc có thể bùng rất nặng. Giãn mạch có thể còn lâu."
+      },
+      {
+       "action": "Tẩy tế bào chết, chà xát, dùng sản phẩm có cồn",
+       "result": "Châm chích, nóng rát, đỏ và khô hơn.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Xông hơi hoặc đắp nóng để đẩy mụn",
+       "result": "Nhiệt làm mặt bừng đỏ, nóng.",
+       "when": "Mỗi cơn bừng đỏ thường kéo dài vài phút"
+      },
+      {
+       "action": "Dùng thuốc co mạch bôi (brimonidine, oxymetazoline) liên tục",
+       "result": "Bớt đỏ tạm thời nhưng có thể đỏ bừng ngược lại.",
+       "when": "Nguồn không nêu số giờ"
+      },
+      {
+       "action": "Nặn mụn",
+       "result": "Không giải quyết được nền đỏ; có thể viêm thêm, nhiễm khuẩn và để sẹo như khi nặn mụn thường.",
+       "when": "Nguồn không nêu"
+      }
+     ],
+     "course": [
+      {
+       "when": "Vài phút mỗi lần",
+       "state": "Cơn bừng đỏ đến rồi đi, nhất là giai đoạn đầu."
+      },
+      {
+       "when": "6–16 tuần",
+       "state": "Khoảng thời gian thường dùng kháng sinh uống để giảm sẩn và mụn mủ."
+      },
+      {
+       "when": "Nhiều tháng, nhiều năm",
+       "state": "Bệnh mạn tính, lúc đỡ lúc bùng. Không khỏi hẳn nhưng kiểm soát được."
+      },
+      {
+       "when": "Sau nhiều năm nếu không kiểm soát",
+       "state": "Da mũi có thể dày lên, sần sùi."
+      }
+     ],
+     "patientNotes": [
+      "Từng bôi corticoid hoặc kem trộn lên mặt.",
+      "Mang thai: tránh doxycycline và isotretinoin.",
+      "Mắt cộm, đỏ, sợ ánh sáng.",
+      "Uống rượu, ăn cay, làm việc ngoài nắng hoặc cạnh lò nóng.",
+      "Đang dùng thuốc giãn mạch: có thể làm bừng đỏ.",
+      "Da rất nhạy cảm, rát cả khi rửa bằng nước."
+     ],
+     "seeDoctor": [
+      "Đỏ mặt dai dẳng hoặc có sẩn, mụn mủ tái đi tái lại.",
+      "Đau mắt, nhìn mờ, sợ ánh sáng, mắt đỏ hoặc cộm: khám khẩn vì có thể viêm giác mạc.",
+      "Da mũi dày lên.",
+      "Đỏ hai má kèm đau khớp hoặc mệt mỏi: cần loại trừ lupus."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/rosacea",
+      "https://www.nhs.uk/conditions/rosacea/",
+      "https://dermnetnz.org/topics/steroid-rosacea",
+      "https://dermnetnz.org/topics/periorificial-dermatitis",
+      "https://dermnetnz.org/topics/acne-in-pregnancy"
+     ]
+    },
+    {
+     "name": "Viêm da quanh miệng",
+     "englishName": "Perioral (periorificial) dermatitis",
+     "difficulty": 5,
+     "looks": "Cụm sẩn rất nhỏ, thường dưới 2 mm, màu da đến đỏ, có thể lẫn mụn nước hoặc mụn mủ nhỏ, trên nền đỏ. Da quanh đó khô, bong vảy. Nằm quanh miệng, có thể quanh mũi và mắt. Dấu hiệu quan trọng: chừa một viền da lành sát môi. Rát, căng, có thể ngứa, ít đau. Người lớn hay gặp ở tuổi 20–45.",
+     "lookalikes": [
+      {
+       "condition": "Mụn trứng cá",
+       "howToTell": "Mụn trứng cá có nhân mụn, có thể có cục sâu; không chừa viền môi và không bong vảy thành mảng."
+      },
+      {
+       "condition": "Trứng cá đỏ",
+       "howToTell": "Thường ở người lớn tuổi hơn, đỏ giữa mặt, có cơn bừng đỏ và giãn mạch."
+      },
+      {
+       "condition": "Viêm da tiếp xúc",
+       "howToTell": "Thường ngứa nhiều hơn và có tiếp xúc với sản phẩm mới."
+      },
+      {
+       "condition": "Viêm da do liếm môi",
+       "howToTell": "Đỏ, khô sát ngay viền môi. Viêm da quanh miệng thường chừa vùng này."
+      },
+      {
+       "condition": "Viêm da tiết bã",
+       "howToTell": "Có vảy ở da đầu, viền chân tóc, trước ngực."
+      },
+      {
+       "condition": "Chốc",
+       "howToTell": "Thường có vảy tiết màu vàng mật. (Dấu hiệu này là kiến thức chung, chưa đối chiếu nguồn.)"
+      }
+     ],
+     "helps": [
+      {
+       "what": "Ngừng mỹ phẩm và kem bôi mặt, chỉ rửa nước ấm",
+       "kind": "leave_alone",
+       "note": "Bước quan trọng nhất. Tránh sản phẩm dày, bít. Sau khi đỡ mới dùng lại sữa rửa không xà phòng."
+      },
+      {
+       "what": "Ngừng corticoid bôi mặt",
+       "kind": "refer",
+       "note": "Nếu đã bôi loại mạnh lâu ngày, nên hỏi bác sĩ để giảm dần trong nhiều tuần. Bùng lên cũng không bôi lại."
+      },
+      {
+       "what": "Thuốc bôi metronidazole, erythromycin hoặc pimecrolimus",
+       "kind": "prescription",
+       "note": "Pimecrolimus dùng tối đa 4 tuần."
+      },
+      {
+       "what": "Kháng sinh uống nhóm tetracycline",
+       "kind": "prescription",
+       "note": "Thường đáp ứng nhanh. Người mang thai dùng erythromycin theo bác sĩ."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Bôi kem corticoid vì thấy đỏ, bong vảy",
+       "result": "Che mờ tổn thương nên tưởng đỡ, nhưng làm bệnh kéo dài. Bôi lâu có thể thành đỏ mặt do corticoid với sẩn, mụn mủ và giãn mạch.",
+       "when": "Đỏ mặt do corticoid: sau vài tuần. Thời gian tưởng đỡ ban đầu: nguồn không nêu."
+      },
+      {
+       "action": "Ngừng đột ngột corticoid mạnh, rồi bôi lại khi bùng lên",
+       "result": "Ngừng đột ngột có thể làm da bùng lên dữ dội. Bôi lại sẽ rơi vào vòng lặp phụ thuộc thuốc.",
+       "when": "Nguồn không nêu số ngày. Khuyến nghị giảm dần trong nhiều tuần."
+      },
+      {
+       "action": "Thoa thêm kem dưỡng dày, kem nền để che",
+       "result": "Bít da, hàng rào da kém hơn, nốt lan và kéo dài.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Dùng thuốc trị mụn mạnh, tẩy da chết hoặc chấm kem đánh răng",
+       "result": "Da vốn đã tổn thương nên dễ rát, đỏ, bong thêm. Kem đánh răng được nêu là chất có thể gây dị ứng hoặc kích ứng.",
+       "when": "Nguồn không nêu"
+      },
+      {
+       "action": "Ngừng điều trị quá sớm khi vừa đỡ",
+       "result": "Dễ tái phát.",
+       "when": "Đợt điều trị thường cần 4–8 tuần"
+      }
+     ],
+     "course": [
+      {
+       "when": "Thời gian đầu sau khi ngừng corticoid (nguồn không nêu số ngày)",
+       "state": "Có thể đỏ và nổi nốt nhiều hơn trước khi đỡ."
+      },
+      {
+       "when": "4–8 tuần",
+       "state": "Đợt điều trị thông thường, nốt và đỏ giảm dần. Có người cần lâu hơn."
+      },
+      {
+       "when": "Sau khi khỏi",
+       "state": "Thường không để sẹo. Thể nặng có u hạt (thể lupoid) có thể để sẹo vĩnh viễn."
+      },
+      {
+       "when": "Vài tháng đến vài năm nếu không điều trị",
+       "state": "Lúc nặng lúc nhẹ, kéo dài, cuối cùng thường tự hết."
+      },
+      {
+       "when": "Về sau",
+       "state": "Có thể tái phát và chữa lại theo cách cũ."
+      }
+     ],
+     "patientNotes": [
+      "Đang bôi corticoid lên mặt, hoặc dùng thuốc xịt mũi, thuốc hít có corticoid.",
+      "Thuốc hít hoặc uống corticoid đang cần cho bệnh khác, như hen: không tự ý ngừng; súc miệng, rửa mặt sau khi dùng.",
+      "Mang thai: dùng erythromycin thay nhóm tetracycline.",
+      "Vừa đổi kem đánh răng, mỹ phẩm hoặc kem chống nắng.",
+      "Đang uống thuốc tránh thai, hoặc bệnh nặng lên trước kỳ kinh.",
+      "Dị ứng erythromycin hoặc nhóm tetracycline."
+     ],
+     "seeDoctor": [
+      "Nốt quanh miệng, mũi, mắt không đỡ sau khi ngừng mỹ phẩm và corticoid.",
+      "Đã bôi corticoid lên mặt nhiều tuần và da bùng lên khi ngừng.",
+      "Nốt to, màu nâu đỏ, dày đặc: có nguy cơ để sẹo.",
+      "Đang mang thai và cần thuốc."
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/periorificial-dermatitis",
+      "https://dermnetnz.org/topics/steroid-rosacea",
+      "https://dermnetnz.org/topics/acne-in-pregnancy"
+     ]
+    }
+   ],
+   "unverified": [
+    "Điểm độ khó 1–5 là đánh giá của người tổng hợp, không lấy từ nguồn.",
+    "Các trang được đọc qua công cụ tóm tắt tự động, không đọc nguyên văn. Trước khi đưa vào trang tham khảo trong game nên mở lại link và nhờ bác sĩ da liễu duyệt.",
+    "Trang StatPearls về mụn trứng cá bị chặn bởi bước kiểm tra trình duyệt nên không đọc được.",
+    "Số liệu mụn nấm (14 ± 4 ngày, 27 ± 16 ngày, 75% trong 110 người, tái phát 3–4 tháng) chỉ lấy từ tóm tắt kết quả tìm kiếm, chưa mở bài gốc và chưa xác định chắc số nào thuộc bài nào. Đều là nghiên cứu nhỏ.",
+    "Sau khi nặn mụn: bao nhiêu giờ thì sưng, bao nhiêu ngày thì đóng vảy, bao lâu thành sẹo. Các nguồn đã đọc không nêu.",
+    "Vết đỏ và vết thâm sau mụn mờ sau bao nhiêu tháng: DermNet chỉ nói còn lâu sau khi mụn hết.",
+    "Benzoyl peroxide và retinoid gây đỏ, bong sau bao nhiêu ngày; retinoid bôi có làm mụn bùng tạm thời không và kéo dài bao lâu. Chưa có nguồn. Ý benzoyl peroxide gây khô, kích ứng là kiến thức chung.",
+    "Isotretinoin làm mụn bùng lên vào tuần thứ mấy: nguồn chỉ nói là tác dụng sớm.",
+    "Kháng sinh trị mụn nên dùng tối đa bao lâu và có nên dùng đơn độc không: nguồn đã đọc không nêu.",
+    "Bao nhiêu ngày sau khi ngừng corticoid thì da mặt bùng lên và kéo dài bao lâu; mức độ phù nề khi bùng: nguồn không nêu.",
+    "Corticoid bôi mặt làm mỏng da sau bao lâu: trang DermNet đã đọc không nhắc đến mỏng da.",
+    "Tiêm vùng mặt gây hoại tử da hoặc mất thị lực: trang đã đọc chỉ nhắc mù hiếm gặp liên quan tiêm quanh mắt, không có diễn biến theo ngày. Cần tra riêng nếu game tái hiện.",
+    "Nhiễm khuẩn lan sâu sau khi nặn mụn quanh mũi và môi trên (biến chứng hiếm, nặng): chưa tra nguồn.",
+    "Các dấu hiệu phân biệt sau là kiến thức chung, chưa đối chiếu: hạt kê, nhọt và nang bã viêm, acne fulminans, vảy vàng mật của chốc, trứng cá đỏ không có nhân mụn.",
+    "Kích thước mm của sẩn, mụn mủ, cục và nang: các trang đã đọc không nêu.",
+    "Hậu quả khi nặn nốt trứng cá đỏ hoặc mụn nấm được suy từ nguồn về nặn mụn thường, không phải từ nguồn riêng của hai bệnh này.",
+    "Hậu quả của việc dùng thuốc trị mụn mạnh hoặc tẩy da chết trên viêm da quanh miệng được suy từ việc hàng rào da đã yếu; nguồn chỉ khuyên ngừng mọi sản phẩm bôi mặt.",
+    "Lưu ý về thai kỳ và bệnh gan với thuốc chống nấm uống, và về đau khớp gợi ý lupus hoặc acne fulminans, là kiến thức chung, chưa đối chiếu nguồn.",
+    "Nguồn DermNet về thai kỳ nói nhóm tetracycline nên tránh ở giai đoạn sau của thai kỳ; phần ghi chú ở đây viết gọn thành tránh khi mang thai để an toàn hơn.",
+    "Thuốc nào cần đơn hay không cần đơn ở Việt Nam chưa được kiểm tra; phân loại dựa trên nguồn Mỹ, Anh và New Zealand."
+   ]
+  },
+  "check": {
+   "checkedClaims": 52,
+   "corrections": [
+    {
+     "item": "Mụn bọc, mụn nang – tiêm corticoid (mục helps và worsens)",
+     "problem": "Bản hiện tại viết như thể chỉ khi tiêm quá liều hoặc quá nhiều thì da mới lõm. DermNet xếp lõm da là tác dụng phụ muộn hay gặp nhất của tiêm corticoid tại chỗ, không nói chỉ do quá liều. Người đọc dễ tưởng tiêm một lần là an toàn hẳn.",
+     "corrected": "Tiêm corticoid có thể làm da lõm quanh chỗ tiêm, xuất hiện vài tuần sau và có thể vĩnh viễn. Tiêm quá nhiều dễ gặp tác dụng phụ hơn, nhưng tiêm một lần do bác sĩ làm vẫn có nguy cơ. Mảng da trắng hoặc sẫm màu có thể hết, cũng có thể còn lâu dài.",
+     "source": "https://dermnetnz.org/topics/intralesional-steroid-injection ; https://www.aad.org/public/diseases/acne/skin-care/popping",
+     "severity": "high"
+    },
+    {
+     "item": "Mụn bọc, mụn nang – tiêm corticoid vào chỗ đang nhiễm khuẩn hoặc herpes",
+     "problem": "Ghép sai nguyên nhân và hậu quả. Ổ áp xe mà DermNet nêu là áp xe vô khuẩn, một tác dụng phụ chung của tiêm corticoid, không phải hậu quả của việc tiêm vào chỗ nhiễm khuẩn. Trang này chỉ nói không được tiêm vào vùng da đang nhiễm khuẩn, không tả diễn biến nếu vẫn tiêm.",
+     "corrected": "Không được tiêm vào vùng da đang nhiễm khuẩn, ví dụ chốc hoặc mụn rộp herpes. Diễn biến nếu vẫn tiêm: nguồn không nêu. Tách thành ý riêng: tiêm corticoid ở da không nhiễm khuẩn vẫn có thể tạo ổ áp xe vô khuẩn, đôi khi phải dẫn lưu.",
+     "source": "https://dermnetnz.org/topics/intralesional-steroid-injection",
+     "severity": "medium"
+    },
+    {
+     "item": "Mụn viêm – ghi chú mang thai: erythromycin là lựa chọn thường được chấp nhận",
+     "problem": "Đặt erythromycin ngang hàng với benzoyl peroxide và azelaic acid. DermNet chỉ xếp hai thuốc bôi sau vào nhóm dùng được; kháng sinh bôi và erythromycin uống chỉ được kê khi mụn nặng.",
+     "corrected": "Mang thai: thường dùng được benzoyl peroxide và azelaic acid bôi. Erythromycin chỉ dùng khi mụn nặng và có bác sĩ kê đơn.",
+     "source": "https://dermnetnz.org/topics/acne-in-pregnancy",
+     "severity": "medium"
+    },
+    {
+     "item": "Mụn ẩn, mụn đầu trắng – ghi chú mang thai",
+     "problem": "Mục này gợi ý salicylic acid nhưng ghi chú mang thai chỉ nhắc tránh retinoid, bỏ sót salicylic acid nồng độ cao. Các mục sợi bã nhờn và mụn đầu đen thì có ghi, nên hai chỗ không khớp nhau.",
+     "corrected": "Đang mang thai hoặc định có thai: tránh retinoid bôi và uống, tránh salicylic acid nồng độ cao. Salicylic acid nồng độ thấp, glycolic acid, azelaic acid và benzoyl peroxide thường được coi là dùng được.",
+     "source": "https://dermnetnz.org/topics/acne-in-pregnancy",
+     "severity": "medium"
+    },
+    {
+     "item": "Mụn nấm – mốc 14 ± 4 ngày và 27 ± 16 ngày",
+     "problem": "Viết là sẩn xẹp xuống, không ghi cỡ mẫu. Phần tóm tắt nghiên cứu đọc được ghi đây là thời gian trung bình để cải thiện, không phải khỏi hẳn. Nghiên cứu ở Nhật chỉ có 44 người: 7 người uống itraconazole, 37 người bôi ketoconazole 2%.",
+     "corrected": "Trung bình khoảng 14 ngày (± 4) thì cải thiện khi uống itraconazole (7 người) và khoảng 27 ngày (± 16) khi bôi ketoconazole 2% (37 người). Đây là nghiên cứu nhỏ, cải thiện không có nghĩa là khỏi hẳn. Hiệu quả hơn hẳn của thuốc uống chưa được các thử nghiệm chứng minh nhất quán.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/27581777/ (đọc qua kết quả tìm kiếm) ; https://dermnetnz.org/topics/malassezia-folliculitis",
+     "severity": "medium"
+    },
+    {
+     "item": "Mụn nấm – tái phát sau 3–4 tháng và hiệu quả của thuốc bôi",
+     "problem": "Số 3–4 tháng thuộc một nhóm khác, 26 người, không cùng nghiên cứu với các mốc ngày ở trên. Nhóm đó ghi nhận tái phát đều đặn sau khi ngừng thuốc, và chỉ 12% khỏi khi dùng riêng ketoconazole bôi, so với 75% khi có thuốc uống. Bản hiện tại chỉ nói thuốc bôi đỡ trong phần lớn trường hợp nên lạc quan một chiều.",
+     "corrected": "Kết quả thuốc bôi khác nhau nhiều giữa các nghiên cứu: có nhóm đỡ gần như tất cả, có nhóm 26 người chỉ 12% khỏi nếu chỉ bôi. Bệnh rất hay tái phát; trong nhóm 26 người này, tái phát xảy ra trong 3–4 tháng sau khi ngừng thuốc.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/18033060/ và bài tổng quan trên PMC (đọc qua kết quả tìm kiếm) ; https://dermnetnz.org/topics/malassezia-folliculitis",
+     "severity": "medium"
+    },
+    {
+     "item": "Mụn nấm – 75% trong 110 người từng được chữa như mụn mà không khỏi",
+     "problem": "Phần nguồn đọc được chỉ nói khoảng 75% từng dùng kháng sinh để trị mụn trứng cá, không có ý không khỏi. Ý không hiệu quả thuộc nhóm 26 người, trong đó 65% từng dùng kháng sinh hoặc thuốc trị mụn.",
+     "corrected": "Trong một nhóm 110 người, khoảng 75% từng được cho kháng sinh như trị mụn trứng cá. Ở một nhóm khác gồm 26 người, 65% từng dùng kháng sinh hoặc thuốc trị mụn và đều không hiệu quả.",
+     "source": "Bài tổng quan trên PMC và https://pubmed.ncbi.nlm.nih.gov/18033060/ (đọc qua kết quả tìm kiếm)",
+     "severity": "low"
+    },
+    {
+     "item": "Viêm da quanh miệng – không điều trị thì cuối cùng thường tự hết",
+     "problem": "DermNet chỉ nói bệnh mạn tính, lúc nặng lúc nhẹ, có thể kéo dài vài tháng đến vài năm nếu không điều trị. Lần kiểm tra này không thấy câu nào nói thường tự hết. Câu này có thể khiến người bệnh chờ mà không đi khám.",
+     "corrected": "Nếu không điều trị, bệnh lúc nặng lúc nhẹ và có thể kéo dài vài tháng đến vài năm.",
+     "source": "https://dermnetnz.org/topics/periorificial-dermatitis",
+     "severity": "low"
+    },
+    {
+     "item": "Viêm da quanh miệng – để sẹo",
+     "problem": "Bản hiện tại gộp thể nặng, u hạt và lupoid thành một. DermNet nêu hai trường hợp riêng có thể để sẹo hoặc đổi màu da: ca nặng và thể lupoid. Thể u hạt được tả riêng, chủ yếu ở trẻ nhỏ.",
+     "corrected": "Sau khi khỏi thường không để sẹo và không đổi màu da, trừ ca nặng và thể lupoid. Thể lupoid có thể để sẹo vĩnh viễn.",
+     "source": "https://dermnetnz.org/topics/periorificial-dermatitis",
+     "severity": "low"
+    }
+   ],
+   "missingSafety": [
+    "Dị ứng nặng với thuốc trị mụn không kê đơn (benzoyl peroxide, salicylic acid): hiếm nhưng nguy hiểm. Có thể xảy ra trong vài phút đến một ngày hoặc lâu hơn sau khi bôi. Dấu hiệu: nghẹn họng, khó thở, khò khè, choáng ngất, sưng mặt. Phải ngừng thuốc và đi cấp cứu ngay. Trong 131 ca FDA ghi nhận, khoảng 42% khởi phát trong vài phút đến 24 giờ, 44% phải nhập viện, không có ca tử vong. Nguồn: FDA, thông báo ngày 25/6/2014 (đọc qua kết quả tìm kiếm).",
+    "Trước khi dùng thuốc trị mụn mới lần đầu: FDA khuyên bôi thử một ít lên một hoặc hai vùng nhỏ trong 3 ngày; không khó chịu mới dùng theo nhãn.",
+    "Nặn mụn hoặc nhọt ở vùng mũi và môi trên: nhiễm khuẩn hiếm khi lan vào sâu, gây huyết khối xoang hang. Dấu hiệu: sốt, đau đầu, sưng quanh mắt, đau mắt, nhìn mờ, sụp mi hoặc lồi mắt; thường bắt đầu ở một mắt rồi sang mắt kia. Có thể xuất hiện 5–10 ngày sau khi nhiễm khuẩn vùng mặt không được chữa. Phải cấp cứu ngay. Nguồn: StatPearls NBK448177 và Cleveland Clinic (đọc qua kết quả tìm kiếm).",
+    "Cần thêm vào mọi mục có nặn mụn: đỏ, nóng, sưng lan rộng, đau tăng nhanh, sốt hoặc sưng quanh mắt thì đi khám khẩn, không tự nặn tiếp. (Khuyến cáo chung, lượt này chưa mở nguồn riêng.)",
+    "Mề đay toàn thân, sưng môi hoặc mặt, khó thở, choáng sau khi tiêm hoặc dùng thuốc: nghi sốc phản vệ, gọi cấp cứu 115 ngay. Bản hiện tại có nhắc sốc phản vệ nhưng không nói phải làm gì. (Hướng xử trí là kiến thức chung, chưa mở nguồn riêng.)",
+    "Isotretinoin và tâm trạng: trầm cảm hiếm gặp nhưng được DermNet nêu. Người dùng thấy buồn chán nặng hoặc có ý nghĩ tự hại phải báo bác sĩ hoặc tìm trợ giúp ngay. Ghi chú trên bàn nên có tiền sử trầm cảm.",
+    "Isotretinoin là thuốc phải do bác sĩ kê và theo dõi, không tự mua uống. Cả nam và nữ không được hiến máu trong lúc dùng, vì máu có thể truyền cho người mang thai. Nên nói rõ hậu quả khi mang thai: nguy cơ rất cao sảy thai hoặc dị tật nặng. Nguồn: DermNet.",
+    "Isotretinoin dùng cùng nhóm tetracycline: cần nói rõ nhức đầu dữ dội kèm nhìn mờ là dấu hiệu tăng áp lực trong sọ, phải đi khám khẩn.",
+    "Kem corticoid bôi mặt: các mục sợi bã nhờn, mụn đầu đen, mụn ẩn, mụn viêm và trứng cá đỏ chưa nói cách thoát ra an toàn. Người đã bôi lâu không nên ngừng đột ngột mà nên giảm dần theo bác sĩ để tránh bùng nặng. Điều trị có thể cần kháng sinh uống trong vài tháng. Nguồn: DermNet, steroid rosacea.",
+    "Cảnh báo kem trộn, kem không nhãn: có thể chứa corticoid mà người dùng không biết. Nên có ở mọi mục nhắc đỏ mặt do corticoid. (Kiến thức chung, chưa mở nguồn riêng.)",
+    "Kháng sinh trị mụn không nên dùng đơn độc hoặc kéo dài vì dễ kháng thuốc; thường phối hợp với benzoyl peroxide và có thời hạn do bác sĩ định. (Kiến thức chuyên môn phổ biến, lượt này chưa mở nguồn.)",
+    "Retinoid và nhóm tetracycline có thể làm da dễ bắt nắng: cần nhắc chống nắng ở các mục mụn. (Kiến thức chung, chưa mở nguồn riêng.)",
+    "Tiêm corticoid quanh mắt: DermNet có nhắc trường hợp mù hiếm gặp liên quan đến tiêm quanh mắt. Trang tham khảo nên ghi rõ không tự tiêm bất cứ thứ gì lên mặt; đau mắt hoặc giảm thị lực đột ngột sau tiêm là cấp cứu.",
+    "Trang tham khảo nên có câu cố định: nội dung chỉ để tham khảo, không thay cho khám bác sĩ da liễu; các mốc ngày là trung bình và khác nhau ở từng người."
+   ]
+  }
+ },
+ {
+  "key": "other-conditions",
+  "data": {
+   "conditions": [
+    {
+     "name": "Viêm da tiết bã",
+     "englishName": "Seborrhoeic dermatitis",
+     "difficulty": 2,
+     "looks": "Mảng hồng cam, mỏng, ranh giới mờ, có vảy. Thường ở cả hai bên mặt: giữa và trên lông mày, rãnh mũi má, vùng râu, tai. Bờ mi có thể đỏ và có vảy. Vùng giữa mặt vừa dầu vừa khô. Thường ít ngứa. Da sẫm màu: mảng nhạt màu có vảy, đôi khi hình cung hoặc cánh hoa.",
+     "lookalikes": [
+      {
+       "condition": "Nấm da mặt",
+       "howToTell": "Nấm thường lệch, hay chỉ ở một bên; mảng tròn hoặc bầu dục, giữa nhạt hơn. Tiết bã thường ở hai bên và nằm trong các nếp."
+      },
+      {
+       "condition": "Trứng cá đỏ",
+       "howToTell": "Trứng cá đỏ hay đỏ ở giữa má, dễ bừng nóng, thấy mạch máu nhỏ, ít vảy nhờn (chưa đối chiếu; DermNet chỉ nêu tên)."
+      },
+      {
+       "condition": "Vảy nến",
+       "howToTell": "Vảy nến có mảng dày, ranh giới rõ, vảy trắng khô, thường có thêm ở khuỷu tay, đầu gối (chưa đối chiếu; DermNet chỉ nêu tên)."
+      },
+      {
+       "condition": "Viêm da tiếp xúc",
+       "howToTell": "Vùng đỏ khớp với chỗ chạm mỹ phẩm hoặc thuốc, rát hoặc ngứa rõ, xuất hiện sau khi dùng sản phẩm."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Kem kháng nấm ketoconazole hoặc ciclopirox",
+       "kind": "otc",
+       "note": "Ngày 1 lần, 2–4 tuần, lặp lại khi cần. Có nơi phải có đơn."
+      },
+      {
+       "what": "Chất rửa mặt không xà phòng",
+       "kind": "otc",
+       "note": "Ngày 1–2 lần."
+      },
+      {
+       "what": "Hydrocortisone nhẹ",
+       "kind": "prescription",
+       "note": "Chỉ dùng ngắn khi bùng phát: tối đa ngày 2 lần, 1–2 tuần."
+      },
+      {
+       "what": "Pimecrolimus hoặc tacrolimus bôi",
+       "kind": "prescription",
+       "note": "Dùng khi phải bôi corticoid quá thường xuyên; ít hại da mặt hơn nếu dùng lâu."
+      },
+      {
+       "what": "Khám da liễu nếu kháng trị",
+       "kind": "refer",
+       "note": "Ca nặng có thể cần thuốc uống hoặc chiếu ánh sáng."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: thấy đỏ, bong vảy nên bôi corticoid mạnh kéo dài",
+       "result": "Da mặt mỏng dần, giãn mạch máu. Sau này ngừng thuốc có thể đỏ bùng lên.",
+       "when": "Khi dùng lâu trên mặt. Nguồn về cai corticoid lấy mốc trên 2 tuần là đáng lo."
+      },
+      {
+       "action": "Theo bản năng: tưởng da khô hoặc mụn nên tẩy da chết, bôi acid, retinoid, benzoyl peroxide",
+       "result": "Chồng thêm viêm da kích ứng: đỏ rát, khô nứt, bong nhiều hơn.",
+       "when": "Khi dùng lặp lại; nguồn không nêu số ngày."
+      },
+      {
+       "action": "Ngừng chăm sóc hẳn ngay khi hết đỏ",
+       "result": "Dễ tái lại vì bệnh thường mạn tính và hay cần duy trì.",
+       "when": "Nguồn không nêu số ngày; hay nặng vào mùa đông."
+      }
+     ],
+     "course": [
+      {
+       "when": "Tuần 1",
+       "state": "Nguồn không nêu mức đỡ theo từng ngày."
+      },
+      {
+       "when": "Tuần 2–4",
+       "state": "Hết một đợt kem kháng nấm; dự kiến vảy và đỏ giảm rõ."
+      },
+      {
+       "when": "Nhiều tháng sau",
+       "state": "Có thể tái đi tái lại, nặng vào mùa đông, đỡ khi có nắng hè."
+      }
+     ],
+     "patientNotes": [
+      "Bệnh Parkinson, trầm cảm, động kinh, hội chứng Down",
+      "HIV, đã ghép tạng, u lympho: bệnh dễ nặng và lan rộng",
+      "Đang dùng thuốc an thần kinh",
+      "Căng thẳng, thiếu ngủ gần đây",
+      "Đã bôi corticoid lên mặt bao lâu rồi",
+      "Dị ứng với thành phần kem"
+     ],
+     "seeDoctor": [
+      "Không đỡ sau một đợt điều trị 2–4 tuần",
+      "Lan rộng hoặc nặng lên đột ngột, nhất là người suy giảm miễn dịch",
+      "Bờ mi đỏ đau, cộm mắt"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/seborrhoeic-dermatitis",
+      "https://dermnetnz.org/topics/irritant-contact-dermatitis",
+      "https://dermnetnz.org/topics/topical-corticosteroid-withdrawal"
+     ]
+    },
+    {
+     "name": "Viêm da tiếp xúc kích ứng",
+     "englishName": "Irritant contact dermatitis",
+     "difficulty": 3,
+     "looks": "Cấp tính: vùng đỏ ranh giới rõ, sẩn, sưng, có thể có mụn nước hoặc bọng nước, gọn trong chỗ chạm chất. Lặp lại lâu ngày: khô và nứt trước, đỏ và ngứa sau. Cảm giác rát, đau nhiều hơn ngứa. Da sẫm màu khó thấy đỏ và dễ để lại thâm.",
+     "lookalikes": [
+      {
+       "condition": "Viêm da tiếp xúc dị ứng",
+       "howToTell": "Dị ứng thường ngứa, nổi sau 24–72 giờ và có thể lan khỏi chỗ chạm. Kích ứng rát là chính, có thể xuất hiện ngay. Hai bệnh có thể cùng lúc; có khi phải làm test áp da."
+      },
+      {
+       "condition": "Viêm da tiết bã",
+       "howToTell": "Tiết bã nằm ở lông mày, rãnh mũi má, ít rát, không gắn với sản phẩm mới."
+      },
+      {
+       "condition": "Mụn trứng cá",
+       "howToTell": "Mụn có nhân đầu trắng, đầu đen. Kích ứng là mảng đỏ khô rát, không có nhân (chưa đối chiếu)."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Ngừng mọi chất gây kích ứng",
+       "kind": "leave_alone",
+       "note": "Quan trọng nhất. Tạm ngừng retinoid, benzoyl peroxide, acid, xà phòng."
+      },
+      {
+       "what": "Kem dưỡng ẩm, kem bảo vệ da",
+       "kind": "otc",
+       "note": "Dùng đều để hàng rào da hồi phục."
+      },
+      {
+       "what": "Corticoid bôi, thuốc ức chế calcineurin, crisaborole",
+       "kind": "prescription",
+       "note": "Khi viêm rõ; trên mặt chỉ dùng ngắn."
+      },
+      {
+       "what": "Đi khám nếu có bọng nước hoặc nghi bỏng hoá chất",
+       "kind": "refer",
+       "note": "Một số hoá chất cần cách xử trí riêng."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: tưởng da đang đẩy mụn nên bôi tiếp hoặc bôi dày hơn",
+       "result": "Da khô nứt, đỏ và rát hơn. Kéo dài có thể dày sần, nhiễm khuẩn thêm.",
+       "when": "Tích luỹ qua nhiều lần dùng; nguồn không nêu số ngày."
+      },
+      {
+       "action": "Theo bản năng: rửa và chà mạnh cho sạch",
+       "result": "Nước, xà phòng và ma sát đều là chất kích ứng nên viêm kéo dài.",
+       "when": "Lặp lại hằng ngày; nguồn không nêu số ngày."
+      },
+      {
+       "action": "Đắp thêm acid hoặc lột da lên vùng đang viêm",
+       "result": "Có thể phồng rộp như bỏng; da sẫm màu dễ để lại thâm lâu.",
+       "when": "Tiếp xúc mạnh một lần có thể gây phản ứng ngay."
+      }
+     ],
+     "course": [
+      {
+       "when": "Ngay sau một lần tiếp xúc mạnh",
+       "state": "Đỏ rát, sưng, có thể phồng rộp đúng chỗ chạm."
+      },
+      {
+       "when": "Tiếp xúc nhẹ lặp lại",
+       "state": "Khô nứt trước, rồi đỏ và ngứa. Một số người da dần chịu được."
+      },
+      {
+       "when": "Sau khi ngừng chất",
+       "state": "Lành dần. Nguồn không nêu số ngày; loại lâu ngày khỏi chậm."
+      },
+      {
+       "when": "Sau khi hết viêm",
+       "state": "Có thể còn thâm, rõ hơn ở da sẫm màu."
+      }
+     ],
+     "patientNotes": [
+      "Đang dùng retinoid, benzoyl peroxide, acid, và mới tăng liều",
+      "Có viêm da cơ địa hoặc hàng rào da yếu",
+      "Làm nghề tiếp xúc hoá chất, xi măng, chất tẩy",
+      "Da sẫm màu: dễ thâm sau viêm"
+     ],
+     "seeDoctor": [
+      "Bọng nước rộng, đau dữ, da trắng bệch hoặc đen",
+      "Hoá chất dính vào mắt",
+      "Chảy mủ, nóng, sốt",
+      "Ngừng chất rồi mà không đỡ hoặc cứ tái lại"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/irritant-contact-dermatitis",
+      "https://dermnetnz.org/topics/allergic-contact-dermatitis"
+     ]
+    },
+    {
+     "name": "Viêm da tiếp xúc dị ứng",
+     "englishName": "Allergic contact dermatitis",
+     "difficulty": 4,
+     "looks": "Da đỏ, ngứa, sưng, có thể nổi mụn nước, bọng nước và rỉ dịch. Thuốc nhuộm tóc có thể làm mặt và cổ sưng, phồng rộp. Chất bảo quản mỹ phẩm hay gây mặt đỏ ngứa. Mí mắt dễ bị do chất gây dị ứng dính từ ngón tay.",
+     "lookalikes": [
+      {
+       "condition": "Viêm da tiếp xúc kích ứng",
+       "howToTell": "Kích ứng rát nhiều hơn ngứa, có thể nổi ngay, gọn đúng chỗ chạm. Dị ứng nổi sau 24–72 giờ."
+      },
+      {
+       "condition": "Viêm quầng, viêm mô bào mặt",
+       "howToTell": "Nhiễm trùng thì đau, nóng, sốt, rét run, bờ gồ rõ. Dị ứng thì ngứa là chính và thường không sốt."
+      },
+      {
+       "condition": "Mày đay tiếp xúc",
+       "howToTell": "Nổi trong vài phút và lặn trong vài phút đến vài giờ. Dị ứng tiếp xúc chậm hơn và kéo dài nhiều ngày."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Tìm ra và ngừng hẳn chất gây dị ứng",
+       "kind": "leave_alone",
+       "note": "Đọc kỹ nhãn. Còn tiếp xúc thì còn tái."
+      },
+      {
+       "what": "Kem dưỡng ẩm không hương liệu",
+       "kind": "otc",
+       "note": "Làm dịu và phục hồi da."
+      },
+      {
+       "what": "Corticoid bôi",
+       "kind": "prescription",
+       "note": "Dùng ngắn trên mặt."
+      },
+      {
+       "what": "Corticoid uống đợt ngắn",
+       "kind": "prescription",
+       "note": "Chỉ cho ca nặng, do bác sĩ chỉ định."
+      },
+      {
+       "what": "Test áp da",
+       "kind": "refer",
+       "note": "Cách tốt nhất để tìm chất gây dị ứng khi bệnh tái đi tái lại."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: thấy rỉ dịch nên bôi thêm kem kháng sinh hoặc kem lạ",
+       "result": "Kháng sinh bôi cũng có thể gây dị ứng, làm phồng rộp ngay chỗ bôi.",
+       "when": "Thường sau 24–72 giờ."
+      },
+      {
+       "action": "Theo bản năng: đổi mỹ phẩm liên tục hoặc bôi thử lại món cũ",
+       "result": "Ban nổi lại dù chỉ dính rất ít, vì đã dị ứng thì thường là suốt đời.",
+       "when": "Thường sau 24–72 giờ mỗi lần dính lại."
+      },
+      {
+       "action": "Chữa như nhiễm trùng mà vẫn dùng sản phẩm gây dị ứng",
+       "result": "Không hết. Ca nặng có thể lan ra xa, hiếm khi đỏ da toàn thân.",
+       "when": "Nguồn không nêu mốc ngày."
+      }
+     ],
+     "course": [
+      {
+       "when": "Trong 24 giờ đầu",
+       "state": "Thường chưa thấy gì."
+      },
+      {
+       "when": "24–72 giờ",
+       "state": "Đỏ, ngứa, sưng; nặng thì có mụn nước, rỉ dịch."
+      },
+      {
+       "when": "Vài ngày sau khi hết tiếp xúc",
+       "state": "Bớt sưng đỏ và lắng dần."
+      },
+      {
+       "when": "Ca nặng hoặc đã lâu",
+       "state": "Lâu hơn; nguồn không nêu số ngày."
+      }
+     ],
+     "patientNotes": [
+      "Dị ứng thuốc nhuộm tóc (PPD), hương liệu, chất bảo quản methylisothiazolinone",
+      "Từng phồng rộp vì kháng sinh bôi",
+      "Sản phẩm mới dùng trong 1–3 ngày trước",
+      "Dùng nhiều năm không sao vẫn có thể bắt đầu dị ứng"
+     ],
+     "seeDoctor": [
+      "Cấp cứu nếu khó thở, sưng môi, lưỡi hoặc họng (chưa đối chiếu, nguyên tắc cấp cứu chung)",
+      "Sưng mí không mở được mắt",
+      "Sốt, đau, nóng, chảy mủ",
+      "Lan rộng khắp người hoặc tái nhiều lần"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/allergic-contact-dermatitis",
+      "https://dermnetnz.org/topics/erysipelas"
+     ]
+    },
+    {
+     "name": "Chốc",
+     "englishName": "Impetigo",
+     "difficulty": 3,
+     "looks": "Bắt đầu là đốm đỏ, thành mụn nước hoặc mụn mủ, vỡ ra rồi khô thành vảy vàng như mật ong. Hay gặp ở mặt. Thể bọng nước: bọng nổi nhanh rồi vỡ. Sau khi lành có thể còn vết nhạt hoặc sẫm màu.",
+     "lookalikes": [
+      {
+       "condition": "Herpes môi",
+       "howToTell": "Herpes là chùm mụn nước nhỏ, đều, trên nền đỏ, có ngứa rát báo trước và hay tái phát. Chốc nổi bật là vảy vàng mật ong."
+      },
+      {
+       "condition": "Viêm nang lông có mủ",
+       "howToTell": "Mụn mủ nhỏ nằm đúng lỗ chân lông, ít đóng vảy mật ong thành mảng (chưa đối chiếu; DermNet chỉ nêu tên)."
+      },
+      {
+       "condition": "Pemphigus",
+       "howToTell": "Vết trợt, bọng nước kéo dài, có thể ở cả miệng, không khỏi khi dùng kháng sinh; cần sinh thiết (chưa đối chiếu; DermNet chỉ nêu tên)."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Thuốc sát khuẩn bôi: kem hydrogen peroxide 1% hoặc thuốc mỡ povidone-iodine 10%",
+       "kind": "otc",
+       "note": "Cho vết ít, khu trú: ngày 2–3 lần, 5–7 ngày."
+      },
+      {
+       "what": "Acid fusidic hoặc mupirocin bôi",
+       "kind": "prescription",
+       "note": "Nguồn không nêu số ngày."
+      },
+      {
+       "what": "Kháng sinh uống như flucloxacillin",
+       "kind": "prescription",
+       "note": "Thuộc nhóm penicillin, phải hỏi dị ứng trước."
+      },
+      {
+       "what": "Thay khăn, vỏ gối, quần áo hằng ngày; hạn chế tiếp xúc",
+       "kind": "otc",
+       "note": "Đến khi vết đóng vảy khô hoặc đã điều trị ít nhất 24 giờ."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: tưởng chàm nên bôi corticoid",
+       "result": "Có thể bớt đỏ tạm thời nhưng vi khuẩn không bị diệt và có thể lan (chưa đối chiếu).",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Theo bản năng: cạy vảy, nặn mủ",
+       "result": "Dịch dính tay làm lây sang chỗ khác và người khác, vết trợt rộng hơn (chưa đối chiếu).",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Tưởng herpes nên chỉ bôi thuốc kháng virus",
+       "result": "Không có tác dụng với vi khuẩn; vết vẫn còn và vẫn lây.",
+       "when": "Không điều trị đúng thì thường 2–3 tuần mới lành."
+      },
+      {
+       "action": "Cho flucloxacillin dù ghi chú có dị ứng penicillin",
+       "result": "Có thể nổi mày đay, sưng phù, nặng thì sốc phản vệ (chưa đối chiếu).",
+       "when": "Phản vệ thường rất nhanh; mốc cụ thể chưa đối chiếu."
+      }
+     ],
+     "course": [
+      {
+       "when": "Sau 24 giờ điều trị",
+       "state": "Vết còn nguyên nhưng khả năng lây đã giảm."
+      },
+      {
+       "when": "Trong vòng 10 ngày, có điều trị",
+       "state": "Vết lành."
+      },
+      {
+       "when": "2–3 tuần, không điều trị",
+       "state": "Thường tự lành, nhưng lây trong thời gian đó."
+      },
+      {
+       "when": "2–6 tuần sau",
+       "state": "Có thể gặp biến chứng viêm cầu thận sau nhiễm liên cầu."
+      },
+      {
+       "when": "Về sau",
+       "state": "Ít để lại sẹo; có thể còn vết sẫm hoặc nhạt màu."
+      }
+     ],
+     "patientNotes": [
+      "Dị ứng penicillin",
+      "Sống hoặc làm việc gần trẻ nhỏ",
+      "Đang có viêm da khác hoặc vết xước",
+      "Suy giảm miễn dịch"
+     ],
+     "seeDoctor": [
+      "Lan nhanh, nhiều bọng nước, sốt",
+      "Vùng da quanh đỏ, nóng, đau (nghi viêm mô bào)",
+      "Vết loét sâu",
+      "Tiểu ít, tiểu đỏ, phù mặt trong vài tuần sau"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/impetigo",
+      "https://dermnetnz.org/topics/herpes-simplex"
+     ]
+    },
+    {
+     "name": "Herpes môi (rộp môi)",
+     "englishName": "Herpes simplex labialis (cold sore)",
+     "difficulty": 3,
+     "looks": "Chùm mụn nước nhỏ, mọc sát nhau, thường lõm ở giữa, trên nền đỏ. Hay ở môi và sát viền môi. Có ngứa hoặc rát báo trước. Sau đó vỡ, đóng vảy. Đôi khi xếp thành dải giống zona.",
+     "lookalikes": [
+      {
+       "condition": "Chốc",
+       "howToTell": "Chốc có vảy vàng mật ong, không có chùm mụn nước đều và không có cảm giác rát báo trước."
+      },
+      {
+       "condition": "Mụn trứng cá sát môi",
+       "howToTell": "Mụn là một nốt có nhân hoặc mủ. Herpes là cả chùm mụn nước trong, rát (chưa đối chiếu)."
+      },
+      {
+       "condition": "Zona ở mặt",
+       "howToTell": "Zona chạy theo một dải ở một bên mặt và đau nhiều. Herpes cũng có thể xếp dải nên đôi khi cần xét nghiệm (phần đau chưa đối chiếu)."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Để yên nếu nhẹ, giữ sạch",
+       "kind": "leave_alone",
+       "note": "Thường tự lành sau 7–10 ngày."
+      },
+      {
+       "what": "Kem aciclovir hoặc penciclovir",
+       "kind": "otc",
+       "note": "Có thể rút ngắn đợt bệnh nếu bôi thật sớm."
+      },
+      {
+       "what": "Aciclovir hoặc valaciclovir uống",
+       "kind": "prescription",
+       "note": "Đợt 5 ngày cho ca nặng hơn."
+      },
+      {
+       "what": "Khám gấp nếu gần mắt hoặc lan rộng",
+       "kind": "refer",
+       "note": "Có thể loét giác mạc."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: tưởng mụn nên nặn hoặc chích",
+       "result": "Mụn nước vỡ thành vết trợt đau, dịch chứa virus dễ lây, dễ nhiễm khuẩn thêm (chưa đối chiếu).",
+       "when": "Nguồn không nêu; giai đoạn lây khoảng 7–12 ngày."
+      },
+      {
+       "action": "Theo bản năng: thấy đỏ nên bôi corticoid đơn thuần",
+       "result": "Có thể làm virus lan rộng và lâu lành (chưa đối chiếu; DermNet không nhắc).",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Lột da, laser hoặc tiêm quanh môi ở người từng bị rộp môi",
+       "result": "Thủ thuật và chấn thương có thể kích virus bùng lại.",
+       "when": "Nguồn không nêu số ngày."
+      },
+      {
+       "action": "Bỏ qua khi bệnh nhân có viêm da cơ địa",
+       "result": "Có thể thành chàm do herpes: mụn nước lan rộng trên nền chàm, cần chữa gấp.",
+       "when": "Nguồn không nêu."
+      }
+     ],
+     "course": [
+      {
+       "when": "Giờ đầu",
+       "state": "Ngứa, rát, chưa thấy gì."
+      },
+      {
+       "when": "Sau 1–2 giờ",
+       "state": "Mụn nước mọc thành chùm trên nền đỏ."
+      },
+      {
+       "when": "Những ngày tiếp theo",
+       "state": "Vỡ, đóng vảy. Nguồn không chia từng ngày."
+      },
+      {
+       "when": "7–10 ngày",
+       "state": "Lành, không để lại sẹo."
+      }
+     ],
+     "patientNotes": [
+      "Từng bị rộp môi, nhất là trước khi làm thủ thuật",
+      "Viêm da cơ địa, bệnh Darier",
+      "Suy giảm miễn dịch",
+      "Vừa đi nắng, cảm cúm, căng thẳng, sắp có kinh"
+     ],
+     "seeDoctor": [
+      "Đỏ mắt, đau mắt, sưng mí, nhìn mờ",
+      "Mụn nước lan nhanh ở người có chàm",
+      "Suy giảm miễn dịch",
+      "Quá 10 ngày chưa lành hoặc tái phát dày"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/herpes-simplex"
+     ]
+    },
+    {
+     "name": "Nấm da mặt (hắc lào ở mặt)",
+     "englishName": "Tinea faciei, including tinea incognito",
+     "difficulty": 5,
+     "looks": "Mảng đỏ có vảy, hình tròn hoặc bầu dục, giữa thường nhạt hoặc như đã lành. Hay lệch, chỉ một bên. Có loại bùng nhanh, có loại lan chậm và ít đỏ. Nếu đã bôi corticoid: bờ mờ, ít vảy, nhiều mụn mủ, lan rộng, rất khó nhận.",
+     "lookalikes": [
+      {
+       "condition": "Viêm da tiết bã",
+       "howToTell": "Tiết bã thường ở hai bên, trong nếp mũi má và lông mày. Nấm thường lệch một bên, có viền."
+      },
+      {
+       "condition": "Trứng cá đỏ hoặc viêm da quanh miệng",
+       "howToTell": "Hai bệnh này thường không có viền vảy lan dần. Nấm đã bôi corticoid có thể giống hệt, cần cạo vảy soi nấm (chưa đối chiếu)."
+      },
+      {
+       "condition": "Lupus ban đỏ ở da",
+       "howToTell": "Cả hai đều có thể nặng khi ra nắng. Phân biệt bằng soi nấm, đôi khi sinh thiết (cách phân biệt chưa đối chiếu)."
+      },
+      {
+       "condition": "Viêm da cơ địa, viêm da tiếp xúc, vảy nến",
+       "howToTell": "Nghi nấm khi chỉ một bên, có viền, và bôi corticoid thì đỡ rồi lan rộng."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Ngừng corticoid bôi và thuốc ức chế calcineurin",
+       "kind": "leave_alone",
+       "note": "Sẽ đỏ ngứa hơn trong ít ngày đầu, đó không phải do ngừng sai."
+      },
+      {
+       "what": "Kem kháng nấm: miconazole, ketoconazole, econazole",
+       "kind": "otc",
+       "note": "Lựa chọn đầu tiên. Nguồn không nêu số tuần."
+      },
+      {
+       "what": "Terbinafine hoặc itraconazole uống",
+       "kind": "prescription",
+       "note": "Khi kem không đủ, và thường cần nếu đã bôi corticoid."
+      },
+      {
+       "what": "Cạo vảy soi nấm",
+       "kind": "refer",
+       "note": "Nên lấy mẫu vài ngày sau khi ngừng mọi loại kem."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: tưởng chàm hoặc dị ứng nên bôi corticoid",
+       "result": "Lúc đầu bớt đỏ ngứa, nhưng nấm âm thầm lan rộng, mất hình tròn, thêm mụn mủ. Dùng lâu còn teo da, giãn mạch.",
+       "when": "Lan chậm; nguồn không nêu số ngày."
+      },
+      {
+       "action": "Ngừng kem thấy ngứa lại nên bôi tiếp corticoid",
+       "result": "Lặp vòng: đỡ rồi nặng hơn, càng bôi càng khó nhận.",
+       "when": "Ngứa trở lại trong vài ngày sau khi ngừng."
+      },
+      {
+       "action": "Để mặt phơi nắng",
+       "result": "Vùng nấm thường đỏ và nặng hơn.",
+       "when": "Nguồn không nêu."
+      }
+     ],
+     "course": [
+      {
+       "when": "Đang bôi corticoid",
+       "state": "Trông đỡ đỏ nhưng mảng rộng dần."
+      },
+      {
+       "when": "Vài ngày sau khi ngừng corticoid",
+       "state": "Ngứa và đỏ bùng lên rõ; lúc này soi dễ thấy nấm."
+      },
+      {
+       "when": "Khi dùng kháng nấm đúng",
+       "state": "Vảy và viền mờ dần. Nguồn không nêu số ngày hay tuần."
+      },
+      {
+       "when": "Về sau",
+       "state": "Vết teo da, giãn mạch do corticoid có thể còn lại."
+      }
+     ],
+     "patientNotes": [
+      "Đã bôi kem ngứa, kem trộn, kem nhiều thành phần",
+      "Đang bị nấm ở chân, tay, thân",
+      "Tiếp xúc chó mèo bị rụng lông (chưa đối chiếu)",
+      "Bệnh gan hoặc đang dùng nhiều thuốc trước khi uống thuốc kháng nấm (chưa đối chiếu)"
+     ],
+     "seeDoctor": [
+      "Bôi kháng nấm không đỡ (đang có tình trạng kháng thuốc)",
+      "Mảng sưng đau, có mủ",
+      "Đã bôi corticoid và mảng lan rộng",
+      "Suy giảm miễn dịch"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/tinea-faciei",
+      "https://dermnetnz.org/topics/tinea-incognito"
+     ]
+    },
+    {
+     "name": "Nám má",
+     "englishName": "Melasma",
+     "difficulty": 2,
+     "looks": "Mảng nâu nhạt đến nâu sẫm, bờ không đều, có ở hai bên, không đau không ngứa. Hay ở trán, má, mũi, môi trên (chừa rãnh nhân trung), đôi khi ở hàm, cằm. Nám nông: nâu sẫm, bờ rõ. Nám sâu: nâu nhạt đến xanh xám, bờ mờ.",
+     "lookalikes": [
+      {
+       "condition": "Tăng sắc tố sau viêm",
+       "howToTell": "Vết thâm nằm đúng chỗ từng có mụn hoặc viêm. Nám là mảng lớn hai bên, không có viêm trước."
+      },
+      {
+       "condition": "Đồi mồi, tàn nhang",
+       "howToTell": "Là các đốm nhỏ rời, bờ rõ, không thành mảng lớn (chưa đối chiếu; DermNet chỉ nêu tên)."
+      },
+      {
+       "condition": "Bớt Ota, bớt Hori",
+       "howToTell": "Màu xanh xám; Ota thường một bên, Hori là các chấm hai bên gò má (chưa đối chiếu; DermNet chỉ nêu tên)."
+      },
+      {
+       "condition": "Sạm da do thuốc",
+       "howToTell": "Hỏi thuốc đang dùng và thời điểm bắt đầu sạm."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Chống nắng quanh năm, mũ rộng vành, kem SPF 50+ có oxit sắt",
+       "kind": "otc",
+       "note": "Nền tảng của mọi cách chữa, phải giữ lâu dài."
+      },
+      {
+       "what": "Hydroquinone, hoặc kem bộ ba hydroquinone + tretinoin + corticoid",
+       "kind": "prescription",
+       "note": "Bộ ba giúp đỡ hoặc hết ở khoảng 60–80%. Cần bác sĩ theo dõi."
+      },
+      {
+       "what": "Azelaic acid, kojic acid, vitamin C",
+       "kind": "otc",
+       "note": "Nhẹ nhàng hơn; tuỳ nồng độ có khi cần đơn."
+      },
+      {
+       "what": "Tranexamic acid uống",
+       "kind": "prescription",
+       "note": "Chỉ cho ca khó. Phải hỏi tiền sử cục máu đông."
+      },
+      {
+       "what": "Lột da, laser",
+       "kind": "procedure",
+       "note": "Chỉ hỗ trợ, do bác sĩ da liễu làm; có thể làm nám nặng hơn."
+      },
+      {
+       "what": "Chỉ chống nắng, chờ sau sinh",
+       "kind": "leave_alone",
+       "note": "Nám do thai kỳ có thể mờ sau khi sinh."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: lột da mạnh hoặc laser ngay cho nhanh",
+       "result": "Có thể sạm hơn, thêm thâm sau viêm, tái lại và lì hơn với điều trị.",
+       "when": "Nguồn không nêu số ngày."
+      },
+      {
+       "action": "Theo bản năng: dùng kem trộn làm trắng nhanh",
+       "result": "Nếu chứa corticoid: da mỏng, giãn mạch, đỏ bùng khi ngừng.",
+       "when": "Đỏ bùng có thể từ 48 giờ đến hơn 3 tháng sau khi ngừng."
+      },
+      {
+       "action": "Bôi thuốc nhưng không chống nắng",
+       "result": "Nám đậm lại dù trước đó đã mờ.",
+       "when": "Thường vào mùa hè."
+      },
+      {
+       "action": "Tự bôi hydroquinone kéo dài nhiều tháng",
+       "result": "Có thể sạm xanh xám khó hồi phục, gọi là ochronosis (chưa đối chiếu).",
+       "when": "Chưa có mốc từ nguồn đã đọc."
+      }
+     ],
+     "course": [
+      {
+       "when": "Tuần đầu",
+       "state": "Hầu như chưa thấy khác; bệnh đáp ứng chậm."
+      },
+      {
+       "when": "3–12 tháng",
+       "state": "Khoảng thời gian thường cần để thấy kết quả."
+      },
+      {
+       "when": "Nám lâu năm hoặc nám sâu",
+       "state": "Lâu hơn và thường chỉ mờ một phần."
+      },
+      {
+       "when": "Mùa hè sau đó",
+       "state": "Dễ đậm lại nếu lơ là chống nắng."
+      }
+     ],
+     "patientNotes": [
+      "Đang mang thai hoặc cho con bú: cần tránh một số thuốc như tretinoin (chưa đối chiếu)",
+      "Đang dùng thuốc tránh thai hoặc hormone",
+      "Từng có cục máu đông: không hợp với tranexamic acid uống",
+      "Bệnh tuyến giáp",
+      "Người nhà bị nám",
+      "Từng dùng kem trộn"
+     ],
+     "seeDoctor": [
+      "Đốm một bên, đổi màu nhanh, chảy máu hoặc gồ lên",
+      "Sạm thêm sau khi bôi thuốc hoặc làm thủ thuật",
+      "Đang mang thai mà muốn dùng thuốc trị nám",
+      "Không đỡ sau nhiều tháng chống nắng kỹ"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/melasma",
+      "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+      "https://dermnetnz.org/topics/topical-corticosteroid-withdrawal"
+     ]
+    },
+    {
+     "name": "Tăng sắc tố sau viêm (thâm sau viêm)",
+     "englishName": "Post-inflammatory hyperpigmentation",
+     "difficulty": 2,
+     "looks": "Vết phẳng màu nâu nhạt đến đen, nằm đúng chỗ từng có mụn, vết thương, bỏng hoặc viêm. Thâm nông có màu nâu; thâm sâu ngả xám tím nâu. Đậm và hay gặp hơn ở da sẫm màu.",
+     "lookalikes": [
+      {
+       "condition": "Nám má",
+       "howToTell": "Nám là mảng lớn hai bên, không theo vết mụn cũ. Thâm trùng đúng vị trí tổn thương trước."
+      },
+      {
+       "condition": "Sạm da do thuốc",
+       "howToTell": "Hỏi thuốc: thuốc sốt rét, tetracycline, một số thuốc ung thư có thể làm sạm thêm."
+      },
+      {
+       "condition": "Mụn hoặc viêm còn hoạt động",
+       "howToTell": "Còn gồ, đỏ, đau là chưa phải thâm đơn thuần; phải hết viêm thì thâm mới mờ."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Kem chống nắng phổ rộng SPF 50+ hằng ngày",
+       "kind": "otc",
+       "note": "Tia UV làm vết thâm đậm hơn."
+      },
+      {
+       "what": "Chữa dứt nguyên nhân gây viêm",
+       "kind": "otc",
+       "note": "Còn viêm thì còn thâm mới."
+      },
+      {
+       "what": "Azelaic acid, vitamin C, niacinamide",
+       "kind": "otc",
+       "note": "Tuỳ nồng độ có khi cần đơn. Nguồn không nêu thời gian."
+      },
+      {
+       "what": "Hydroquinone, tretinoin",
+       "kind": "prescription",
+       "note": "Có thể phối hợp; cần theo dõi kích ứng."
+      },
+      {
+       "what": "Để yên và chờ",
+       "kind": "leave_alone",
+       "note": "Vết thâm là tạm thời nhưng có thể kéo dài."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: lột da mạnh hoặc laser để xoá thâm",
+       "result": "Lớp ngoài bị tổn thương thêm nên thâm đậm hơn; không có tác dụng với thâm sâu.",
+       "when": "Nguồn không nêu số ngày."
+      },
+      {
+       "action": "Theo bản năng: tiếp tục nặn, chà vùng thâm",
+       "result": "Gây viêm mới, thêm vết thâm mới.",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Bôi nhiều chất mạnh cùng lúc",
+       "result": "Viêm da kích ứng: đỏ rát, rồi lại để thâm, nhất là da sẫm màu.",
+       "when": "Khi dùng lặp lại; nguồn không nêu số ngày."
+      }
+     ],
+     "course": [
+      {
+       "when": "Khi viêm vừa hết",
+       "state": "Đỏ lùi, vết nâu lộ rõ."
+      },
+      {
+       "when": "Về sau",
+       "state": "Mờ dần theo thời gian. Nguồn không nêu số tuần hay tháng."
+      },
+      {
+       "when": "Da sẫm màu hoặc thâm sâu",
+       "state": "Kéo dài hơn."
+      }
+     ],
+     "patientNotes": [
+      "Màu da sẫm: thâm đậm và lâu hơn",
+      "Đang dùng tetracycline, thuốc sốt rét, thuốc ung thư",
+      "Có thói quen nặn mụn",
+      "Mang thai: hỏi bác sĩ trước khi dùng tretinoin, hydroquinone (chưa đối chiếu)"
+     ],
+     "seeDoctor": [
+      "Vết sẫm lớn dần, đổi màu, gồ lên hoặc chảy máu",
+      "Vết sẫm xuất hiện mà không có viêm trước đó",
+      "Thâm lan rộng sau khi dùng thuốc"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/postinflammatory-hyperpigmentation",
+      "https://dermnetnz.org/topics/irritant-contact-dermatitis"
+     ]
+    },
+    {
+     "name": "Da hư tổn do corticoid bôi, hội chứng cai corticoid",
+     "englishName": "Topical steroid-damaged face / topical corticosteroid withdrawal",
+     "difficulty": 4,
+     "looks": "Mặt đỏ lan toả, sưng, có thể rỉ dịch, kể cả mí mắt. Có sẩn, mụn mủ, mạch máu nhỏ nổi rõ, bong da. Dấu hiệu gợi ý: cả mặt đỏ nhưng chừa mũi và quanh miệng. Da sẫm màu có thể xám hoặc sạm thay vì đỏ.",
+     "lookalikes": [
+      {
+       "condition": "Trứng cá đỏ",
+       "howToTell": "Rất giống. Manh mối là đã bôi corticoid hoặc kem trộn lâu và đỏ bùng khi ngừng."
+      },
+      {
+       "condition": "Viêm da tiếp xúc dị ứng",
+       "howToTell": "Dị ứng nổi 24–72 giờ sau khi chạm một chất mới. Cai corticoid xuất hiện sau khi ngừng kem cũ."
+      },
+      {
+       "condition": "Viêm da cơ địa bùng phát",
+       "howToTell": "Khó phân biệt, nhất là người vốn có chàm. Dựa vào kiểu đỏ chừa mũi, cảm giác bỏng rát và lịch sử dùng thuốc."
+      },
+      {
+       "condition": "Mụn trứng cá",
+       "howToTell": "Mụn do corticoid thường đồng loạt, ít nhân, trên nền da đỏ mỏng (chưa đối chiếu)."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Ngừng corticoid bôi dưới sự theo dõi của bác sĩ",
+       "kind": "refer",
+       "note": "Ngừng ngay hay giảm dần hiện vẫn còn tranh luận."
+      },
+      {
+       "what": "Kem dưỡng ẩm đơn giản, chườm mát",
+       "kind": "otc",
+       "note": "Giảm khô rát."
+      },
+      {
+       "what": "Thuốc kháng histamin, thuốc giảm đau thông thường",
+       "kind": "otc",
+       "note": "Giảm ngứa, đau; không chắc rút ngắn bệnh."
+      },
+      {
+       "what": "Tetracycline uống, thuốc ức chế calcineurin bôi",
+       "kind": "prescription",
+       "note": "Cho dạng nổi sẩn và mụn mủ."
+      },
+      {
+       "what": "Bỏ hết sản phẩm mạnh, chờ da hồi phục",
+       "kind": "leave_alone",
+       "note": "Hồi phục tính bằng tuần đến tháng."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: thấy đỏ bùng nên bôi lại kem cũ",
+       "result": "Dịu nhanh rồi lại bùng khi ngừng, da ngày càng mỏng và lệ thuộc (phần vòng lặp chưa đối chiếu).",
+       "when": "Đỏ bùng có thể từ 48 giờ đến hơn 3 tháng sau khi ngừng, thường sau vài ngày."
+      },
+      {
+       "action": "Theo bản năng: tưởng mụn nên dùng acid, retinoid, benzoyl peroxide",
+       "result": "Kích ứng chồng lên da đang mỏng: rát, bong, rỉ dịch hơn.",
+       "when": "Nguồn không nêu số ngày."
+      },
+      {
+       "action": "Lột da hoặc laser khi da còn đỏ mỏng",
+       "result": "Dễ bỏng, trợt, để thâm hoặc sẹo (chưa đối chiếu).",
+       "when": "Chưa có mốc từ nguồn đã đọc."
+      }
+     ],
+     "course": [
+      {
+       "when": "Vài ngày sau khi ngừng",
+       "state": "Đỏ bùng, nóng rát, sưng, có thể rỉ dịch. Có người muộn đến hơn 3 tháng."
+      },
+      {
+       "when": "Từ 72 giờ đến nhiều tháng",
+       "state": "Đợt đỏ lắng dần, bong da, có lúc bùng lại."
+      },
+      {
+       "when": "Trong 3 tháng",
+       "state": "Khoảng 77% người bệnh hồi phục."
+      },
+      {
+       "when": "Số ít",
+       "state": "Kéo dài nhiều năm, có trường hợp đến 5 năm."
+      }
+     ],
+     "patientNotes": [
+      "Dùng kem trộn, kem không nhãn, kem trắng da nhanh",
+      "Đã bôi bao lâu: từ 6 tháng trở lên gặp ở 63% số ca",
+      "Có viêm da cơ địa (76% số ca có cơ địa dị ứng)",
+      "Từng uống corticoid (42% số ca)",
+      "Đang mang thai: không dùng tetracycline (chưa đối chiếu)"
+     ],
+     "seeDoctor": [
+      "Mặt sưng, rỉ dịch nhiều, đau rát không ngủ được",
+      "Sốt, có mủ, vảy vàng (nhiễm khuẩn thêm)",
+      "Đã bôi kem mạnh trong thời gian dài và muốn ngừng",
+      "Đau mắt, nhìn mờ khi từng bôi corticoid gần mắt (chưa đối chiếu)"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/topical-corticosteroid-withdrawal",
+      "https://dermnetnz.org/topics/seborrhoeic-dermatitis"
+     ]
+    },
+    {
+     "name": "Viêm quầng, viêm mô bào ở mặt",
+     "englishName": "Facial erysipelas / cellulitis",
+     "difficulty": 4,
+     "looks": "Viêm quầng: mảng đỏ tươi, sưng cứng, nóng, đau, bờ gồ và rõ, da có thể lấm tấm như vỏ cam. Có thể lan qua hai má và sống mũi thành hình cánh bướm. Khởi phát đột ngột, kèm sốt, rét run. Nặng thì có bọng nước, vết tím, hoại tử. Viêm mô bào sâu hơn, thường ít sưng gồ hơn. Da sẫm màu khó thấy đỏ.",
+     "lookalikes": [
+      {
+       "condition": "Viêm da tiếp xúc dị ứng",
+       "howToTell": "Dị ứng ngứa là chính, thường không sốt, có liên quan sản phẩm mới. Viêm quầng đau, nóng, sốt."
+      },
+      {
+       "condition": "Trứng cá đỏ, ban cánh bướm của lupus",
+       "howToTell": "Hai bệnh này thường diễn ra từ từ, không sốt cao đột ngột và ít đau cứng (chưa đối chiếu)."
+      },
+      {
+       "condition": "Mụn bọc sưng to",
+       "howToTell": "Mụn bọc là một cục khu trú. Viêm mô bào là mảng đỏ nóng lan rộng, kèm mệt, sốt (chưa đối chiếu)."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Đi khám ngay, nhập viện nếu gần mắt hoặc có dấu hiệu nặng",
+       "kind": "refer",
+       "note": "Viêm quanh mắt rất nguy hiểm."
+      },
+      {
+       "what": "Kháng sinh nhóm penicillin, uống hoặc truyền",
+       "kind": "prescription",
+       "note": "Viêm quầng thường 10–14 ngày. Viêm mô bào nhẹ thường 7 ngày."
+      },
+      {
+       "what": "Erythromycin hoặc roxithromycin",
+       "kind": "prescription",
+       "note": "Khi dị ứng penicillin."
+      },
+      {
+       "what": "Vancomycin",
+       "kind": "prescription",
+       "note": "Khi viêm quầng mặt do tụ cầu kháng thuốc MRSA; dùng trong bệnh viện."
+      },
+      {
+       "what": "Chườm mát, thuốc giảm đau",
+       "kind": "otc",
+       "note": "Chỉ đỡ khó chịu, không thay kháng sinh."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: tưởng mụn bọc nên nặn, chích",
+       "result": "Không giải quyết được nhiễm trùng, có thể đẩy vi khuẩn vào sâu (chưa đối chiếu). Biến chứng có thật của bệnh gồm áp xe và huyết khối xoang hang.",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Theo bản năng: tưởng dị ứng nên bôi hoặc uống corticoid đơn thuần",
+       "result": "Có thể che dấu hiệu viêm trong khi nhiễm trùng vẫn lan (chưa đối chiếu).",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Chờ xem, không dùng kháng sinh",
+       "result": "Vi khuẩn có thể vào máu, cơ, xương, đe doạ tính mạng.",
+       "when": "Nguồn chỉ nói nguy cơ khi không chữa sớm, không nêu số giờ."
+      },
+      {
+       "action": "Cho penicillin dù ghi chú có dị ứng",
+       "result": "Có thể nổi mày đay, sưng phù, nặng thì sốc phản vệ (chưa đối chiếu).",
+       "when": "Mốc cụ thể chưa đối chiếu."
+      },
+      {
+       "action": "Ngừng kháng sinh ngay khi thấy đỡ",
+       "result": "Dễ bùng lại; nguồn khuyên uống hết thuốc dù đã khoẻ.",
+       "when": "Nguồn không nêu."
+      }
+     ],
+     "course": [
+      {
+       "when": "Khởi đầu",
+       "state": "Đột ngột: sốt, rét run, mảng đỏ đau."
+      },
+      {
+       "when": "48 giờ đầu điều trị",
+       "state": "Có thể nặng thêm trước khi đỡ. Với viêm quầng, sốt và mệt thường lui trong 1–2 ngày."
+      },
+      {
+       "when": "Ngày 2–3",
+       "state": "Phải bắt đầu đỡ; nếu không thì khám lại."
+      },
+      {
+       "when": "Ngày 7–10",
+       "state": "Viêm mô bào nhẹ thường hồi phục."
+      },
+      {
+       "when": "Vài tuần",
+       "state": "Da mới trở lại bình thường. Thể không biến chứng không để sẹo."
+      },
+      {
+       "when": "Về sau",
+       "state": "Tới một phần ba người bệnh viêm quầng bị lại."
+      }
+     ],
+     "patientNotes": [
+      "Dị ứng penicillin",
+      "Vết thương, vết nặn hoặc tiêm gần đây ở mặt",
+      "Tiểu đường, suy giảm miễn dịch (chưa đối chiếu)",
+      "Từng bị viêm quầng"
+     ],
+     "seeDoctor": [
+      "Cấp cứu: sưng đỏ quanh mắt, đau khi liếc mắt, nhìn mờ (một phần chưa đối chiếu)",
+      "Cấp cứu: sốt cao rét run, tim đập nhanh, thở nhanh, lú lẫn, choáng, vết tím trên da",
+      "Khám trong ngày: vùng mặt đỏ, nóng, đau, lan nhanh",
+      "Khám lại: sau 2–3 ngày dùng kháng sinh chưa đỡ"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/erysipelas",
+      "https://www.nhs.uk/conditions/cellulitis/"
+     ]
+    },
+    {
+     "name": "Ung thư biểu mô tế bào đáy",
+     "englishName": "Basal cell carcinoma",
+     "difficulty": 5,
+     "looks": "Hay gặp nhất ở mặt: một nốt bóng như ngọc trai, mặt nhẵn, bờ cuộn, có mạch máu nhỏ chạy ngang, giữa có thể lõm hoặc loét. Dạng khác: mảng bóng như sẹo, bờ mờ, ở giữa mặt; hoặc mảng có vảy. Da sẫm màu có thể nâu, đen, xanh hoặc xám. Lớn chậm, dễ chảy máu, đóng vảy, tưởng lành rồi loét lại.",
+     "lookalikes": [
+      {
+       "condition": "Mụn lì",
+       "howToTell": "Mụn có nhân hoặc mủ và hết dần. Nốt này nằm mãi một chỗ, bóng, lớn dần, chảy máu, không lành (so sánh với mụn chưa đối chiếu)."
+      },
+      {
+       "condition": "Sẹo",
+       "howToTell": "Vết giống sẹo mới xuất hiện mà không hề bị thương là dấu hiệu đáng ngờ."
+      },
+      {
+       "condition": "Nốt ruồi thịt, tăng sản tuyến bã",
+       "howToTell": "Thường ổn định nhiều năm và không loét. Nhìn bằng mắt không chắc được, cần soi da hoặc sinh thiết (chưa đối chiếu)."
+      }
+     ],
+     "helps": [
+      {
+       "what": "Đi khám da liễu và sinh thiết",
+       "kind": "refer",
+       "note": "Không thể xác nhận hay loại trừ chỉ bằng ảnh. Chữa sớm khi còn nhỏ thì khả năng khỏi cao nhất."
+      },
+      {
+       "what": "Phẫu thuật cắt bỏ kèm rìa da lành",
+       "kind": "procedure",
+       "note": "Cách chính cho dạng nốt; bác sĩ làm."
+      },
+      {
+       "what": "Phẫu thuật Mohs",
+       "kind": "procedure",
+       "note": "Cho vùng khó như quanh mắt, mũi, môi, và cho dạng giống sẹo hoặc tái phát."
+      },
+      {
+       "what": "Imiquimod hoặc fluorouracil bôi",
+       "kind": "prescription",
+       "note": "Chỉ cho dạng nông, nhỏ. Imiquimod 6–16 tuần; fluorouracil 6–12 tuần và tỉ lệ tái phát cao."
+      },
+      {
+       "what": "Xạ trị",
+       "kind": "procedure",
+       "note": "Chủ yếu khi không mổ được."
+      }
+     ],
+     "worsens": [
+      {
+       "action": "Theo bản năng: nặn hoặc chích vì tưởng mụn",
+       "result": "Không có nhân. Chảy máu, đóng vảy, tưởng lành rồi loét lại; khối u vẫn còn.",
+       "when": "Chảy máu ngay khi va chạm; lặp lại nhiều lần, nguồn không nêu số tuần."
+      },
+      {
+       "action": "Theo bản năng: bôi thuốc mụn, kháng sinh, corticoid rồi chờ",
+       "result": "Không hết, u tiếp tục lớn và ăn sâu. Để lâu có thể rộng vài cm, rất khó hoặc không mổ được.",
+       "when": "Lớn chậm; nguồn không nêu số tháng hay năm."
+      },
+      {
+       "action": "Chấm acid, đốt hoặc laser như tẩy nốt ruồi",
+       "result": "Bề mặt có thể trông lành nhưng u còn bên dưới rồi mọc lại, việc chữa bị chậm (chưa đối chiếu; DermNet có nêu lấy không hết làm tăng tái phát).",
+       "when": "Nguồn không nêu."
+      },
+      {
+       "action": "Áp lạnh nitơ lỏng ở mặt",
+       "result": "Để lại vết trắng vĩnh viễn; DermNet khuyên tránh dùng ở đầu và cổ.",
+       "when": "Vết lành sau vài tuần, vết trắng ở lại."
+      }
+     ],
+     "course": [
+      {
+       "when": "Không điều trị",
+       "state": "Nốt lớn chậm, thỉnh thoảng chảy máu, đóng vảy, loét lại. Nguồn không nêu số tháng."
+      },
+      {
+       "when": "Bỏ mặc rất lâu",
+       "state": "Loét rộng, ăn sâu, mất mô quanh mũi, mắt, môi. Hiếm khi di căn."
+      },
+      {
+       "when": "Nếu bôi imiquimod cho dạng nông",
+       "state": "Đỏ, đóng vảy mạnh nhất khoảng tuần 3; cả đợt 6–16 tuần."
+      },
+      {
+       "when": "Sau phẫu thuật",
+       "state": "Còn sẹo mổ. Nguồn đã đọc không nêu số ngày lành."
+      },
+      {
+       "when": "Trong 3 năm sau",
+       "state": "Khoảng một nửa số người có thêm một u khác; nên khám da hằng năm."
+      }
+     ],
+     "patientNotes": [
+      "Nốt đã tồn tại lâu và từng chảy máu",
+      "Nhiều năm làm việc ngoài nắng, từng cháy nắng nhiều lần",
+      "Từng bị ung thư da",
+      "Từng xạ trị, bỏng hoặc có sẹo cũ ở vị trí đó",
+      "Suy giảm miễn dịch; đang dùng hydrochlorothiazide",
+      "Đang dùng thuốc chống đông: chảy máu nhiều hơn (chưa đối chiếu)"
+     ],
+     "seeDoctor": [
+      "Nốt hoặc vết loét không lành, hoặc lành rồi loét lại",
+      "Nốt lớn dần, chảy máu, đổi hình dạng hay màu sắc",
+      "Vết giống sẹo xuất hiện mà không bị thương",
+      "Đừng chờ đủ số tuần; thấy các dấu hiệu trên thì đi khám"
+     ],
+     "sources": [
+      "https://dermnetnz.org/topics/basal-cell-carcinoma",
+      "https://www.aad.org/public/diseases/skin-cancer/types/common/bcc/symptoms"
+     ]
+    }
+   ],
+   "unverified": [
+    "Mọi câu ghi 'chưa đối chiếu' là kiến thức y khoa chung, chưa tìm thấy trong trang đã đọc. Cần kiểm tra trước khi đưa lên trang tham khảo.",
+    "Đã gọi web 16 lần thì dừng. Nội dung các trang được đọc qua công cụ tóm tắt tự động, nên trước khi phát hành cần mở lại trang gốc để đối chiếu các con số.",
+    "Trang StatPearls về viêm da tiếp xúc (NBK532866) bị chặn bởi bước xác minh trình duyệt, không đọc được. Phần này dựa vào DermNet.",
+    "Số ngày lành của viêm da tiếp xúc kích ứng: nguồn không nêu.",
+    "Số tuần điều trị nấm da mặt bằng thuốc bôi hoặc uống: nguồn không nêu.",
+    "Thời gian mờ của thâm sau viêm: nguồn chỉ nói là tạm thời và lâu hơn ở da sẫm màu.",
+    "Tốc độ lớn của ung thư biểu mô tế bào đáy theo tháng hoặc năm: nguồn không nêu. Số ngày lành sau mổ cũng chưa có.",
+    "Ngày bắt đầu đỡ của viêm da tiết bã khi bôi thuốc kháng nấm: nguồn chỉ nêu độ dài đợt điều trị 2–4 tuần. Câu 'dự kiến vảy và đỏ giảm rõ' ở tuần 2–4 là suy luận.",
+    "Hydroquinone gây ochronosis, thuỷ ngân trong kem trắng da, và an toàn của tretinoin, hydroquinone, tetracycline khi mang thai: các trang đã đọc không nói.",
+    "Tác hại của corticoid bôi lên chốc, herpes môi, viêm mô bào: chưa có nguồn trong lần tra này.",
+    "Nặn mụn gây viêm mô bào hoặc huyết khối xoang hang: DermNet chỉ nêu huyết khối xoang hang là biến chứng của viêm quầng, không nói do nặn.",
+    "Mốc thời gian và hình ảnh của phản vệ do penicillin: chưa tra; cần nguồn riêng.",
+    "Cách phân biệt với trứng cá đỏ, vảy nến, lupus, pemphigus, đồi mồi, bớt Ota và Hori: DermNet chỉ liệt kê tên bệnh, không giải thích cách phân biệt.",
+    "Thuốc nào mua không cần đơn thay đổi theo nước. Nhãn 'otc' ở đây là tương đối, chưa đối chiếu quy định Việt Nam.",
+    "Thời gian nghỉ tiếp xúc khi bị chốc (24 giờ điều trị) được DermNet viết cho trẻ em; áp dụng cho người lớn là suy luận.",
+    "Điểm độ khó 1–5 là đánh giá riêng cho thiết kế game, không lấy từ nguồn."
+   ]
+  },
+  "check": {
+   "checkedClaims": 50,
+   "corrections": [
+    {
+     "item": "Hội chứng cai corticoid, diễn tiến: 'Trong 3 tháng: khoảng 77% người bệnh hồi phục'",
+     "problem": "Đổi nghĩa mốc thời gian. DermNet viết phần lớn (77%) hồi phục SAU 3 tháng, không phải trong vòng 3 tháng. Người đọc sẽ tưởng bệnh nhanh khỏi, thấy chưa đỡ thì dễ bôi lại kem cũ.",
+     "corrected": "Mốc: 'Sau 3 tháng'. Nội dung: 'Phần lớn người bệnh (77%) hồi phục sau 3 tháng. Có người chỉ vài ngày, có người mất nhiều tháng, số ít kéo dài đến 5 năm.'",
+     "source": "https://dermnetnz.org/topics/topical-corticosteroid-withdrawal",
+     "severity": "high"
+    },
+    {
+     "item": "Chốc, thời gian còn lây: 'đã điều trị ít nhất 24 giờ' và 'Sau 24 giờ điều trị khả năng lây đã giảm'",
+     "problem": "Hai nguồn chính thức khác nhau. DermNet ghi ít nhất 24 giờ (viết cho trẻ đi học). NHS ghi hết lây sau 48 giờ kể từ khi bắt đầu dùng kem hydrogen peroxide hoặc kháng sinh. Chỉ đưa con số ngắn hơn có thể làm người đọc lây cho người khác.",
+     "corrected": "'Coi như còn lây cho đến khi đã điều trị đủ 48 giờ, hoặc các vết đã khô và đóng vảy. Một số nguồn ghi mốc ngắn hơn là 24 giờ. Không điều trị thì có thể lây 7–21 ngày.' Đổi mốc diễn tiến 'Sau 24 giờ' thành 'Sau 48 giờ điều trị'.",
+     "source": "https://www.nhs.uk/conditions/impetigo/ ; https://dermnetnz.org/topics/impetigo",
+     "severity": "high"
+    },
+    {
+     "item": "Chốc, phần thuốc: sát khuẩn bôi cho 'vết ít, khu trú'; kháng sinh uống không ghi khi nào cần",
+     "problem": "Thiếu điều kiện quan trọng. Thuốc sát khuẩn bôi chỉ dành cho thể khu trú KHÔNG có bọng nước. Người đọc có thể tự bôi khi thực ra cần thuốc uống.",
+     "corrected": "Sát khuẩn bôi: 'Chỉ cho vết ít, khu trú, không có bọng nước.' Kháng sinh uống: 'Cần khi có bọng nước, có trên 3 vết, đã bôi mà không đỡ, dễ bị biến chứng, hoặc có mệt, sốt.'",
+     "source": "https://dermnetnz.org/topics/impetigo",
+     "severity": "medium"
+    },
+    {
+     "item": "Herpes môi, diễn tiến: 'Sau 1–2 giờ: mụn nước mọc thành chùm'",
+     "problem": "Đúng theo DermNet (bài cập nhật năm 2015) nhưng lệch với NHS. NHS ghi mụn nước nổi trong 48 giờ sau khi bắt đầu rát, ngứa. Nếu game cho nổi luôn sau 1–2 giờ thì người chơi hiểu sai khoảng thời gian còn kịp bôi thuốc.",
+     "corrected": "'Trong 48 giờ sau khi bắt đầu ngứa, rát: mụn nước mọc thành chùm; có người chỉ sau 1–2 giờ.'",
+     "source": "https://www.nhs.uk/conditions/cold-sores/ ; https://dermnetnz.org/topics/herpes-simplex",
+     "severity": "medium"
+    },
+    {
+     "item": "Herpes môi: 'giai đoạn lây khoảng 7–12 ngày'",
+     "problem": "Chỉ nêu số ngày thì dễ hiểu là đếm đủ ngày là hết lây. NHS ghi lây từ lúc mới ngứa, rát cho đến khi lành hẳn. DermNet còn nêu có thể lây cả khi không thấy vết, dù ít gặp.",
+     "corrected": "'Lây từ lúc mới ngứa, rát cho đến khi vết lành hẳn (thường 7–12 ngày). Thỉnh thoảng vẫn có thể lây khi không thấy vết.'",
+     "source": "https://www.nhs.uk/conditions/cold-sores/ ; https://dermnetnz.org/topics/herpes-simplex",
+     "severity": "medium"
+    },
+    {
+     "item": "Herpes môi, diễn tiến: '7–10 ngày: lành, không để lại sẹo'",
+     "problem": "Nói chắc quá. DermNet ghi thường không sẹo, nhưng chỗ tái phát nhiều lần có thể có vết trắng hoặc sẹo, dễ thấy hơn ở da sẫm màu.",
+     "corrected": "'Thường lành sau 7–10 ngày và không để sẹo. Chỗ bị đi bị lại có thể còn vết trắng hoặc sẹo, rõ hơn ở da sẫm màu.'",
+     "source": "https://dermnetnz.org/topics/herpes-simplex",
+     "severity": "medium"
+    },
+    {
+     "item": "Nám má: 'Tự bôi hydroquinone kéo dài nhiều tháng: có thể sạm xanh xám khó hồi phục (ochronosis)'",
+     "problem": "Ý chính đúng và nay đã có nguồn, nhưng nói nhẹ hơn thực tế. FDA nêu vết đổi màu da này có thể vĩnh viễn, và còn ghi nhận phát ban, sưng mặt. FDA không nêu mốc 'nhiều tháng', nên không được viết như con số có nguồn.",
+     "corrected": "'Tự bôi hydroquinone không có bác sĩ theo dõi: có thể phát ban, sưng mặt, và da đổi màu có thể vĩnh viễn (ochronosis).' Mốc thời gian: 'nguồn không nêu'. Thêm: 'Ở Mỹ, kem hydroquinone không được phép bán không cần đơn.'",
+     "source": "https://www.fda.gov/consumers/skin-facts-what-you-need-know-about-skin-lightening-products/skin-product-safety (chỉ đọc qua kết quả tìm kiếm, chưa mở được trang gốc)",
+     "severity": "medium"
+    },
+    {
+     "item": "Chốc và viêm quầng: cho penicillin khi có dị ứng, ghi 'mốc cụ thể chưa đối chiếu'",
+     "problem": "Phần này nay đối chiếu được. NHS xác nhận kháng sinh là một nguyên nhân gây phản vệ và triệu chứng đến rất nhanh, nhưng không nêu số phút. Bản hiện tại chỉ tả mày đay và sưng phù, thiếu các dấu hiệu nguy hiểm nhất.",
+     "corrected": "'Phản vệ xuất hiện rất nhanh sau khi dùng thuốc (nguồn không nêu số phút): sưng môi, lưỡi, họng; khó thở, thở rít; da lạnh, tái hoặc xanh xám; choáng, lú lẫn, ngất. Có thể kèm ban ngứa, gồ lên. Ở da sẫm màu, nhìn lòng bàn tay, bàn chân dễ thấy tái hơn.'",
+     "source": "https://www.nhs.uk/conditions/anaphylaxis/",
+     "severity": "medium"
+    },
+    {
+     "item": "Chốc: 'Theo bản năng: cạy vảy, nặn mủ' được ghi là có hại",
+     "problem": "Cạy khô và nặn là có hại: NHS khuyên không chạm, không gãi, và việc này cũng giúp tránh sẹo. Nhưng DermNet khuyên rửa nhẹ nhàng để lấy vảy vàng đi. Bản hiện tại dễ làm game phạt cả việc rửa sạch đúng cách.",
+     "corrected": "Tách hai việc. Có hại: 'Cạy khô, gãi, nặn: dễ lây sang chỗ khác và dễ để sẹo.' Có lợi: 'Rửa nhẹ nhàng để vảy bong ra, dùng khăn sạch riêng, rửa tay trước và sau.'",
+     "source": "https://dermnetnz.org/topics/impetigo ; https://www.nhs.uk/conditions/impetigo/",
+     "severity": "low"
+    },
+    {
+     "item": "Viêm quầng: 'Biến chứng có thật của bệnh gồm áp xe và huyết khối xoang hang'",
+     "problem": "Thiếu chữ 'hiếm'. DermNet xếp huyết khối xoang hang vào nhóm biến chứng hiếm. Câu này lại nằm ngay dưới mục nặn mụn nên dễ hiểu là hậu quả thường gặp của việc nặn.",
+     "corrected": "'Biến chứng hiếm của viêm quầng gồm áp xe và huyết khối xoang hang (cục máu đông nguy hiểm có thể lan lên não). Nguồn không nói là do nặn mụn.'",
+     "source": "https://dermnetnz.org/topics/erysipelas",
+     "severity": "low"
+    }
+   ],
+   "missingSafety": [
+    "Phản vệ do thuốc (chốc, viêm quầng, viêm da tiếp xúc dị ứng): trang tham khảo phải ghi rõ 'Gọi cấp cứu 115 ngay'. Cho người bệnh nằm, không đứng dậy hay đi lại dù thấy đỡ. Dùng bút tiêm adrenaline nếu có; sau 5 phút không đỡ thì dùng bút thứ hai. Vẫn phải vào viện theo dõi, thường 2–12 giờ. Nguồn: https://www.nhs.uk/conditions/anaphylaxis/ (số 115 là số cấp cứu Việt Nam, NHS ghi 999).",
+    "Herpes môi và trẻ sơ sinh: không hôn trẻ khi đang có vết rộp. Virus có thể gây herpes sơ sinh, rất nguy hiểm. Cũng không hôn người khác và tránh quan hệ bằng miệng cho đến khi lành hẳn. Nguồn: https://www.nhs.uk/conditions/cold-sores/",
+    "Herpes môi ở phụ nữ mang thai, trẻ sơ sinh, người suy giảm miễn dịch: cần đi khám, có thể phải chuyển bệnh viện. Bản hiện tại thiếu nhóm mang thai và trẻ sơ sinh. Nguồn: https://www.nhs.uk/conditions/cold-sores/",
+    "Cai corticoid và sức khoẻ tinh thần: DermNet ghi 26% bị trầm cảm hoặc lo âu, 16% có ý nghĩ tự tử. Cần thêm: 'Nếu thấy tuyệt vọng hoặc có ý nghĩ tự hại, hãy tìm người giúp và đi khám ngay.' Đây là điểm thiếu quan trọng nhất của mục này. Nguồn: https://dermnetnz.org/topics/topical-corticosteroid-withdrawal",
+    "Cai corticoid: người từng uống corticoid kéo dài hoặc bôi loại mạnh trên diện rộng không nên tự ngừng đột ngột, vì có thể suy tuyến thượng thận. Cần có bác sĩ theo dõi. (Kiến thức chung, chưa đối chiếu nguồn trong lần này.)",
+    "Kem trộn, kem trắng da (nám, thâm, cai corticoid): thiếu cảnh báo thuỷ ngân. FDA nêu thuỷ ngân ngấm vào máu khi bôi nhiều lần, có thể gây hại sức khoẻ nặng và vĩnh viễn. Nhãn có thể ghi mercurous chloride, calomel, mercuric, mercurio, Hg, hoặc không ghi gì. Nguồn: https://www.fda.gov/consumers/skin-facts-what-you-need-know-about-skin-lightening-products/skin-product-safety (chỉ đọc qua kết quả tìm kiếm).",
+    "Mang thai: tretinoin, hydroquinone, tetracycline, thuốc kháng nấm uống và fluorouracil bôi đều cần cảnh báo 'không tự dùng, hỏi bác sĩ'. Mục nấm da mặt và ung thư tế bào đáy hiện chưa có dòng nào về mang thai. Phần này chưa đối chiếu, phải có nguồn trước khi phát hành.",
+    "Chốc: thiếu lời khuyên nghỉ làm, nghỉ học khi còn lây; không nấu ăn cho người khác; không tập gym hay chơi thể thao va chạm; tránh gần trẻ em, người tiểu đường, người suy giảm miễn dịch. Nguồn: https://www.nhs.uk/conditions/impetigo/",
+    "Chốc: phải dùng hết đợt thuốc dù đã đỡ. Cần khám lại nếu vết đổi khác hoặc nặng lên sau điều trị, hoặc bị lại trong vòng một năm. Nguồn: https://www.nhs.uk/conditions/impetigo/",
+    "Viêm mô bào: danh sách cấp cứu còn thiếu da lạnh, ẩm, tái nhợt và gọi không tỉnh. NHS cũng khuyên không tự lái xe đi viện. Nguồn: https://www.nhs.uk/conditions/cellulitis/",
+    "Hoá chất dính da hoặc mắt (viêm da kích ứng, lột da): cần ghi 'Rửa ngay bằng nhiều nước sạch, rồi đi khám gấp', nhất là khi dính mắt. Bản hiện tại chỉ nói đi khám. (Kiến thức sơ cứu chung, chưa đối chiếu; một số hoá chất cần xử trí riêng.)",
+    "Ung thư tế bào đáy: chưa nhắc các ung thư da khác có thể trông giống, như ung thư hắc tố và ung thư tế bào vảy, vốn nguy hiểm hơn. Cần thêm: 'Đốm đen đổi màu, hoặc cục lớn nhanh, đau: đi khám sớm, đừng tự kết luận là loại lành hơn.' (Kiến thức chung, chưa đối chiếu.)",
+    "Nên có một dòng chung trên mọi trang tham khảo: game không thay cho khám bệnh, nhìn ảnh không đủ để chẩn đoán, và không dùng lại thuốc kê đơn cũ hoặc của người khác cho mặt."
+   ]
+  }
+ },
+ {
+  "key": "complications",
+  "data": {
+   "complications": [
+    {
+     "name": "Viêm da tiếp xúc kích ứng (do dùng quá tay retinoid, acid, benzoyl peroxide)",
+     "englishName": "Irritant contact dermatitis / retinoid dermatitis",
+     "causedBy": [
+      "Bôi retinoid quá nhiều hoặc quá dày, nhất là sát mắt và môi; tretinoin gây kích ứng nhiều nhất, adapalene ít nhất",
+      "Chất kích ứng mạnh chạm da một lần",
+      "Chất kích ứng nhẹ lặp lại nhiều lần, hoặc nhiều loại dùng chồng lên nhau",
+      "Bôi retinoid lên da đang bị chàm: thuốc làm khô nên chàm nặng thêm"
+     ],
+     "timeline": [
+      {
+       "when": "Dạng cấp, sau một lần tiếp xúc mạnh; số giờ: nguồn không nêu",
+       "look": "Mảng đỏ giới hạn rõ đúng chỗ bôi, sẩn nhỏ, sưng, có thể nổi mụn nước hoặc bọng nước. Rát và đau nhiều hơn ngứa."
+      },
+      {
+       "when": "Dạng tích lũy, sau nhiều lần bôi; số ngày: nguồn không nêu",
+       "look": "Lúc đầu da khô, nứt nhẹ, bong vảy. Sau đó đỏ và ngứa."
+      },
+      {
+       "when": "Sau khi ngừng chất kích ứng; số ngày lành: nguồn không nêu",
+       "look": "Đỏ và bong giảm dần. Da sẫm màu dễ để lại vết thâm."
+      }
+     ],
+     "lastingDamage": "Thường gặp nhất là thâm sau viêm, rõ hơn ở da sẫm màu. Có thể nhiễm khuẩn thêm, hoặc da dày lên nếu kéo dài. Nguồn không nêu sẹo vĩnh viễn.",
+     "howCommon": "Đỏ, khô, bong da là tác dụng phụ đã biết của retinoid bôi; nguồn không nêu tỉ lệ trên mặt.",
+     "realLifeAction": "Ngừng chất gây kích ứng, dưỡng ẩm, chống nắng. Nếu phồng rộp, chảy dịch hoặc không đỡ thì khám da liễu. Người đang mang thai không tự dùng retinoid, hỏi bác sĩ trước.",
+     "sources": [
+      "https://dermnetnz.org/topics/irritant-contact-dermatitis",
+      "https://dermnetnz.org/topics/topical-retinoids"
+     ]
+    },
+    {
+     "name": "Viêm da tiếp xúc dị ứng",
+     "englishName": "Allergic contact dermatitis",
+     "causedBy": [
+      "Hương liệu",
+      "Chất bảo quản như methylisothiazolinone",
+      "Thuốc nhuộm tóc chứa PPD",
+      "Thành phần trong kem chống nắng hoặc xà phòng kháng khuẩn khi gặp nắng (dị ứng ánh sáng)",
+      "Chất dị ứng dính trên tay rồi quệt lên mí mắt"
+     ],
+     "timeline": [
+      {
+       "when": "24 đến 72 giờ sau khi tiếp xúc",
+       "look": "Mảng đỏ rất ngứa, ranh giới khá rõ ở chỗ chạm chất gây dị ứng. Nặng thì sưng, nổi mụn nước, rỉ dịch. Mí mắt có thể bị dù không bôi trực tiếp."
+      },
+      {
+       "when": "Vài ngày sau khi tránh được chất gây dị ứng",
+       "look": "Thường lắng dần. Bị nặng và lâu thì lành chậm hơn."
+      },
+      {
+       "when": "Nếu vẫn tiếp tục dùng; mốc thời gian: nguồn không nêu",
+       "look": "Da dày, bong vảy, ngứa kéo dài. Hiếm khi lan rộng ra ngoài vùng tiếp xúc."
+      }
+     ],
+     "lastingDamage": "Cơ địa dị ứng với chất đó thường kéo dài suốt đời, lần sau chạm một lượng rất nhỏ cũng có thể nổi lại. Có thể để lại vùng da sẫm hoặc nhạt màu. Nguồn không nêu sẹo.",
+     "howCommon": "Phổ biến trong dân số chung; nguồn không nêu tỉ lệ riêng cho mặt.",
+     "realLifeAction": "Ngừng sản phẩm nghi ngờ và giữ lại nhãn thành phần. Khám da liễu; nếu hay tái phát thì làm test áp da để tìm đúng chất. Bác sĩ có thể kê thuốc bôi chống viêm, ca nặng cần thuốc uống ngắn ngày.",
+     "sources": [
+      "https://dermnetnz.org/topics/allergic-contact-dermatitis"
+     ]
+    },
+    {
+     "name": "Phù mạch và sốc phản vệ",
+     "englishName": "Angioedema and anaphylaxis",
+     "causedBy": [
+      "Dùng thuốc hoặc chất mà bệnh nhân đã ghi là dị ứng",
+      "Các đường gây phản ứng cụ thể (tiêm, bôi, uống): chưa lấy được nguồn, xem mục chưa kiểm chứng"
+     ],
+     "timeline": [
+      {
+       "when": "Lúc khởi phát: nguồn không nêu",
+       "look": "[Chưa kiểm chứng, kiến thức chung] Môi, mí mắt, mặt sưng căng; có thể nổi mày đay; nặng thì khàn tiếng, khó thở, choáng."
+      },
+      {
+       "when": "Sau khi đã đỡ, trung vị khoảng 8 đến 11 giờ, dao động 0,2 đến 72 giờ",
+       "look": "Một số người bị đợt hai: triệu chứng quay lại dù không tiếp xúc thêm."
+      },
+      {
+       "when": "Thời gian sưng mặt xẹp hẳn: nguồn không nêu",
+       "look": "Nguồn không nêu diễn biến từng ngày của sưng mặt."
+      }
+     ],
+     "lastingDamage": "Nguồn đã xem không nêu tổn thương da lâu dài. Nguy cơ chính là tính mạng.",
+     "howCommon": "Nguồn đã xem không nêu tỉ lệ.",
+     "realLifeAction": "Gọi cấp cứu ngay (Việt Nam: 115). Adrenaline tiêm bắp là điều trị đầu tay; trì hoãn quá 30 đến 60 phút có liên quan tới nguy cơ bị đợt hai cao hơn, dù các nghiên cứu chưa thống nhất. Đỡ rồi vẫn cần ở lại theo dõi: một nghiên cứu đề nghị 8 giờ, tốt nhất 24 giờ.",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5997245/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345203/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7659525/"
+     ]
+    },
+    {
+     "name": "Bỏng hóa chất và biến chứng do lột da quá mạnh",
+     "englishName": "Chemical burn / chemical peel complications",
+     "causedBy": [
+      "Dùng acid lột quá mạnh hoặc để ăn sâu quá mức",
+      "Lột trung bình bằng TCA (thường 20 đến 35%) hoặc lột sâu bằng phenol trên người không phù hợp",
+      "Cạy vảy sau khi lột",
+      "Da sẫm màu (nhóm IV đến VI) hoặc người từng bị rối loạn sắc tố"
+     ],
+     "timeline": [
+      {
+       "when": "Lột nông: trong 48 giờ",
+       "look": "Đỏ nhẹ, đôi khi sưng nhẹ, bong như cháy nắng, thường hết trong khoảng này."
+      },
+      {
+       "when": "Lột trung bình: khoảng 1 tuần đầu",
+       "look": "Vùng lột sưng, đỏ, đóng vảy, bong mạnh hơn hẳn lột nông."
+      },
+      {
+       "when": "Lột trung bình: vài tuần tiếp theo",
+       "look": "Vẫn còn hồng đỏ nhẹ."
+      },
+      {
+       "when": "Lột sâu bằng phenol: sau khi lột; số ngày: nguồn không nêu",
+       "look": "Da nhợt, nhẵn, có thể như sáp, trông giống đeo mặt nạ."
+      },
+      {
+       "when": "Khi có biến chứng; mốc ngày: nguồn không nêu",
+       "look": "Nhiễm tụ cầu, nấm Candida hoặc herpes; da loang lổ sẫm hoặc nhạt màu; chỗ nhiễm trùng hoặc bị cạy vảy có thể thành sẹo."
+      }
+     ],
+     "lastingDamage": "Sẹo có thể vĩnh viễn. Da nhóm IV đến VI dễ bị loạn sắc tố, sẹo phì đại, sẹo lồi hơn. Phenol ngấm vào máu có thể gây rối loạn nhịp tim nguy hiểm tính mạng.",
+     "howCommon": "Nguồn không nêu tỉ lệ.",
+     "realLifeAction": "Lột trung bình và lột sâu phải do bác sĩ thực hiện. Sau lột: không cạy vảy, dưỡng ẩm, tránh nắng kỹ nhất trong 6 tháng đầu. Đau tăng, chảy mủ, nổi mụn nước hoặc loét thì đi khám ngay.",
+     "sources": [
+      "https://dermnetnz.org/topics/chemical-peels"
+     ]
+    },
+    {
+     "name": "Da hư do bôi corticoid kéo dài và bùng phát sau khi ngừng",
+     "englishName": "Topical corticosteroid damage and withdrawal",
+     "causedBy": [
+      "Bôi corticoid loại vừa đến mạnh trong thời gian dài, nhất là trên mặt (97% ca có bôi mặt)",
+      "63% ca có thời gian dùng từ 6 tháng trở lên",
+      "Dùng kem corticoid để làm sáng da hoặc vì thẩm mỹ",
+      "Ngừng thuốc sau khi đã dùng lâu"
+     ],
+     "timeline": [
+      {
+       "when": "Trong lúc còn bôi",
+       "look": "Da nhìn có vẻ bình thường hoặc gần bình thường. Dùng lâu có thể mỏng da, dễ bầm, nổi mạch máu nhỏ."
+      },
+      {
+       "when": "Sau ngừng 48 giờ đến hơn 3 tháng, đợt cấp thường bắt đầu sau vài ngày",
+       "look": "Mặt đỏ rực lan tỏa, nóng rát, sưng, có thể rỉ dịch. Mũi và vùng quanh miệng có thể không đỏ. Ở da sẫm màu có thể là xám hoặc sạm thay vì đỏ."
+      },
+      {
+       "when": "Giai đoạn kế tiếp; số ngày: nguồn không nêu",
+       "look": "Da khô, ngứa, bong vảy nhiều. Dạng do dùng kem thẩm mỹ thường nổi sẩn và mụn mủ, ít rát và ít sưng hơn."
+      },
+      {
+       "when": "Trong 3 tháng",
+       "look": "77% người bệnh hồi phục. Da còn nhạy cảm, thỉnh thoảng bùng lại."
+      },
+      {
+       "when": "Tới 5 năm ở một số ít người",
+       "look": "Các đợt đỏ rát kéo dài, tái đi tái lại."
+      }
+     ],
+     "lastingDamage": "Phần lớn da dần trở lại như trước. Nguồn không khẳng định có tổn thương vĩnh viễn từ đợt bùng phát.",
+     "howCommon": "DermNet coi là hiếm; tỉ lệ thật chưa rõ.",
+     "realLifeAction": "Không tự bôi corticoid lên mặt lâu ngày. Đã dùng lâu thì gặp bác sĩ da liễu để được hướng dẫn cách dừng (ngừng hẳn hay giảm dần vẫn còn tranh luận). Có thể cần dưỡng ẩm, chườm lạnh và thuốc theo từng dạng; chưa cách nào được chứng minh là rút ngắn được thời gian.",
+     "sources": [
+      "https://dermnetnz.org/topics/topical-corticosteroid-withdrawal",
+      "https://dermnetnz.org/topics/tinea-incognito"
+     ]
+    },
+    {
+     "name": "Teo da, lõm da sau tiêm corticoid",
+     "englishName": "Lipoatrophy and skin atrophy after intralesional steroid injection",
+     "causedBy": [
+      "Tiêm corticoid vào nốt mụn, sẹo hoặc da mặt"
+     ],
+     "timeline": [
+      {
+       "when": "Ngay sau tiêm",
+       "look": "Nguồn không nêu có vết lõm ở thời điểm này. Nhiễm trùng được xếp vào nhóm biến chứng sớm."
+      },
+      {
+       "when": "Vài tuần sau tiêm",
+       "look": "Chỗ tiêm lõm xuống do mất lớp mỡ dưới da."
+      },
+      {
+       "when": "Mốc thời gian: nguồn không nêu",
+       "look": "Có thể kèm mảng trắng nhạt màu và mạch máu nhỏ nổi trên da."
+      },
+      {
+       "when": "Về lâu dài",
+       "look": "Vết lõm có thể vĩnh viễn. Mảng trắng có thể tự hết hoặc tồn tại lâu dài."
+      }
+     ],
+     "lastingDamage": "Lõm da có thể vĩnh viễn; mảng trắng có thể kéo dài.",
+     "howCommon": "Là tác dụng phụ muộn thường gặp nhất của kiểu tiêm này; nguồn không nêu tỉ lệ phần trăm.",
+     "realLifeAction": "Không tự tiêm hoặc nhờ người không có chuyên môn tiêm. Nếu bị lõm hay trắng da thì khám da liễu để theo dõi. Mạch máu nổi có thể điều trị bằng laser hoặc IPL.",
+     "sources": [
+      "https://dermnetnz.org/topics/intralesional-steroid-injection"
+     ]
+    },
+    {
+     "name": "Tắc mạch do tiêm filler (hoại tử da, có thể mù mắt)",
+     "englishName": "Filler-induced vascular occlusion, skin necrosis, vision loss",
+     "causedBy": [
+      "Filler lọt vào hoặc chèn mạch máu; vùng nguy cơ cao nhất là giữa hai lông mày, mũi và trán",
+      "Mũi chiếm gần một nửa số ca biến chứng mạch máu trong một phân tích gộp"
+     ],
+     "timeline": [
+      {
+       "when": "Trong lúc tiêm hoặc ngay sau đó",
+       "look": "Đau đột ngột, đau hơn mức bình thường. Da trắng bệch, có thể chỉ vài giây hoặc kéo dài."
+      },
+      {
+       "when": "Nhanh sau đó, kéo dài 24 đến 36 giờ theo một tài liệu; tài liệu khác ghi trong 72 giờ",
+       "look": "Da nổi vân tím dạng lưới, ấn vào thì hồng lại chậm. Khoảng 24 giờ có thể xanh tím lốm đốm (theo một ca báo cáo)."
+      },
+      {
+       "when": "Khoảng ngày thứ 3",
+       "look": "Nổi nhiều mụn mủ nhỏ trên vùng da tím, rất dễ nhầm với mụn hoặc nhiễm trùng."
+      },
+      {
+       "when": "Ngày 5 đến 10",
+       "look": "Da chết: sẫm đen, có thể phồng rộp và loét."
+      },
+      {
+       "when": "Sau đó; số ngày: nguồn không nêu",
+       "look": "Vảy đen khô cứng, bong ra để lại vết loét rồi thành sẹo."
+      },
+      {
+       "when": "Khoảng ngày 21 ở một ca được xử lý sớm",
+       "look": "Hồi phục hoàn toàn, không sẹo, không lõm."
+      }
+     ],
+     "lastingDamage": "Sẹo và mất mô nếu xử lý muộn. Nếu tắc mạch nuôi mắt thì thường mù vĩnh viễn; khoảng 44% ca mù có kèm hoại tử da.",
+     "howCommon": "Hiếm, số liệu chênh nhau: khoảng 0,001 đến 0,005%, có nơi ghi dưới 0,1% cho biến chứng mạch máu; tắc mạch mắt khoảng 1 trên 100.000 lần tiêm. Nhiều tài liệu cho rằng bị báo cáo thiếu.",
+     "realLifeAction": "Đây là cấp cứu. Đau bất thường, da trắng bệch hoặc nổi vân tím sau tiêm filler thì tới bệnh viện ngay, không chờ sang hôm sau. Với filler hyaluronic acid, bác sĩ dùng hyaluronidase; càng sớm càng tốt, tốt nhất trong vài giờ đầu. Mờ mắt, mất thị lực, đau mắt thì đi cấp cứu ngay.",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8211329/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9458226/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797778/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13881078",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6624005/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256399/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427155/"
+     ]
+    },
+    {
+     "name": "Nhiễm trùng da, áp xe, viêm mô tế bào sau nặn mụn",
+     "englishName": "Skin infection, abscess and cellulitis after squeezing",
+     "causedBy": [
+      "Nặn nhọt hoặc mụn mủ, nhất là ở môi và mũi",
+      "Dụng cụ không sạch (chưa lấy được nguồn riêng cho ý này)"
+     ],
+     "timeline": [
+      {
+       "when": "Trong 5 ngày sau khi nặn, theo một ca nhọt ở môi",
+       "look": "Sưng lan nhanh ra một bên mặt và môi dưới. Ca này rất nặng, có hoại tử mô, không phải diễn biến thường gặp."
+      },
+      {
+       "when": "Trong cùng ca đó, sốt đã 3 ngày khi tới khám",
+       "look": "Mặt sưng nhiều kèm sốt."
+      },
+      {
+       "when": "Diễn biến từng ngày của áp xe và viêm mô tế bào thông thường: nguồn không nêu",
+       "look": "[Chưa kiểm chứng, kiến thức chung] Da đỏ, nóng, đau, sưng lan dần; áp xe là cục mềm chứa mủ ở giữa."
+      }
+     ],
+     "lastingDamage": "Có thể để lại sẹo; ca nặng có thể mất mô. Nguồn đã xem không nêu tỉ lệ.",
+     "howCommon": "Nguồn đã xem không nêu.",
+     "realLifeAction": "Không nặn nhọt ở mũi, môi. Đỏ sưng lan rộng, đau tăng hoặc sốt thì đi khám ngay. Đau đầu dữ, sưng mắt hoặc nhìn đôi thì đi cấp cứu.",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10810409/"
+     ]
+    },
+    {
+     "name": "Huyết khối xoang hang (nhiễm trùng lan ra sau mắt)",
+     "englishName": "Septic cavernous sinus thrombosis",
+     "causedBy": [
+      "Nhọt ở mũi, được cho là nguyên nhân hay gặp nhất (khoảng 50%)",
+      "Viêm xoang (khoảng 30%)",
+      "Nhiễm trùng răng (khoảng 10%)"
+     ],
+     "timeline": [
+      {
+       "when": "Khoảng 4 đến 10 ngày sau ổ nhiễm ban đầu, theo một loạt ca trẻ em có nguồn từ mũi",
+       "look": "Đau đầu dữ dội, sốt, có thể nôn."
+      },
+      {
+       "when": "Tiếp theo; số giờ hoặc ngày: nguồn không nêu",
+       "look": "Một mắt sưng và lồi ra, có thể sang cả hai mắt. Mắt khó cử động do liệt dây thần kinh."
+      },
+      {
+       "when": "Trong 30 ngày đầu",
+       "look": "Giai đoạn nguy cơ tử vong cao nhất."
+      }
+     ],
+     "lastingDamage": "Khoảng 50% người sống sót còn di chứng dây thần kinh vận động mắt; dưới 20% giảm thị lực ở mức nào đó.",
+     "howCommon": "Rất hiếm: ước tính 0,2 đến 1,6 ca trên 100.000 người mỗi năm. Tử vong tùy nguồn: khoảng 8 đến 13% (StatPearls), 20 đến 30%, hoặc khoảng 1 trên 3 (Cleveland Clinic).",
+     "realLifeAction": "Gọi cấp cứu ngay nếu sau nhọt hoặc mụn ở mặt mà đau đầu dữ, sốt, sưng hoặc lồi mắt, nhìn đôi. Cần nằm viện điều trị.",
+     "sources": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK448177/",
+      "https://my.clevelandclinic.org/health/diseases/23520-cavernous-sinus-thrombosis",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4298578/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5120738/"
+     ]
+    },
+    {
+     "name": "Herpes lan rộng trên mặt (gồm chàm bội nhiễm herpes)",
+     "englishName": "Spreading facial herpes simplex / eczema herpeticum",
+     "causedBy": [
+      "Lột da mặt: nhiễm herpes là một biến chứng đã được ghi nhận",
+      "Cạy nặn hoặc bôi corticoid lên vùng đang có herpes (chưa kiểm chứng nguồn)"
+     ],
+     "timeline": [
+      {
+       "when": "Mốc khởi phát: nguồn không nêu",
+       "look": "[Chưa kiểm chứng, kiến thức chung] Từng chùm mụn nước nhỏ trên nền đỏ, đau hoặc rát."
+      },
+      {
+       "when": "Mốc lan rộng: nguồn không nêu",
+       "look": "[Chưa kiểm chứng, kiến thức chung] Mụn nước vỡ thành vết trợt tròn nhỏ, đều nhau, như bị đục lỗ, rồi đóng vảy; có thể kèm sốt."
+      },
+      {
+       "when": "Thời gian lành: nguồn không nêu",
+       "look": "Nguồn không nêu."
+      }
+     ],
+     "lastingDamage": "Nguồn đã xem không nêu riêng cho herpes. Sau lột da, chỗ bị nhiễm trùng có thể thành sẹo.",
+     "howCommon": "Nguồn không nêu.",
+     "realLifeAction": "Không cạy, không tự bôi corticoid lên chùm mụn nước. Khám sớm để được dùng thuốc kháng virus; mụn nước gần mắt, lan nhanh hoặc kèm sốt thì đi khám gấp. Trước khi lột sâu, bác sĩ có thể cho thuốc kháng virus phòng ngừa.",
+     "sources": [
+      "https://dermnetnz.org/topics/chemical-peels"
+     ]
+    },
+    {
+     "name": "Nấm da ẩn danh (nấm da bị corticoid che lấp)",
+     "englishName": "Tinea incognito (tinea incognita)",
+     "causedBy": [
+      "Bôi corticoid lên vùng nấm da vì tưởng là chàm hoặc viêm da",
+      "Thuốc bôi ức chế calcineurin cũng có thể gây ra"
+     ],
+     "timeline": [
+      {
+       "when": "Lúc mới bôi corticoid; số ngày: nguồn không nêu",
+       "look": "Đỡ ngứa nên tưởng đã khỏi, nhưng nấm vẫn lan."
+      },
+      {
+       "when": "Tiếp tục bôi; số tuần: nguồn không nêu",
+       "look": "Mảng rộng hơn, bờ bớt gồ, ít vảy, nhiều mụn mủ hơn, dễ kích ứng. Không còn hình vòng nấm điển hình."
+      },
+      {
+       "when": "Bôi lâu dài",
+       "look": "Thêm dấu hiệu của corticoid: da mỏng, dễ bầm, nổi mạch máu nhỏ."
+      },
+      {
+       "when": "Vài ngày sau khi ngừng mọi loại kem",
+       "look": "Là lúc cạo vảy da soi tìm nấm dễ ra kết quả nhất."
+      }
+     ],
+     "lastingDamage": "Da mỏng và nổi mạch máu nếu bôi corticoid lâu. Nguồn đã xem không nêu mức độ hồi phục.",
+     "howCommon": "Nguồn đã xem không nêu.",
+     "realLifeAction": "Ngừng corticoid bôi, khám da liễu để cạo da soi nấm, rồi dùng thuốc kháng nấm theo chỉ định.",
+     "sources": [
+      "https://dermnetnz.org/topics/tinea-incognito",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11172699/"
+     ]
+    },
+    {
+     "name": "Hội chứng Stevens-Johnson và hoại tử thượng bì nhiễm độc",
+     "englishName": "Stevens-Johnson syndrome / toxic epidermal necrolysis (SJS/TEN)",
+     "causedBy": [
+      "Kháng sinh, khoảng 40% ca: cotrimoxazole, penicillin, cephalosporin",
+      "Thuốc chống co giật: carbamazepine, lamotrigine, phenytoin, phenobarbital",
+      "Allopurinol, paracetamol, nevirapine, thuốc giảm viêm nhóm oxicam",
+      "Khoảng 20% ca không tìm ra thuốc gây bệnh"
+     ],
+     "timeline": [
+      {
+       "when": "Sau khi bắt đầu thuốc: đa số vài ngày đến 1 tháng; kháng sinh thường trong tuần đầu; thuốc chống co giật tới 2 tháng",
+       "look": "Chưa có gì trên da, nên dễ quên mất thuốc đã uống."
+      },
+      {
+       "when": "Vài ngày trước khi nổi ban",
+       "look": "Giống cúm: sốt trên 39 độ C, đau họng, sổ mũi, ho, mắt đỏ, đau người."
+      },
+      {
+       "when": "Trong vài giờ đến vài ngày",
+       "look": "Ban đỏ đau rát, bắt đầu ở thân rồi lan lên mặt và tay chân. Đốm đỏ tím, hình bia bắn, bọng nước nhão. Môi đỏ, đóng vảy, miệng loét đau; mắt đỏ, dính, sợ ánh sáng."
+      },
+      {
+       "when": "Khoảng ngày thứ 4",
+       "look": "Lan rộng nhất. Bọng nước nhập lại, da tuột thành mảng."
+      },
+      {
+       "when": "Ngày 8 đến 12",
+       "look": "Kết thúc giai đoạn cấp."
+      },
+      {
+       "when": "Vài tuần",
+       "look": "Da non mọc lại, vùng bị nhẹ bong vảy. Mắt và các chỗ khác có thể mất vài tuần đến vài tháng."
+      }
+     ],
+     "lastingDamage": "Loạn sắc tố, sẹo, rụng móng. Mắt có thể khô nặng, sẹo giác mạc, thậm chí mù. Tử vong: SJS tới 10%, TEN ít nhất 30%.",
+     "howCommon": "Rất hiếm: SJS khoảng 1 đến 2 ca, TEN khoảng 0,4 đến 1,2 ca trên một triệu người mỗi năm. Người nhiễm HIV gặp nhiều hơn khoảng 100 lần.",
+     "realLifeAction": "Đang dùng thuốc mới mà sốt, ban đau, loét miệng, đỏ mắt hoặc tuột da thì đi cấp cứu ngay và mang theo toàn bộ thuốc. Bác sĩ sẽ cho ngừng thuốc nghi ngờ và điều trị ở hồi sức hoặc khoa bỏng. Sau này phải tránh thuốc đó và các thuốc có cấu trúc gần giống.",
+     "sources": [
+      "https://dermnetnz.org/topics/stevens-johnson-syndrome-toxic-epidermal-necrolysis"
+     ]
+    },
+    {
+     "name": "Bỏng do laser hoặc ánh sáng xung mạnh (IPL)",
+     "englishName": "Laser / IPL burn",
+     "causedBy": [
+      "Đặt năng lượng quá cao: lỗi hay gặp nhất ở người làm không phải bác sĩ (62,8% ca)",
+      "Làm mát da không đủ",
+      "Da sẫm màu"
+     ],
+     "timeline": [
+      {
+       "when": "Khoảng 2 đến 48 giờ sau IPL",
+       "look": "Phản ứng thông thường: đỏ, hơi sưng. Một nghiên cứu ghi đỏ kéo dài trung bình 3,91 ngày."
+      },
+      {
+       "when": "24 đến 48 giờ",
+       "look": "Vùng đốm nâu được chiếu đóng vảy, bong trong vòng 7 ngày; đây là diễn biến thường gặp sau IPL trị đốm nâu."
+      },
+      {
+       "when": "Khi bị bỏng; mốc giờ: nguồn không nêu",
+       "look": "Phồng rộp và đóng vảy, được coi là dấu hiệu năng lượng quá cao hoặc làm mát kém."
+      },
+      {
+       "when": "Khoảng tuần thứ 4 sau laser bóc tách",
+       "look": "Bắt đầu sạm da, mờ dần trong nhiều tháng."
+      },
+      {
+       "when": "15 ngày đến 2 tháng (sạm) và 1 đến 3 tháng (nhạt màu) sau IPL, theo một nhóm 217 người",
+       "look": "Vùng da sẫm hoặc trắng nhạt rồi mờ dần."
+      }
+     ],
+     "lastingDamage": "Ít gặp nhưng có thể mất sắc tố vĩnh viễn, thay đổi bề mặt da, sẹo phì đại hoặc sẹo lồi, nhất là ở da sẫm màu.",
+     "howCommon": "Sau IPL, một tổng quan ghi đỏ da 24%, sạm da 18%, phồng rộp 7%. Sạm da sau laser CO2 bóc tách 37% trong một nghiên cứu. Số liệu phần lớn từ nghiên cứu nhỏ.",
+     "realLifeAction": "Phồng rộp, đau nhiều hoặc rỉ dịch sau laser thì liên hệ bác sĩ ngay, không chọc bọng nước, không cạy vảy, tránh nắng. Chọn nơi có bác sĩ da liễu, nói rõ màu da và tiền sử thâm sẹo.",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070971/",
+      "https://www.ncbi.nlm.nih.gov/sites/books/NBK532248/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13719730",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12433457/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844008/"
+     ]
+    },
+    {
+     "name": "Tăng sắc tố sau viêm (vết thâm)",
+     "englishName": "Post-inflammatory hyperpigmentation",
+     "causedBy": [
+      "Mụn, viêm da kích ứng hoặc dị ứng",
+      "Lột da, laser, IPL",
+      "Da sẫm màu dễ bị và thấy rõ hơn"
+     ],
+     "timeline": [
+      {
+       "when": "Khi tình trạng viêm lắng xuống; số ngày: nguồn không nêu",
+       "look": "Đốm hoặc mảng phẳng sẫm màu đúng chỗ từng viêm. Sờ không gồ, không lõm."
+      },
+      {
+       "when": "Khoảng tuần thứ 4 nếu do laser bóc tách",
+       "look": "Vùng đã làm laser sạm lại."
+      },
+      {
+       "when": "Trong 3 tháng, với loại do thủ thuật",
+       "look": "Một nghiên cứu ghi 90% người bị đã hết."
+      },
+      {
+       "when": "Với vết thâm do mụn: nguồn không nêu số tháng cụ thể",
+       "look": "Nhạt dần theo thời gian."
+      }
+     ],
+     "lastingDamage": "Không phải sẹo thật, thường tự mờ dần.",
+     "howCommon": "Thường gặp hơn ở da sẫm màu; nguồn đã xem không nêu tỉ lệ chung.",
+     "realLifeAction": "Điều trị nguyên nhân gây viêm trước, không nặn cạy, chống nắng hằng ngày. Thâm lâu không mờ hoặc không chắc là thâm thì khám da liễu.",
+     "sources": [
+      "https://dermnetnz.org/topics/acne-scarring",
+      "https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms",
+      "https://dermnetnz.org/topics/irritant-contact-dermatitis"
+     ]
+    },
+    {
+     "name": "Sẹo phì đại và sẹo lồi",
+     "englishName": "Hypertrophic scar and keloid",
+     "causedBy": [
+      "Da bị tổn thương sâu: mụn viêm nặng, bỏng, vết cắt, lột da, laser",
+      "Da nhóm IV đến VI có nguy cơ cao hơn sau lột da"
+     ],
+     "timeline": [
+      {
+       "when": "Sẹo phì đại: khoảng 4 đến 8 tuần sau khi vết thương khép miệng",
+       "look": "Sẹo gồ lên nhưng nằm trong đúng ranh giới vết thương cũ."
+      },
+      {
+       "when": "Sẹo phì đại: thêm 6 đến 8 tháng",
+       "look": "Tiếp tục to lên rồi đứng lại."
+      },
+      {
+       "when": "Sẹo lồi: khoảng 3 tháng đến vài năm sau tổn thương; có nguồn ghi từ vài tuần",
+       "look": "Khối gồ chắc, lan ra ngoài vết thương cũ và tiếp tục lớn."
+      }
+     ],
+     "lastingDamage": "Sẹo lồi không tự xẹp. Sẹo phì đại ngừng lớn sau một thời gian.",
+     "howCommon": "Nguồn đã xem không nêu tỉ lệ.",
+     "realLifeAction": "Khám da liễu sớm khi sẹo bắt đầu gồ lên. Người từng bị sẹo lồi nên báo bác sĩ trước mọi thủ thuật trên mặt và không tự cắt bỏ sẹo.",
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7818137/",
+      "https://my.clevelandclinic.org/health/diseases/21466-hypertrophic-scar",
+      "https://dermnetnz.org/topics/chemical-peels"
+     ]
+    },
+    {
+     "name": "Sẹo rỗ (sẹo lõm sau mụn)",
+     "englishName": "Atrophic (pitted) acne scars",
+     "causedBy": [
+      "Mụn viêm sâu làm mất mô dưới da",
+      "Nặn, cạy mụn hoặc cạy vảy (nguồn đã xem nêu việc cạy vảy sau lột da gây sẹo)"
+     ],
+     "timeline": [
+      {
+       "when": "Mốc bắt đầu: nguồn không nêu",
+       "look": "Khi mụn viêm lành, da không đầy lại như cũ mà lõm xuống."
+      },
+      {
+       "when": "Khi đã hình thành",
+       "look": "Ba dạng: đáy nhọn (hố nhỏ, sâu, hẹp), đáy vuông (bờ rõ, đáy phẳng), lượn sóng (lõm nông, mềm)."
+      }
+     ],
+     "lastingDamage": "Là mất mô thật, khác với vết thâm phẳng tự mờ. Nguồn đã xem không nêu khả năng tự hết.",
+     "howCommon": "Trong các sẹo lõm: đáy nhọn khoảng 60 đến 70%, đáy vuông 20 đến 30%, lượn sóng 15 đến 25%. Tỉ lệ người bị mụn có sẹo: nguồn đã xem không nêu.",
+     "realLifeAction": "Điều trị mụn viêm sớm và không nặn. Đã có sẹo thì khám da liễu để chọn cách làm hợp từng dạng sẹo và màu da.",
+     "sources": [
+      "https://dermnetnz.org/topics/acne-scarring",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2958495",
+      "https://www.aad.org/public/diseases/acne/derm-treat/scars/symptoms"
+     ]
+    }
+   ],
+   "unverified": [
+    "Mức độ đọc nguồn: chỉ các trang DermNet về viêm da kích ứng, viêm da dị ứng, retinoid, lột da, ngừng corticoid, tiêm corticoid và SJS/TEN là được mở và đọc qua bản tóm tắt tự động. Các bài PMC, StatPearls, Cleveland Clinic, AAD, DermNet về nấm ẩn danh và sẹo mụn chỉ xem qua phần tóm tắt kết quả tìm kiếm, chưa mở toàn văn. Nên mở lại trước khi đưa số vào trang tham khảo trong game.",
+    "Với các mục filler, laser, sẹo, vết thâm và sốc phản vệ: tóm tắt tìm kiếm không phải lúc nào cũng ghi con số nào thuộc bài nào. Danh sách nguồn là các bài trong kết quả đó, chưa khớp từng con số với từng bài.",
+    "Hai trang StatPearls về sốc phản vệ (NBK482124) và lột da hóa chất (NBK547752) không đọc được vì trang chặn truy cập tự động. Không dùng số liệu nào từ hai trang này.",
+    "Phù mạch và sốc phản vệ: chưa có nguồn cho thời điểm khởi phát sau khi tiêm, bôi hoặc uống, hình ảnh mặt sưng, thời gian sưng xẹp và tỉ lệ gặp. Phần mô tả hình ảnh trong mục là kiến thức chung.",
+    "Herpes lan rộng và chàm bội nhiễm herpes: chưa tìm được nguồn cho hình ảnh, mốc ngày, thời gian lành, sẹo, và việc cạy nặn hay corticoid làm lan. Phần mô tả là kiến thức chung. Mục này cần tra lại trước khi dùng.",
+    "Áp xe và viêm mô tế bào thông thường ở mặt: chưa có nguồn cho diễn biến từng ngày, tỉ lệ gặp và vai trò của dụng cụ bẩn. Mốc 5 ngày chỉ lấy từ một ca rất nặng.",
+    "Kích ứng do retinoid, acid, benzoyl peroxide: DermNet không nêu ngày bắt đầu, ngày nặng nhất hay ngày hết. Trang đã đọc cũng không nói riêng về acid và benzoyl peroxide trên mặt.",
+    "Bỏng hóa chất thật sự do lột quá sâu: DermNet không mô tả diễn biến từng ngày, lớp trắng trên da khi lột (frosting) hay thời gian lành. Các mốc trong mục là diễn biến bình thường sau lột, không phải của vết bỏng.",
+    "Vết lõm sau tiêm corticoid: nguồn không nêu bao lâu thì đầy lại ở người có hồi phục.",
+    "Da mỏng và nổi mạch máu do bôi corticoid lên mặt: chưa có mốc bao nhiêu tuần thì xuất hiện, hay có hồi phục không.",
+    "Nấm da ẩn danh: chưa có mốc ngày hoặc tuần cho từng giai đoạn.",
+    "Vết thâm: chưa có khoảng thời gian chung đáng tin. Con số 90% hết trong 3 tháng chỉ áp dụng cho thâm sau thủ thuật trong một nghiên cứu.",
+    "Filler: tài liệu không thống nhất về thời gian nổi vân tím (24 đến 36 giờ hoặc 72 giờ) và tỉ lệ gặp. Khung giờ tốt nhất cho hyaluronidase (dưới 4 đến 6 giờ, hoặc trong 24 đến 48 giờ) chủ yếu dựa trên ca bệnh, thử nghiệm trên động vật và ý kiến chuyên gia.",
+    "Huyết khối xoang hang: khoảng 4 đến 10 ngày lấy từ một loạt ca trẻ em, chưa chắc đúng cho người lớn. Tỉ lệ tử vong chênh nhau nhiều giữa các nguồn.",
+    "Sẹo rỗ: hình dáng ba dạng sẹo là kiến thức chung. Tỉ lệ 60 đến 70% có nơi tính trên mọi loại sẹo mụn, không chỉ sẹo lõm. Chưa có mốc thời gian hình thành.",
+    "Phần lời khuyên ngoài đời: một số ý như gọi 115, không chọc bọng nước, không nặn nhọt ở mũi môi, mang theo thuốc khi đi cấp cứu, không tự cắt sẹo là lời khuyên an toàn chung, chưa lấy từ nguồn đã dẫn. Nên nhờ bác sĩ da liễu duyệt trước khi phát hành."
+   ]
+  },
+  "check": {
+   "checkedClaims": 27,
+   "corrections": [
+    {
+     "item": "Herpes lan rộng / chàm bội nhiễm herpes: cả phần diễn biến và \"Khám sớm để được dùng thuốc kháng virus\"",
+     "problem": "Bản gốc để trống mọi mốc thời gian và chỉ khuyên khám sớm. DermNet có đủ số liệu và xếp bệnh này vào nhóm ít ỏi các cấp cứu da liễu. Viết nhẹ như bản gốc dễ làm người đọc chần chừ.",
+     "corrected": "Bắt đầu 5 đến 12 ngày sau khi tiếp xúc với người mang virus herpes. Nổi từng chùm mụn nước trông giống hệt nhau, ngứa và đau, có lõm ở giữa, dịch vàng trong, đục mủ hoặc lẫn máu; hay gặp ở mặt và cổ, kèm sốt, mệt, nổi hạch. Mụn mới tiếp tục mọc và lan trong 7 đến 10 ngày, vỡ thành vết trợt đóng vảy. Lành sau 2 đến 6 tuần. Ca nặng có thể để lại sẹo trắng nhỏ lâu dài. Có thể nhiễm khuẩn thêm, lan tới mắt, não, phổi, gan, hiếm khi tử vong. Đây là cấp cứu da liễu: đi khám ngay để được dùng thuốc kháng virus sớm. Mí mắt hoặc mắt bị ảnh hưởng thì cần bác sĩ mắt khám.",
+     "source": "https://dermnetnz.org/topics/eczema-herpeticum",
+     "severity": "high"
+    },
+    {
+     "item": "Tắc mạch do filler: tổn thương lâu dài và dấu hiệu phải đi cấp cứu",
+     "problem": "Bản gốc chỉ nêu sẹo, mất mô và mù. FDA còn nêu đột quỵ và tử vong. Danh sách dấu hiệu cũng thiếu da chuyển xám hoặc xanh và các dấu hiệu đột quỵ.",
+     "corrected": "Filler lọt vào mạch máu có thể gây chết mô, mù, đột quỵ và tử vong; tổn thương có thể vĩnh viễn. Đi cấp cứu ngay nếu trong hoặc ngay sau khi tiêm có: đau bất thường, da gần chỗ tiêm chuyển trắng, xám hoặc xanh, thay đổi thị lực, đột ngột khó nói, tê hoặc yếu mặt, tay, chân, méo mặt, đau đầu dữ, chóng mặt hoặc lú lẫn.",
+     "source": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+     "severity": "high"
+    },
+    {
+     "item": "Huyết khối xoang hang: \"Nhọt ở mũi là nguyên nhân hay gặp nhất (khoảng 50%), viêm xoang 30%, răng 10%\"",
+     "problem": "Trái với phần trích của chính StatPearls: viêm xoang, nhất là xoang bướm và xoang sàng, có thể là nguồn hay gặp nhất. Kết quả tìm kiếm cũng ghi bệnh thường bắt nguồn từ các xoang cạnh mũi, ít hơn từ tai, răng, họng. Lần tra này không thấy nguồn nào cho bộ số 50/30/10. Trang StatPearls chặn truy cập tự động nên chỉ đọc được phần trích trong kết quả tìm kiếm.",
+     "corrected": "Thường do nhiễm trùng ở mặt hoặc sọ lan vào: hay gặp nhất là viêm xoang, ngoài ra là nhọt ở mặt, áp xe răng, viêm tai. Tụ cầu vàng gây tới 70% số ca. Bỏ các con số 50%, 30%, 10%.",
+     "source": "https://www.ncbi.nlm.nih.gov/books/NBK448177/ (phần trích tìm kiếm); https://my.clevelandclinic.org/health/diseases/23520-cavernous-sinus-thrombosis",
+     "severity": "medium"
+    },
+    {
+     "item": "Huyết khối xoang hang: \"Khoảng 4 đến 10 ngày\" theo một loạt ca trẻ em",
+     "problem": "Bệnh nhân trong game là người lớn, trong khi Cleveland Clinic có mốc chung không giới hạn ở trẻ em. Mô tả đau đầu còn thiếu đặc điểm giúp nhận ra.",
+     "corrected": "Thường 5 đến 10 ngày sau một nhiễm trùng ở mặt hoặc sọ không được điều trị. Dấu hiệu sớm: đau đầu dữ, nhói, thường quanh hoặc sau mắt, nặng dần dù đã uống thuốc giảm đau. Sau đó mắt sưng hoặc lồi, sụp mí, đau hoặc khó đảo mắt, nhìn mờ, nhìn đôi, tê mặt, sốt, co giật. Không chữa thì lú lẫn, hôn mê, tử vong.",
+     "source": "https://my.clevelandclinic.org/health/diseases/23520-cavernous-sinus-thrombosis",
+     "severity": "medium"
+    },
+    {
+     "item": "Huyết khối xoang hang: \"Khoảng 50% còn di chứng dây thần kinh vận động mắt; dưới 20% giảm thị lực\"",
+     "problem": "Viết như số chắc chắn nhưng các nguồn lệch nhau. Cleveland Clinic ghi gần 20% người sống sót có vấn đề về mắt và tổn thương thần kinh. Kết quả tìm kiếm cho một loạt 27 ca năm 2024 ghi gần một phần ba có di chứng mắt vĩnh viễn. Không xác nhận được con số 50%.",
+     "corrected": "Di chứng ở mắt và dây thần kinh khá thường gặp; tùy nguồn, từ gần 20% đến gần một phần ba số người bệnh. Có thể mất thị lực một hoặc hai mắt, co giật, viêm màng não, đột quỵ.",
+     "source": "https://my.clevelandclinic.org/health/diseases/23520-cavernous-sinus-thrombosis; https://pubmed.ncbi.nlm.nih.gov/38654412/ (phần trích tìm kiếm)",
+     "severity": "low"
+    },
+    {
+     "item": "Lột da nông: \"Trong 48 giờ: đỏ nhẹ, sưng nhẹ, bong như cháy nắng, thường hết trong khoảng này\"",
+     "problem": "Gộp sai. Theo DermNet, chỉ đỏ và sưng hết trong 48 giờ. Bong da được tả riêng và không có số ngày. Nếu game cho hết bong sau 2 ngày, người đọc dễ tưởng bong lâu hơn là bất thường rồi cạy da.",
+     "corrected": "Đỏ và sưng nhẹ thường hết trong 48 giờ. Da bong giống sau cháy nắng; số ngày bong: nguồn không nêu.",
+     "source": "https://dermnetnz.org/topics/chemical-peels",
+     "severity": "medium"
+    },
+    {
+     "item": "Sẹo phì đại: \"Tiếp tục to lên rồi đứng lại\", \"ngừng lớn sau một thời gian\"",
+     "problem": "Thiếu điểm khác biệt quan trọng nhất với sẹo lồi: sẹo phì đại thường tự cải thiện và dễ đáp ứng điều trị hơn. Viết như bản gốc khiến người đọc tưởng sẹo giữ nguyên mãi.",
+     "corrected": "Sẹo phì đại thường xuất hiện trong vài tuần sau tổn thương, nằm trong ranh giới vết thương, thường tự xẹp bớt theo thời gian và đáp ứng điều trị tốt hơn. Sẹo lồi có thể xuất hiện sau nhiều tháng đến nhiều năm, thường không tự hết và khó chữa.",
+     "source": "https://dermnetnz.org/topics/keloid-and-hypertrophic-scar",
+     "severity": "medium"
+    },
+    {
+     "item": "Sẹo lồi: chỉ nêu nhóm da IV đến VI có nguy cơ cao",
+     "problem": "Con số đó là của biến chứng sau lột da. Với sẹo lồi nói chung, DermNet ghi nhóm III đến VI. Người đọc da nhóm III dễ tưởng mình không có nguy cơ.",
+     "corrected": "Sẹo lồi gặp nhiều hơn ở da nhóm III đến VI. Sau lột da, nhóm IV đến VI có nguy cơ sẹo và loạn sắc tố cao hơn.",
+     "source": "https://dermnetnz.org/topics/keloid-and-hypertrophic-scar",
+     "severity": "low"
+    },
+    {
+     "item": "Sốc phản vệ: \"một nghiên cứu đề nghị 8 giờ, tốt nhất 24 giờ\"",
+     "problem": "Đây là đề nghị của một nghiên cứu, không nên đưa thành mốc chung. Phân tích gộp năm 2015 (27 nghiên cứu, 4.114 người) kết luận thời gian theo dõi phải tùy từng người. Một nguồn khác trong kết quả tìm kiếm ghi nhóm nguy cơ cao cần từ 6 giờ trở lên. Các trang PMC gốc chặn truy cập nên chỉ đọc được phần trích.",
+     "corrected": "Đỡ rồi vẫn phải ở lại cơ sở y tế. Bác sĩ quyết định thời gian theo dõi theo mức nặng, người nguy cơ cao thường từ 6 giờ trở lên; tụt huyết áp lúc đầu làm tăng nguy cơ bị đợt hai. Đợt hai có trung vị khoảng 11 giờ, dao động 0,2 đến 72 giờ. Tỉ lệ bị đợt hai tùy nghiên cứu, khoảng 7% trong một tổng quan và tới 16 đến 19% ở vài nhóm bệnh nhân.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/25680923/; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4125969/ (phần trích tìm kiếm)",
+     "severity": "medium"
+    },
+    {
+     "item": "Viêm da tiếp xúc dị ứng: \"Hiếm khi lan rộng ra ngoài vùng tiếp xúc\"",
+     "problem": "DermNet không nói là hiếm. Trang ghi thường khu trú nhưng có thể lan ra ngoài vùng chạm, lây sang mí mắt qua ngón tay, và ca nặng có thể lan toàn thân.",
+     "corrected": "Thường khu trú ở chỗ chạm chất gây dị ứng, nhưng có thể lan ra ngoài vùng đó hoặc theo ngón tay sang mí mắt. Ca nặng có thể lan khắp người, dẫn tới đỏ da toàn thân. Thuốc nhuộm tóc chứa PPD có thể làm sưng và phồng rộp cả mặt và cổ.",
+     "source": "https://dermnetnz.org/topics/allergic-contact-dermatitis",
+     "severity": "medium"
+    },
+    {
+     "item": "Herpes: \"bôi corticoid lên vùng đang có herpes\" xếp vào nguyên nhân làm lan",
+     "problem": "Bản gốc ghi chưa kiểm chứng. Với chàm bội nhiễm herpes, DermNet ghi corticoid bôi trước đây bị khuyên tránh, nhưng bằng chứng gần đây cho thấy dùng an toàn và có thể cần để trị viêm da cơ địa. Để nguyên dễ khiến người bị chàm tự bỏ thuốc.",
+     "corrected": "Yếu tố nguy cơ chính là viêm da cơ địa, dù nhẹ hay nặng; ngoài ra là hàng rào da bị hỏng do nguyên nhân khác như bỏng. Không tự bôi corticoid lên chùm mụn nước chưa rõ bệnh. Người đang trị chàm thì hỏi bác sĩ, không tự ngừng thuốc; bác sĩ có thể vẫn cho dùng cùng thuốc kháng virus.",
+     "source": "https://dermnetnz.org/topics/eczema-herpeticum",
+     "severity": "medium"
+    }
+   ],
+   "missingSafety": [
+    "Filler: không tự tiêm, không mua filler trên mạng (có thể là hàng giả), không dùng bút tiêm không kim. FDA không duyệt loại filler nào để bán tự do cho người dùng tự tiêm. Nguồn: trang filler của FDA.",
+    "Silicone lỏng: FDA không duyệt để tiêm làm đẹp ở bất kỳ vùng nào. Có thể gây đau kéo dài, nhiễm trùng, sẹo, biến dạng vĩnh viễn, tắc mạch, đột quỵ, tử vong. Game cho tiêm tùy ý nên cần có mục riêng. Nguồn: trang filler của FDA.",
+    "Bùng phát sau ngừng corticoid bôi: có thể ảnh hưởng nặng tới tinh thần. DermNet ghi 26% có trầm cảm hoặc lo âu, 16% có ý nghĩ tự tử. Trang tham khảo nên khuyên tìm hỗ trợ ngay khi có ý nghĩ này. Nên ghi thêm rằng hồi phục có thể mất từ vài tuần đến nhiều năm.",
+    "Phòng hư da do corticoid: DermNet khuyên hạn chế bôi liên tục quá khoảng 2 tuần. Bản gốc chỉ viết \"không bôi lâu ngày\", người đọc không biết bao lâu là lâu.",
+    "Viêm da tiếp xúc dị ứng: thiếu kháng sinh bôi trong danh sách nguyên nhân. DermNet ghi kháng sinh bôi có thể gây phồng rộp ngay chỗ bôi. Người đọc dễ bôi thêm vì tưởng nhiễm trùng.",
+    "Sẹo lồi: cần nói rõ vì sao không tự cắt. DermNet ghi cắt bỏ có thể tạo ra sẹo lồi mới to hơn sẹo cũ.",
+    "Tiêm corticoid: thiếu các cảnh báo không tiêm vào vùng da đang nhiễm trùng, không dùng khi dị ứng triamcinolone. Có thể gặp áp xe vô khuẩn, chậm lành vết thương và mụn do steroid. Nguồn: DermNet.",
+    "Vết thâm: lột da, laser hoặc ánh sáng mạnh để trị thâm có thể làm thâm nặng hơn. Thâm nằm sâu, màu xám nâu, ít đáp ứng với kem bôi. Da sẫm màu bị đậm và lâu hơn. DermNet khuyên chống nắng SPF 50+ hằng ngày.",
+    "SJS/TEN: thiếu di chứng sẹo vùng sinh dục, bệnh phổi, co cứng khớp. Cũng cần ghi nguy cơ dị ứng chéo giữa các thuốc cùng nhóm chống co giật, penicillin và cephalosporin, giảm viêm, sulfonamid. Nguồn: DermNet.",
+    "Huyết khối xoang hang: thêm dấu hiệu đi cấp cứu gồm đau đầu nặng hơn khi nằm hoặc cúi, đau đầu không đỡ dù uống thuốc, lơ mơ, khó thở. Nguồn: Cleveland Clinic.",
+    "Bỏng hóa chất: thiếu hoàn toàn bước sơ cứu. Cần ghi: rửa ngay dưới vòi nước sạch chảy liên tục, bỏ đồ dính hóa chất, dính vào mắt thì rửa mắt và đi cấp cứu. [Kiến thức chung, chưa mở nguồn trong lần này; cần lấy nguồn NHS trước khi dùng.]",
+    "Sốc phản vệ: thiếu thời điểm khởi phát, thường vài phút đến vài giờ sau khi dùng thuốc, và có thể xảy ra mà không nổi mày đay. Phải gọi cấp cứu ngay cả khi mới chỉ sưng lưỡi, khàn tiếng hoặc khó thở. [Kiến thức chung, chưa mở nguồn trong lần này.]",
+    "Filler: mất thị lực do tắc mạch mắt được tính bằng phút đến vài giờ, và tắc mạch da đôi khi không đau nhiều, nhất là khi có thuốc tê. Không nên để game ngầm dạy rằng không đau là an toàn. [Kiến thức chung; lần tìm này không xác nhận được mốc 60 đến 90 phút, không ghi con số vào game khi chưa có nguồn nhãn khoa.]",
+    "SJS/TEN: người gốc châu Á nên hỏi bác sĩ về xét nghiệm gen HLA-B*15:02 trước khi dùng carbamazepine. [Kiến thức chung, chưa mở nguồn trong lần này; cần đối chiếu nhãn thuốc của FDA.]",
+    "Ghi chú kiểm chứng: các trang PMC, PubMed và StatPearls chặn truy cập tự động nên chưa kiểm lại được các số sau: filler (vân tím 24 đến 36 giờ, mụn mủ ngày 3, hoại tử ngày 5 đến 10, hồi phục ngày 21, 44% ca mù kèm hoại tử, tỉ lệ gặp), mốc trì hoãn adrenaline 30 đến 60 phút, mọi tỉ lệ của laser và IPL, tỉ lệ các dạng sẹo rỗ, mốc 4 đến 8 tuần và 6 đến 8 tháng của sẹo phì đại, ca nhọt môi 5 ngày. Các trang DermNet về retinoid, viêm da kích ứng, nấm da ẩn danh và sẹo mụn cũng chưa mở lại lần này. Cần người đọc toàn văn trước khi in số vào trang tham khảo."
+   ]
+  }
+ },
+ {
+  "key": "content-rules",
+  "data": {
+   "rules": [
+    {
+     "topic": "Steam: nội dung gây sốc, ghê tởm",
+     "rule": "Steam không cho phát hành nội dung xúc phạm rõ ràng hoặc làm ra chỉ để gây sốc, ghê tởm. Trang này không nêu ngưỡng cụ thể cho hình vết thương y khoa.",
+     "effectOnGame": "Cảnh hoại tử, lở loét không bị cấm đích danh, nhưng phải có lý do rõ ràng. Suy luận: tổn thương nên là hậu quả đúng y khoa của việc người chơi làm và có trang giải thích sau ca. Tránh cảnh máu me thêm vào cho vui, tránh thưởng điểm vì hành hạ bệnh nhân.",
+     "source": "https://partner.steamgames.com/doc/gettingstarted/onboarding"
+    },
+    {
+     "topic": "Steam: luật nơi bán và quyền dùng hình",
+     "rule": "Không đăng nội dung trái luật ở nơi game được bán, và không dùng tài liệu mình không có quyền.",
+     "effectOnGame": "Không lấy ảnh bệnh nhân từ web y khoa làm texture hay ảnh minh hoạ nếu chưa có quyền. Bệnh nhân phải là người hư cấu.",
+     "source": "https://partner.steamgames.com/doc/gettingstarted/onboarding"
+    },
+    {
+     "topic": "Steam: bản khảo sát nội dung",
+     "rule": "Phải làm xong khảo sát trước khi gửi trang cửa hàng và bản game đi duyệt. Khảo sát gồm ba phần: nội dung chung (dùng để tạo xếp hạng tuổi theo vùng), nội dung người lớn, và nội dung do AI tạo. Phải khai trung thực mọi nội dung người lớn có trong bản game, kể cả phần người chơi không mở tới được.",
+     "effectOnGame": "Khai đủ máu, vết thương hở, lở loét, hoại tử, kim tiêm, sẹo biến dạng. Phần đã cắt nhưng còn nằm trong bản game vẫn phải khai. Sau khi duyệt, một số câu trả lời chỉ sửa được qua Steam Support.",
+     "source": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey"
+    },
+    {
+     "topic": "Steam: khai báo dùng AI",
+     "rule": "Hình, âm thanh, lời thoại, bản dịch do AI tạo mà người chơi thấy trong game thì phải khai. Nội dung AI làm sẵn được xét như nội dung thường. Nội dung AI sinh ra lúc đang chơi phải mô tả thêm cách chặn nội dung trái luật.",
+     "effectOnGame": "Nếu mặt bệnh nhân, texture da hoặc chữ trong trang kiến thức do AI làm thì phải khai. Suy luận: chữ y khoa do AI viết càng cần bác sĩ duyệt.",
+     "source": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey"
+    },
+    {
+     "topic": "Steam: mô tả nội dung người lớn và khâu duyệt",
+     "rule": "Mô tả ngắn gọn nội dung người lớn để khách biết trước sẽ gặp gì. Mục đã chọn trong khảo sát phải khớp với game thật. Phải giúp người duyệt tìm thấy nội dung đó dễ dàng bằng hướng dẫn, file lưu, mật khẩu hoặc bản game riêng.",
+     "effectOnGame": "Chuẩn bị sẵn file lưu mở thẳng các ca nặng nhất (hoại tử, phản ứng thuốc nặng) cho người duyệt. Mô tả nên nói cụ thể, không viết chung chung.",
+     "source": "https://partner.steamgames.com/doc/store/review_process"
+    },
+    {
+     "topic": "Steam: ảnh bìa, ảnh thư viện, biểu tượng thành tựu",
+     "rule": "Ảnh bìa phải ở mức PG-13. Ảnh bìa, ảnh thư viện và hình đồ hoạ khác không được có bạo lực nặng, máu me ghê rợn hay ảnh khoả thân, kể cả khi game chỉ dành cho người lớn. Tên và biểu tượng thành tựu cũng phải hợp với mọi người chơi.",
+     "effectOnGame": "Không đưa mặt lở loét, hoại tử lên ảnh bìa hay biểu tượng thành tựu. Dùng mặt bệnh nhân có dấu hiệu nhẹ, kính lúp, bàn khám, tờ ghi chú.",
+     "source": "https://partner.steamgames.com/doc/store/review_process ; https://partner.steamgames.com/doc/store/assets/rules"
+    },
+    {
+     "topic": "Steam: ảnh chụp màn hình",
+     "rule": "Cần ít nhất 5 ảnh chơi game thật. Ảnh không tự động được coi là hợp mọi lứa tuổi, nhà phát triển phải tự đánh dấu. Ảnh được đánh dấu không được có máu me, bạo lực hoặc gợi dục. Hai trang của Steam nêu số khác nhau: trang duyệt ghi ít nhất 5 ảnh hợp mọi lứa tuổi, trang tài nguyên ghi ít nhất 4.",
+     "effectOnGame": "Làm theo số cao hơn: ít nhất 5 ảnh sạch. Ảnh tổn thương nặng vẫn có thể đăng nhưng không đánh dấu hợp mọi lứa tuổi. Thiếu ảnh sạch thì game có thể không hiện ở một số chỗ trên Steam.",
+     "source": "https://partner.steamgames.com/doc/store/assets/standard ; https://partner.steamgames.com/doc/store/review_process"
+    },
+    {
+     "topic": "Steam: trailer",
+     "rule": "Cần ít nhất một trailer và ít nhất một trailer được gắn là cảnh chơi thật. Không đánh dấu trailer có nội dung người lớn là hợp mọi lứa tuổi. Steam tự cắt đoạn lặp 6 giây từ trailer đầu tiên để hiện ở nhiều nơi, và không cho chỉnh đoạn này.",
+     "effectOnGame": "Trailer đầu nên sạch hoàn toàn vì không chọn được đoạn 6 giây nào sẽ hiện. Cảnh nặng để ở trailer thứ hai và đánh dấu đúng.",
+     "source": "https://partner.steamgames.com/doc/store/trailer ; https://partner.steamgames.com/doc/store/review_process"
+    },
+    {
+     "topic": "Steam: thời gian duyệt",
+     "rule": "Gửi trang cửa hàng ít nhất 7 ngày làm việc trước ngày muốn mở, để còn thời gian sửa theo yêu cầu. Nội dung người lớn có thể duyệt lâu hơn, nguồn không nêu lâu hơn bao nhiêu.",
+     "effectOnGame": "Để dư thời gian, vì hình tổn thương nặng có thể bị hỏi lại.",
+     "source": "https://partner.steamgames.com/doc/store/review_process"
+    },
+    {
+     "topic": "Thông tin sức khoẻ: người có chuyên môn duyệt",
+     "rule": "Nơi đăng thông tin sức khoẻ nên cho biết bằng cấp y khoa của người viết hoặc người duyệt nội dung.",
+     "effectOnGame": "Mỗi trang kiến thức ghi tên và chuyên môn của bác sĩ da liễu đã duyệt. Chưa có bác sĩ duyệt thì ghi thẳng là chưa duyệt, không ghi mập mờ.",
+     "source": "https://ods.od.nih.gov/HealthInformation/How_To_Evaluate_Health_Information_on_the_Internet_Questions_and_Answers.aspx"
+    },
+    {
+     "topic": "Thông tin sức khoẻ: nguồn và ngày xem lại",
+     "rule": "Phải nêu rõ nguồn gốc nếu nội dung lấy từ nơi khác, và ghi rõ ngày cập nhật hoặc xem lại gần nhất. Ví dụ, trang NHS về hội chứng Stevens-Johnson ghi lần xem lại gần nhất là 04/03/2026 và hạn xem lại tiếp theo là 04/03/2029.",
+     "effectOnGame": "Cuối mỗi trang kiến thức có ba dòng: nguồn, ngày xem lại, hạn xem lại tiếp theo. Nên để chữ y khoa ở file riêng để sửa mà không phải làm lại game.",
+     "source": "https://ods.od.nih.gov/HealthInformation/How_To_Evaluate_Health_Information_on_the_Internet_Questions_and_Answers.aspx ; https://www.nhs.uk/conditions/stevens-johnson-syndrome/"
+    },
+    {
+     "topic": "Thông tin sức khoẻ: không thay cho bác sĩ",
+     "rule": "Thư viện Y khoa Quốc gia Mỹ khuyên nói chuyện với nhân viên y tế trước khi dùng thông tin trên mạng để quyết định việc ảnh hưởng sức khoẻ. UCSF Health ghi nội dung của họ chỉ để giáo dục và không thay lời khuyên của bác sĩ.",
+     "effectOnGame": "Chủ game muốn người chơi tham khảo khi chăm sóc da, nên câu này phải nằm ở màn mở đầu và ở từng trang kiến thức. Gợi ý: Nội dung để tham khảo và học, không phải chẩn đoán. Nhiều bệnh da nhìn rất giống nhau, hãy đi khám trước khi dùng thuốc.",
+     "source": "https://medlineplus.gov/evaluatinghealthinformation.html ; https://www.ucsfhealth.org/education/evaluating-health-information"
+    },
+    {
+     "topic": "Dấu hiệu cấp cứu: phản ứng thuốc nặng (hội chứng Stevens-Johnson)",
+     "rule": "NHS bảo gọi cấp cứu hoặc tới khoa cấp cứu khi: ban lan khắp người hoặc ban tròn sẫm ở giữa sau nhiễm trùng hay sau khi dùng thuốc mới; ban ngứa hoặc đau, đỏ, sưng, phồng rộp, bong da; khò khè, tức ngực hoặc nghẹn họng, khó thở, khó nói; sưng hoặc đau miệng, mặt, môi, lưỡi, họng, mắt. Lúc đầu giống cúm, vài ngày sau mới nổi ban rồi phồng rộp và vỡ. Da thường lành sau khoảng 2 đến 3 tuần, hồi phục hẳn có thể mất vài tuần đến vài tháng.",
+     "effectOnGame": "Trang kiến thức của ca dị ứng thuốc cần khung nổi bật: Đi cấp cứu ngay nếu có các dấu hiệu này. Tua ngày trong game nên theo đúng thứ tự: giống cúm, nổi ban, phồng rộp, trợt da, lành dần.",
+     "source": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/"
+    },
+    {
+     "topic": "Dấu hiệu nguy hiểm: tiêm chất làm đầy",
+     "rule": "FDA coi việc chất làm đầy vào mạch máu là nguy cơ nặng nhất: có thể gây hoại tử da, đột quỵ hoặc mù, và có thể vĩnh viễn. Sưng, bầm thường xuất hiện sớm sau tiêm, nhiều trường hợp hết trong vài ngày đến vài tuần. Một số tác dụng phụ xuất hiện sau nhiều tuần, nhiều tháng, thậm chí nhiều năm. FDA dặn không tự tiêm chất làm đầy và không dùng bút tiêm không kim.",
+     "effectOnGame": "Cho phép tiêm sai trong game, nhưng trang kiến thức phải nói rõ không tự tiêm ngoài đời. Game không hiện liều, độ sâu hay thao tác tiêm thật.",
+     "source": "https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more"
+    },
+    {
+     "topic": "Tiền lệ: game phẫu thuật thẩm mỹ bị gỡ",
+     "rule": "Tháng 1/2014, một game phẫu thuật thẩm mỹ gắn tên Barbie bị gỡ khỏi App Store và Google Play sau làn sóng phản đối. Lý do phản đối: game dán nhãn cho trẻ từ 9 tuổi và lời mô tả chê ngoại hình nhân vật. Báo chí nói không rõ bị gỡ vì nội dung hay vì bản quyền tên Barbie.",
+     "effectOnGame": "Vấn đề nằm ở đối tượng trẻ em và việc chê ngoại hình, không phải ở việc cho làm thủ thuật sai. Game nên ghi rõ dành cho người lớn, bệnh nhân là người lớn, không chê bai ngoại hình trong chữ hay lời thoại.",
+     "source": "https://gamespot.com/articles/barbie-inspired-plastic-surgery-game-removed-from-app-stores-after-backlash/1100-6417167/"
+    },
+    {
+     "topic": "Tiền lệ: Steam gỡ game vì ý đồ gây phẫn nộ",
+     "rule": "Năm 2018, Valve nói game Active Shooter được làm ra chỉ để gây phẫn nộ và xung đột. Một phát biểu khác của Valve lại nêu lịch sử vi phạm của nhà phát triển. Không tìm thấy trường hợp nào Valve nói rõ gỡ game vì điều khoản gây sốc, ghê tởm.",
+     "effectOnGame": "Valve có vẻ nhìn vào ý đồ của người làm. Nên giữ mục đích học và mô phỏng thật rõ trong trang cửa hàng, không quảng cáo kiểu tra tấn bệnh nhân.",
+     "source": "https://www.techdirt.com/2018/09/11/valve-clears-up-nothing-with-latest-explanation-what-games-it-will-ban-as-troll-games"
+    },
+    {
+     "topic": "Cho chữa sai không giới hạn",
+     "rule": "Không tìm thấy quy định công khai nào của Steam cấm game cho người chơi chữa sai bệnh nhân hư cấu. Trên Steam đang có trang của game tự mô tả có sai phạm y khoa và mổ không có đồng ý (Smile More).",
+     "effectOnGame": "Thiết kế không chặn người chơi có vẻ làm được. Phần cần cẩn thận là hình quảng bá, khai báo nội dung và độ đúng của trang kiến thức.",
+     "source": "https://partner.steamgames.com/doc/gettingstarted/onboarding ; https://store.steampowered.com/app/4467540"
+    }
+   ],
+   "comparableGames": [
+    {
+     "name": "Surgeon Simulator (và bản VR Experience Reality)",
+     "whatItShows": "Game mổ phóng đại, hài đen, người chơi vụng về mổ bệnh nhân. Người dùng gắn thẻ máu me cho bản gốc. Bản VR có trang xác nhận tuổi và thẻ máu, bạo lực.",
+     "contentNotice": "Bản VR cảnh báo có thể có nội dung không hợp mọi lứa tuổi. Chưa thấy lời cảnh báo riêng của bản gốc.",
+     "source": "https://store.steampowered.com/app/233720/Surgeon_Simulator_2013/ ; https://store.steampowered.com/agecheck/app/518920/"
+    },
+    {
+     "name": "Bio Inc. Redemption",
+     "whatItShows": "Mô phỏng y khoa: người chơi có thể gây bệnh chết người cho nạn nhân hoặc làm trưởng nhóm y tế đi cứu. Gần với ý tưởng cho phép làm hại bệnh nhân hư cấu.",
+     "contentNotice": "Dùng câu mẫu chung: có thể không hợp mọi lứa tuổi hoặc không nên xem ở chỗ làm; mục chọn là bạo lực hoặc máu me thường xuyên, và nội dung người lớn nói chung.",
+     "source": "https://store.steampowered.com/app/612470/Bio_Inc_Redemption/"
+    },
+    {
+     "name": "VR TKA Surgery Simulator",
+     "whatItShows": "Mô phỏng nghiêm túc để tập mổ thay khớp gối. Cho thấy game y khoa thực tế, không kinh dị, vẫn khai mục máu me.",
+     "contentNotice": "Khai bạo lực hoặc máu me thường xuyên và nội dung người lớn nói chung, kèm câu có thể không hợp mọi lứa tuổi.",
+     "source": "https://store.steampowered.com/app/2651810/VR_TKA_Surgery_Simulator/"
+    },
+    {
+     "name": "Angel Engine",
+     "whatItShows": "Game mổ kiểu kinh dị, đối tượng thí nghiệm có vết thương thấy rõ.",
+     "contentNotice": "Mô tả cụ thể: cơ thể không mặc đồ, có vết thương và máu me; có cảnh đáng sợ và vài đoạn hù doạ.",
+     "source": "https://store.steampowered.com/app/4173750/Angel_Engine/"
+    },
+    {
+     "name": "Smile More",
+     "whatItShows": "Game kinh dị ngắn mô phỏng y khoa, có sai phạm y khoa và mổ không có đồng ý. Là ví dụ gần nhất với việc chữa sai bệnh nhân.",
+     "contentNotice": "Liệt kê thẳng: máu, máu me, sai phạm y khoa, mổ không có đồng ý, biến dạng cơ thể, hù doạ.",
+     "source": "https://store.steampowered.com/app/4467540"
+    }
+   ],
+   "recommendations": [
+    "Viết mô tả nội dung người lớn cụ thể, ví dụ: Game có cận cảnh bệnh da mặt, máu, vết loét, da hoại tử, sẹo, kim tiêm, phản ứng dị ứng nặng trên bệnh nhân hư cấu là người lớn. Không có nội dung tình dục.",
+    "Giữ mọi hình quảng bá sạch: ảnh bìa, ảnh thư viện, biểu tượng thành tựu, trailer đầu tiên. Có ít nhất 5 ảnh chơi game không có tổn thương nặng.",
+    "Nộp kèm file lưu mở thẳng các ca nặng nhất cho người duyệt của Steam.",
+    "Giữ đúng ý chủ game: trong lúc chơi không báo đúng sai, không chặn thao tác. Dấu hiệu cấp cứu và lời giải thích đặt ở trang kiến thức sau ca.",
+    "Mỗi trang kiến thức có cùng một khung: bệnh là gì, dễ nhầm với gì, diễn biến theo ngày, việc không nên tự làm, dấu hiệu phải đi khám ngay, nguồn, người duyệt, ngày xem lại.",
+    "Nếu người chơi dùng sai, trang kiến thức nên nói rõ tổn thương nào do bệnh và tổn thương nào do điều trị sai, để người xem không hiểu nhầm.",
+    "Tìm một bác sĩ da liễu duyệt cả chữ, hình tổn thương và mốc ngày trước khi phát hành. Đây là việc quan trọng nhất vì chủ game muốn người bệnh thật tham khảo.",
+    "Lời nhắc nên viết: tham khảo để hiểu bệnh và biết khi nào cần đi khám. Không quảng cáo game giúp tự chẩn đoán hay tự chọn thuốc.",
+    "Khung cấp cứu trong trang kiến thức nên mở được từ menu chính, để người cần có thể xem mà không phải chơi hết ca. Bản tiếng Việt nên dùng số cấp cứu của Việt Nam, các bản khác theo từng nước.",
+    "Không hiện liều tiêm, độ sâu, vị trí kim thật hay cách pha axit mạnh. Chỉ cho thấy hậu quả.",
+    "Cân nhắc thêm tuỳ chọn giảm độ chi tiết vết thương và màn cảnh báo lúc mở game. Steam không bắt buộc theo các trang đã đọc, đây là đề xuất.",
+    "Không thưởng thành tựu cho việc phá mặt bệnh nhân. Người chơi vẫn làm được, nhưng game không cổ vũ, để giữ rõ mục đích học.",
+    "Bệnh nhân luôn là người lớn hư cấu, ghi tuổi trên tờ ghi chú. Không dùng ảnh người thật khi chưa có quyền."
+   ],
+   "unverified": [
+    "Chưa mở trực tiếp được trang Steam của Smile More và Surgeon Simulator vì lỗi kết nối. Thông tin cả 5 game lấy từ phần trích của kết quả tìm kiếm trên store.steampowered.com, nên mở lại từng trang trước khi trích dẫn.",
+    "Chưa biết Smile More đã phát hành hay mới có trang giới thiệu.",
+    "Các trang Steamworks đã đọc không nêu ngưỡng cụ thể cho máu me hay vết thương y khoa. Kết quả duyệt vẫn do Valve quyết định.",
+    "Trang hướng dẫn khảo sát không liệt kê tên từng mục nội dung người lớn, cách viết mô tả hay hậu quả khi khai sai. Cần xem trực tiếp trong tài khoản Steamworks.",
+    "Hai trang Steam nêu số ảnh hợp mọi lứa tuổi khác nhau (4 và 5). Chưa rõ số nào mới hơn.",
+    "Trang FDA về chất làm đầy không có danh sách riêng các dấu hiệu cần cấp cứu và không nêu mốc giờ của tắc mạch. Trang ghi thông tin cập nhật tới 07/07/2023. Cần nguồn khác cho phần này.",
+    "Chưa tra dấu hiệu cấp cứu riêng của sốc phản vệ và nhiễm trùng da mặt nặng.",
+    "Chưa tìm thấy nghiên cứu nào về việc game giải trí mô tả y khoa sai làm người chơi hiểu nhầm. Không tìm thấy không có nghĩa là không có rủi ro.",
+    "Chưa tra luật Việt Nam và các nước khác về phát hành game, thông tin y tế hay quảng cáo thuốc. Nên hỏi người có chuyên môn luật nếu game nêu tên thuốc thật.",
+    "Chưa tra xếp hạng tuổi thực tế (PEGI, ESRB, USK) của các game mổ.",
+    "Các tiền lệ gỡ game (Barbie 2014, Active Shooter 2018) dựa trên phần trích báo chí trong kết quả tìm kiếm, chưa đọc toàn bài."
+   ]
+  },
+  "check": {
+   "checkedClaims": 24,
+   "corrections": [
+    {
+     "item": "Dấu hiệu nguy hiểm: tiêm chất làm đầy (và dòng trong unverified nói cần nguồn khác)",
+     "problem": "Mục mang tên dấu hiệu nguy hiểm nhưng không nêu dấu hiệu nào. Trang FDA dành cho người dùng đúng là không có danh sách này, nhưng một trang khác của FDA về chất làm đầy có ghi rõ. Người đọc sẽ không biết lúc nào phải đi cấp cứu.",
+     "corrected": "Sửa thành: Chất làm đầy vào mạch máu có thể gây hoại tử da, rối loạn thị lực, mù hoặc đột quỵ. Khả năng xảy ra thấp nhưng hậu quả có thể vĩnh viễn. Đi cấp cứu ngay nếu trong lúc tiêm hoặc ít lâu sau tiêm có: đau bất thường; nhìn mờ hoặc thay đổi thị lực; da gần chỗ tiêm trắng, xám hoặc xanh; dấu hiệu đột quỵ như đột ngột khó nói, tê hoặc yếu mặt, tay, chân, khó đi lại. Số phút hoặc số giờ: nguồn không nêu.",
+     "source": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+     "severity": "high"
+    },
+    {
+     "item": "Dấu hiệu cấp cứu: phản ứng thuốc nặng (hội chứng Stevens-Johnson), phần kết thúc bằng lành dần",
+     "problem": "Trình tự trong game kết thúc bằng lành dần, không nhắc biến chứng và di chứng. Người xem dễ nghĩ bệnh luôn tự lành sau 2 đến 3 tuần. NHS nêu biến chứng nặng và nói da có thể lành lâu hơn nếu nhiễm trùng.",
+     "corrected": "Sửa thành: Lúc đầu giống cúm (sốt cao, đau họng, ho, đau khớp). Vài ngày sau nổi ban, thường bắt đầu ở phần trên cơ thể rồi lan nhanh ra mặt, tay, chân. Sau đó phồng rộp, vỡ thành vết trợt đau, da dễ bong. Da thường lành sau khoảng 2 đến 3 tuần, lâu hơn nếu bị nhiễm trùng da. Hồi phục hẳn có thể mất vài tuần đến vài tháng. Có thể để lại sẹo, đổi màu da, viêm mắt kéo dài, giảm thị lực, tổn thương phổi, gan, thận. Trong game, ca không được đưa đi cấp cứu không nên tự lành đẹp.",
+     "source": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+     "severity": "high"
+    },
+    {
+     "item": "effectOnGame của mục Stevens-Johnson: khung cấp cứu cho ca dị ứng thuốc",
+     "problem": "Gộp hội chứng Stevens-Johnson với dị ứng thuốc nói chung. Sốc phản vệ xảy ra rất nhanh, còn Stevens-Johnson diễn ra qua nhiều ngày. Dùng một trình tự cho cả hai sẽ sai về thời gian và sai về cách xử trí.",
+     "corrected": "Tách hai khung. Sốc phản vệ: xảy ra rất nhanh, sưng họng hoặc lưỡi, khó thở hoặc thở nhanh, khò khè, choáng, lú lẫn, da lạnh, nhợt, xanh hoặc xám; gọi cấp cứu ngay. Stevens-Johnson: giống cúm, vài ngày sau nổi ban, rồi phồng rộp và bong da; gọi cấp cứu hoặc tới khoa cấp cứu ngay.",
+     "source": "https://www.nhs.uk/conditions/anaphylaxis/ ; https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+     "severity": "high"
+    },
+    {
+     "item": "Steam: thời gian duyệt",
+     "problem": "Chỉ nêu mốc 7 ngày làm việc nên dễ lập lịch phát hành quá sát. Thiếu quy định bắt buộc về trang Sắp ra mắt và thời gian chờ với các game đầu tiên của nhà phát triển.",
+     "corrected": "Thêm: Sản phẩm mới phải có trang Sắp ra mắt hiện công khai ít nhất 2 tuần trước khi phát hành. Nên gửi duyệt trang ít nhất 7 ngày làm việc trước ngày muốn mở. Trang hướng dẫn bắt đầu ghi mỗi lần duyệt trang hoặc bản game mất 1 đến 5 ngày, và vài game đầu tiên phải chờ 21 ngày kể từ lúc trả phí đăng ký. Nội dung người lớn có thể duyệt lâu hơn. Xem lại các con số trong tài khoản Steamworks trước khi chốt ngày.",
+     "source": "https://partner.steamgames.com/doc/store/coming_soon ; https://partner.steamgames.com/doc/gettingstarted/onboarding",
+     "severity": "medium"
+    },
+    {
+     "item": "Steam: nội dung gây sốc, và đề xuất về màn cảnh báo (câu Steam không bắt buộc)",
+     "problem": "Bỏ sót một quy định nằm cùng danh sách: Steam cấm nội dung người lớn không được dán nhãn và chặn tuổi đúng cách. Câu Steam không bắt buộc có thể làm người đọc nghĩ là không cần dán nhãn hay chặn tuổi.",
+     "corrected": "Sửa thành: Steam cấm nội dung người lớn không được dán nhãn và giới hạn tuổi phù hợp, nên phải khai đúng trong khảo sát nội dung. Màn cảnh báo riêng lúc mở game và tuỳ chọn giảm độ chi tiết vết thương là đề xuất thêm; các trang đã đọc không yêu cầu hai thứ này.",
+     "source": "https://partner.steamgames.com/doc/gettingstarted/onboarding",
+     "severity": "medium"
+    },
+    {
+     "item": "Steam: trailer, đoạn lặp 6 giây",
+     "problem": "Viết như thể Steam cắt một đoạn liền 6 giây. Thực tế Steam ghép 6 đoạn, mỗi đoạn 1 giây, lấy từ nhiều chỗ trong trailer. Vì vậy một cảnh nặng rất ngắn ở bất kỳ đâu cũng có thể lọt vào.",
+     "corrected": "Sửa thành: Steam lấy 6 đoạn, mỗi đoạn 1 giây, từ nhiều chỗ khác nhau trong video đầu tiên hiện trên trang cửa hàng rồi ghép lại, và không cho chỉnh. Do đó toàn bộ trailer đầu phải sạch, không chỉ phần mở đầu.",
+     "source": "https://partner.steamgames.com/doc/store/trailer",
+     "severity": "low"
+    }
+   ],
+   "missingSafety": [
+    "Sốc phản vệ: cần khung riêng. NHS nói gọi cấp cứu ngay, dùng bút tiêm adrenaline nếu có, nằm xuống, không đứng dậy hay đi lại kể cả khi thấy đỡ, dùng bút thứ hai nếu sau 5 phút chưa đỡ, và phải điều trị ở bệnh viện ngay. Nguồn: https://www.nhs.uk/conditions/anaphylaxis/ (trang ghi hạn xem lại 21/06/2026, đã qua, nên kiểm tra bản mới).",
+    "Stevens-Johnson: NHS dặn không tự lái xe tới khoa cấp cứu và mang theo các thuốc đang dùng. Nguồn: https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+    "Stevens-Johnson: nêu các thuốc hay liên quan để người đọc nhận ra, gồm allopurinol, carbamazepine, lamotrigine, nevirapine, phenobarbital, phenytoin, kháng sinh nhóm sulfa, sulfasalazine, thuốc chống viêm nhóm oxicam. Người từng bị do thuốc có nguy cơ bị lại cao hơn, nên tờ ghi chú bệnh nhân cần ghi rõ tiền sử này. Nguồn: https://www.nhs.uk/conditions/stevens-johnson-syndrome/",
+    "Chất làm đầy: FDA chỉ duyệt cho người từ 22 tuổi trở lên, chưa rõ độ an toàn ở người trẻ hơn. Bệnh nhân 18 đến 21 tuổi trong game mà tiêm thì trang kiến thức nên nói rõ. Nguồn: https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "Chất làm đầy: FDA dặn không mua loại bán thẳng cho người dùng vì có thể là hàng giả, nhiễm bẩn hoặc chưa được duyệt. FDA cũng dặn không tiêm chất làm đầy hay silicone lỏng để tạo dáng cơ thể. Nguồn: https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more",
+    "Chất làm đầy: ngoài tắc mạch còn có nhiễm trùng, nốt cục hoặc u hạt, vết thương hở hoặc rỉ dịch, dị ứng, hoại tử. Có tác dụng phụ xuất hiện sau nhiều tuần, nhiều tháng hoặc nhiều năm, nên người đọc cần biết vẫn phải đi khám dù đã tiêm từ lâu. Nguồn: https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more",
+    "Nhiễm trùng da mặt nặng: tài liệu chưa có dấu hiệu cấp cứu, nhất là sưng đỏ lan nhanh, sưng quanh mắt, sốt, đau tăng. Lần kiểm này chưa mở nguồn cho phần này, cần tra trước khi viết.",
+    "Khung cấp cứu nên có câu: nếu đang có các dấu hiệu này thì gọi cấp cứu ngay, đừng tiếp tục chơi hay tự tìm thuốc. Bản tiếng Việt ghi số 115. Đây là đề xuất biên tập, chưa đối chiếu nguồn.",
+    "Phạm vi kiểm: chưa đối chiếu lại các mục Active Shooter (trang báo từ chối truy cập), Smile More (lỗi kết nối), Barbie, bốn game so sánh còn lại, và các trang NIH, MedlinePlus, UCSF. Không coi các mục đó là đã xác nhận."
+   ]
+  }
+ }
+]

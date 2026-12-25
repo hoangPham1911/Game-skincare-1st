@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phòng khám da liễu</title>
+<link rel="icon" href="data:,">
+<style>
+/* Installed Windows fonts only. Both draw Vietnamese letters with stacked marks (Bahnschrift lacks one letter, see tests/ui.test.js). */
+:root{--font-print:Bahnschrift,"Segoe UI",system-ui,sans-serif;--font-written:"Sitka Text",Cambria,"Palatino Linotype",serif;
+font-size:clamp(15px,calc(8px + min(.625vw,1.111vh)),28px)}
+html,body{margin:0;height:100%;background:#0d1214;overflow:hidden;font-family:var(--font-print)}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none}
+#ui{position:fixed;inset:0;pointer-events:none}
+#boot{position:fixed;inset:0;display:grid;place-items:center;padding:2rem;background:#0d1214;color:#cbc5b4;font-size:1.125rem;text-align:center}
+#boot[hidden]{display:none}
+#boot:empty::before{content:'';width:3rem;height:3rem;border-radius:50%;border:.3rem solid #2f8f89;border-right-color:#14302f;animation:turn 1s linear infinite}
+@keyframes turn{to{transform:rotate(1turn)}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0"></canvas>
+<div id="ui"></div>
+<div id="boot"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

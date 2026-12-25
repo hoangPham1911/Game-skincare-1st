@@ -1,0 +1,1323 @@
+{
+ "missing": [],
+ "decision": {
+  "ranking": [
+   {
+    "option": "1. Three.js r188 (WebGL 2) đóng gói bằng Electron",
+    "reason": "Phương án duy nhất đã đo trên đúng máy này: cảnh thử tốn 14,8 ms mỗi khung khi dựng 720p, 20,5 ms ở 1080p. Toàn bộ là file chữ và lệnh npm. Game tham khảo cũng dùng Three.js với shader da tự viết. Người nghiên cứu hơi rộng tay ở hai điểm. Điểm da 4 dựa trên hình của người khác, chưa rõ lưới đầu lấy từ đâu, nên chưa chứng minh AI tự sinh được da như vậy. Điểm chạy máy 4,5 đo trong tab ẩn, và mức 900p họ khuyên (17,8 ms) thực ra trượt mốc 60 khung hình/giây. Điểm Steam 3 là đúng mức."
+   },
+   {
+    "option": "2. Godot 4.8 (Forward+, Vulkan)",
+    "reason": "Sát thứ nhất. File chữ và dòng lệnh tốt ngang web, đường lên Steam tốt hơn rõ: Slay the Spire 2 bán 3 triệu bản sau khoảng một tuần. Điểm chạy máy 4 là rộng tay: con số 65-80 khung hình/giây đo ở chế độ Mobile, còn tán xạ dưới da chỉ có ở Forward+ và chưa ai đo trên UHD 770. Kiểu tán xạ tương tự thử bên web tốn thêm 16-20 ms ở 1080p trên máy này, nên ở mức thấp Godot có lẽ cũng phải tự viết shader rẻ như Three.js (suy luận). Điểm Steam 4 hơi khắt."
+   },
+   {
+    "option": "3. Unity 6.7 LTS (URP)",
+    "reason": "Đường lên Steam chắc nhất, có gói chính thức. Nhưng URP không có sẵn tán xạ dưới da, phải có tài khoản, và điều khoản chỉ cho AI điều khiển qua kênh Unity duyệt, thu hồi được bất cứ lúc nào. Điểm kiểm thử hình 5 là rộng tay vì công cụ còn mới và chưa chạy trên máy này. Điểm chạy máy 3 cũng vậy: số đo Steam Deck họ dẫn (23,4 khung hình/giây), chia cho chênh lệch GPU 2,4 lần, chỉ còn khoảng 10, dù đó là game khác. Điểm da 3 thì khắt hơn web, trong khi cả hai đều phải tự viết shader."
+   },
+   {
+    "option": "4. Unreal Engine 5.9",
+    "reason": "Trần hình ảnh cao nhất khi có card rời, nhưng không hợp máy này lẫn người làm là AI. Epic khuyến nghị 32 GB RAM và card 8 GB. GPU này không chạy được Lumen, Nanite và Virtual Shadow Maps, nên hình mức cao không xem được ở đây. Nhiều nội dung nằm trong file nhị phân, công cụ cho AI còn là bản thử nghiệm. Điểm da 3,5 khắt nếu xét riêng engine, nhưng đúng với dự án này. Điểm kiểm thử hình 3,5 và chi phí 5 là rộng tay, vì còn phải mua RAM và có thêm một máy card rời."
+   }
+  ],
+  "pick": "Three.js r188 (WebGL 2) đóng gói bằng Electron. Đường lui là Godot 4.8, và chỉ nên đổi trước khi bắt đầu chặng 2, vì từ đó trở đi phải viết lại cảnh và giao diện.",
+  "why": [
+   "Có số đo thật trên đúng máy này. Ba phương án kia chưa chạy thử ở đây lần nào.",
+   "Hình mức cao vẫn xem được trên máy này, ước khoảng 25 khung hình/giây ở 1080p (mình cộng từ số đo: 20,5 ms cộng 16 đến 20 ms). AI và bạn đều nhìn được, chỉ tốc độ trên card rời là phải đo ở máy khác.",
+   "AI sửa file chữ, tải lại trang, chụp ảnh và đo thời gian GPU đều bằng lệnh. Không cần trình biên tập đồ họa hay tài khoản engine. Bộ công cụ nhẹ hợp với máy lúc đo chỉ còn trống khoảng 2-3 GB RAM.",
+   "Game tham khảo cho thấy công nghệ này làm được da cận cảnh đẹp và mở được trên máy này.",
+   "Rủi ro lớn nhất là da có giống thật không, và nó gần như giống nhau ở mọi engine (suy luận). Three.js là nơi thử điều đó rẻ nhất. Bảng lỗ chân lông, công thức da và luật chơi đều mang sang Godot được.",
+   "Cái giá phải trả: trần chất lượng có lẽ thấp hơn Unreal, và khâu lên Steam yếu hơn Godot. Khâu Steam thử được sớm, ngay sau mảng mũi."
+  ],
+  "assetRoute": "Da mũi tự sinh bằng code, hình khối khuôn mặt lấy từ Google GNM Head (Apache 2.0). Chưa mua gì, không dùng MetaHuman.\n\n1. Python sinh một bảng lỗ chân lông, mỗi dòng là một lỗ có vị trí, đường kính, độ sâu và nhân. Từ bảng này xuất các map độ cao, normal, độ dầu, độ đỏ: 2K cho máy này, 4K cho card rời.\n2. Lưới mặt từ GNM Head, chia nhỏ vùng mũi và cho mũi một UV riêng. Người nghiên cứu web đề nghị ICT-FaceKit (MIT); mình để nó làm dự phòng, vì GNM đã được tra kỹ hơn về giấy phép và số tham số khuôn mặt.\n3. Đầu quét Lee Perry-Smith chỉ dùng nội bộ để chỉnh shader, không đưa vào bản bán.\n4. Nếu map tự sinh không đạt: mua Universal Human (169 USD), sau đó mới tới 3D Scan Store (khoảng 253 GBP).\n5. Không dùng mã SkinStretch của USC (chỉ cho phi thương mại). Tránh quy trình trong bằng sáng chế Disney US12651397B2. Không mua Texturing.xyz hay deep3dstudio khi chưa có phép bằng văn bản cho AI xử lý file.\n\nNgười nghiên cứu phần này hơi rộng tay: \"đủ nét ở 5-10 cm\" mới là phép tính độ phân giải, chưa ai dựng hình xem da có giống thật không. Mật độ lỗ chân lông cũng lấy từ má, không phải mũi.",
+  "risks": [
+   {
+    "risk": "Da tự sinh trông như nhựa. Chưa ai dựng hình để kiểm, và một mẫu đầu người do AI cùng làm (VitruvianGodot) trông đúng như vậy.",
+    "mitigation": "Thí nghiệm đầu tiên kiểm đúng điểm này, có đầu quét thật làm đối chứng để biết lỗi ở shader hay ở map."
+   },
+   {
+    "risk": "Khâu lên Steam yếu: các game 3D trả phí tìm được chỉ có 0-2 đánh giá, overlay (lớp phủ của Steam) trong Electron còn lỗi, thư viện Steam mới nhất chỉ một người duy trì.",
+    "mitigation": "Thử bản đóng gói ngay sau mảng mũi, trước khi làm màn đầy đủ. Gom mọi lệnh Steam vào một module nhỏ để thay được thư viện. Tài liệu Valve không ghi overlay là bắt buộc, nên có thể tắt."
+   },
+   {
+    "risk": "Dư địa tốc độ mỏng. Mình tính lại từ ba số đo: khoảng 10 ms mỗi khung không giảm khi hạ độ phân giải, nên xuống 720p chỉ cứu được khoảng 6 ms. Các số đo này dao động 15-20%.",
+    "mitigation": "Đo riêng bóng đổ, shader da, hậu kỳ và nhân mụn, rồi cắt phần cố định trước. Đường lui là khóa 30 khung hình/giây. Bạn có thể bật XMP trong BIOS để RAM chạy 3200 thay vì 2133: miễn phí, băng thông tăng khoảng 50% trên lý thuyết."
+   },
+   {
+    "risk": "Chưa có card rời, tay cầm hay Steam Deck để đo.",
+    "mitigation": "Bản mẫu là trang web nên mở thử được trên máy card rời đi mượn mà không phải cài engine. Cần một tay cầm kiểu Xbox trước khi thử bản đóng gói. GPU của Steam Deck mạnh hơn máy này khoảng 2 lần nên tốc độ ít lo; Electron trên Deck thì vẫn phải thử."
+   },
+   {
+    "risk": "Vô tình chép game tham khảo: mã của nó ai cũng đọc được, và file shader da của nó đã nằm trong danh sách nguồn nghiên cứu.",
+    "mitigation": "Viết shader từ tài liệu công khai, không mở lại file đó, ghi sổ nguồn cho từng shader và hình."
+   },
+   {
+    "risk": "Một xung đột chưa người nghiên cứu nào nêu: texture mua về đòi biện pháp chống lấy lại file gốc, còn gói Electron và bản web rất dễ mở ra xem.",
+    "mitigation": "Ưu tiên map tự sinh. Nếu phải mua thì hỏi người bán trước, chỉ đóng gói bản đã cắt, đổi UV và nén, và không đưa vào bản demo web."
+   },
+   {
+    "risk": "Máy này không vào được trang cửa hàng Steam (thử ngày 25/12/2026).",
+    "mitigation": "Bạn tự kiểm tra đăng nhập Steam và Steamworks từ mạng của mình trước khi đóng phí 100 USD."
+   },
+   {
+    "risk": "Chưa ai tra nguồn âm thanh, tóc, mắt và đồ đạc phòng khám, trong khi dự án không có họa sĩ.",
+    "mitigation": "Cho khách nhắm mắt, đeo băng đô lúc điều trị (đề xuất của mình). Tra nguồn âm thanh trong chặng 1. Chưa làm phòng khám đi lại được trước khi xong chặng 2."
+   }
+  ],
+  "whatWouldChangeIt": [
+   "Cả mảng mũi lẫn đầu đối chứng vẫn như nhựa sau 3 vòng sửa: chuyển sang Godot, dùng lại bộ map.",
+   "Bản Electron không chơi trọn được bằng tay cầm có rung, hoặc overlay gây lỗi mà không tắt được: chuyển sang Godot trước chặng 2.",
+   "Đo được Godot Forward+ kèm tán xạ dưới da dưới 16,7 ms ở 720p trên máy này, và hình đẹp hơn với cùng bộ map: Godot thắng, vì đường lên Steam của nó tốt hơn.",
+   "Bạn có máy card rời cỡ RTX 3070 với 32 GB RAM và có người quen dùng Unreal: xét lại Unreal, nhất là cho cảnh cả khuôn mặt.",
+   "Console thành mục tiêu chính, hoặc phòng khám đi lại được thành phần chính của game: chọn một game engine đầy đủ thay cho công nghệ web."
+  ],
+  "firstExperiment": "Một mảng mũi và một cây nặn, chạy trong trình duyệt trên máy này. Chưa cần Electron, Steam hay mua gì. Cần bạn cho tải vài gói nhỏ: Three.js, Playwright, file GNM Head 54 MB.\n\nLàm gì:\n1. Mũi lấy từ GNM Head; da lấy từ bảng khoảng 2.000 lỗ chân lông trên ô 6 cm, map 2K. Nếu mũi GNM xấu khi nhìn gần thì đổi sang ICT-FaceKit, không tính là trượt.\n2. Shader da hai mức: mức thấp tính rẻ, mức cao thêm tán xạ trên cả khung hình.\n3. Cây nặn ấn được: da lõm, trắng đi rồi đỏ lại, một nhân trồi ra.\n4. Đối chứng: đầu quét thật Lee Perry-Smith dùng đúng shader đó, nhìn từ khoảng 20 cm vì map của nó chỉ nét tới mức đó (mình tính).\n5. Một lệnh tự mở cảnh, chụp 6 ảnh (5 cm và 10 cm, ba góc đèn) và ghi thời gian GPU từng phần.\n\nĐạt khi đủ cả ba:\n- Tốc độ: cửa sổ hiện ở 1920x1080, da phủ kín khung, đang ấn dụng cụ, dựng 720p. Trong 60 giây, ít nhất 95% khung hình kịp nhịp 60 Hz (3.420/3.600).\n- Hình: bạn và 4 người khác, mỗi người xem 6 cặp ảnh không ghi nguồn, gồm ảnh của mình ở đúng mức đã đo tốc độ và ảnh game tham khảo cắt cùng khung. Ảnh của mình được chọn giống da thật hơn ít nhất 11/30 lượt. Từ 10 trở xuống là thua rõ, từ 20 trở lên là hơn rõ; nếu hai bên thật sự ngang nhau, may rủi chỉ đẩy tới mỗi ngưỡng khoảng 5% số lần.\n- Tự động: chạy lệnh đó 3 lần, ảnh lệch nhau dưới 1% số điểm ảnh.\n\nTrượt thì:\n- Đầu đối chứng trông thật mà da mũi thì không: lỗi ở map. Giữ Three.js, mua Universal Human rồi thử lại một lần.\n- Cả hai như nhựa sau 3 vòng sửa: bỏ Three.js, thử bộ map đó trong Godot.\n- Không kịp 60 nhưng giữ được 30 khung hình/giây: giữ Three.js, khóa 30. Tắt cả bóng đổ và hậu kỳ mà vẫn không giữ nổi 30: bỏ.\n\nNgười nghiên cứu web đặt điều kiện 16,7 ms ở 900p, nhưng chính số đo của họ là 17,8 ms, nên mình hạ về 720p. Các ngưỡng còn lại là đề xuất của mình.",
+  "planEdits": [
+   {
+    "line": 3,
+    "current": "Bản 2, ngày 25/12/2026, đổi sang làm game Steam trên PC. Phần nào là đề xuất của mình, chưa kiểm chứng, đều được ghi rõ.",
+    "proposed": "Bản 3, ngày 25/12/2026, đổi từ Unreal Engine 5 sang Three.js đóng gói bằng Electron, vì máy làm game không có card rời và người làm chính là AI. Phần nào là đề xuất của mình, chưa kiểm chứng, đều được ghi rõ."
+   },
+   {
+    "line": 12,
+    "current": "2. **Làm bằng Unreal Engine 5, bán một lần trên Steam.** Đồ họa PC cho phép vượt mức chân thực của ảnh tham khảo, vốn là một game chạy trên trình duyệt.",
+    "proposed": "2. **Làm bằng Three.js, đóng gói thành game PC bằng Electron, bán một lần trên Steam.** Game trong ảnh tham khảo cũng dùng Three.js, nên công nghệ này đủ sức làm da cận cảnh đẹp. Muốn vượt nó, mình phải hơn ở chất lượng da, nhân mụn, âm thanh và phần chẩn đoán."
+   },
+   {
+    "line": 17,
+    "current": "Ảnh khớp với \"鼻の角栓除去\" (Lấy nhân mụn mũi) của nhà phát triển độc lập Nhật Oichi Konnyaku. Mình nhận ra qua tên tiếng Trung trên màn hình và bộ dụng cụ, chưa tự chơi thử.",
+    "proposed": "Ảnh khớp với \"鼻の角栓除去\" (Lấy nhân mụn mũi) của nhà phát triển độc lập Nhật Oichi Konnyaku. Mình nhận ra qua tên tiếng Trung trên màn hình và bộ dụng cụ. Đã mở thử trên máy của bạn ngày 25/12/2026: game hiện đúng ở 1920x1080, dùng Three.js và một shader da tự viết [17]. Chưa đo được số khung hình/giây."
+   },
+   {
+    "line": 25,
+    "current": "Riêng ý tưởng \"nặn mụn cộng phòng khám\" đã có người làm. Điểm bán hàng của mình phải là **3D chân thực và bài toán phác đồ**, vì chưa game nào trong ba game này có cả hai. Mình lấy mức chân thực làm chuẩn, không sao chép tên, giao diện hay nhân vật.",
+    "proposed": "Riêng ý tưởng \"nặn mụn cộng phòng khám\" đã có người làm. Điểm bán hàng của mình phải là **3D chân thực và bài toán phác đồ**, vì chưa game nào trong ba game này có cả hai. Mình lấy mức chân thực làm chuẩn, không sao chép tên, giao diện, nhân vật, hình ảnh, mã nguồn hay shader. Mã của game tham khảo ai cũng đọc được trên trình duyệt, nên shader da phải viết từ tài liệu công khai, không lấy file của họ làm mẫu."
+   },
+   {
+    "line": 146,
+    "current": "1. **Da có ánh sáng xuyên qua.** Da thật hơi trong và ửng đỏ ở vùng mỏng. Unreal có sẵn chế độ Subsurface Profile với hai lớp bóng và ánh sáng xuyên qua vùng mỏng [10].",
+    "proposed": "1. **Da có ánh sáng xuyên qua.** Da thật hơi trong và ửng đỏ ở vùng mỏng. Three.js không có sẵn shader da hoàn chỉnh [10], nên phải tự viết: ánh sáng loang khác nhau theo từng màu, hai lớp bóng dầu và ánh sáng xuyên cánh mũi. Mức cao thêm bước làm loang ánh sáng trên cả khung hình. Bước này tốn thêm 16 đến 20 ms mỗi khung ở 1080p trên máy của bạn, nên chỉ bật cho card rời."
+   },
+   {
+    "line": 147,
+    "current": "2. **Chi tiết cực gần.** Lỗ chân lông, vân da, lông tơ và lớp dầu bóng không đều. Có một lớp chi tiết riêng cho lúc phóng to.",
+    "proposed": "2. **Chi tiết cực gần.** Lỗ chân lông, vân da, lông tơ và lớp dầu bóng không đều. Lỗ chân lông sinh bằng code từ một bảng dữ liệu, mỗi dòng là một lỗ với vị trí, đường kính, độ sâu và nhân bên trong, nên lỗ nào cũng nặn được. Có một lớp chi tiết riêng cho lúc phóng to."
+   },
+   {
+    "line": 151,
+    "current": "6. **Âm thanh.** Tiếng ép, tiếng bật và tiếng hút thu ở cự ly gần, vì người chơi PC hay đeo tai nghe.",
+    "proposed": "6. **Âm thanh.** Tiếng ép, tiếng bật và tiếng hút nghe sát tai, vì người chơi PC hay đeo tai nghe. AI không tự thu âm được, nên dùng tiếng tổng hợp bằng code hoặc thư viện có giấy phép thương mại rõ ràng. Mình chưa tra nguồn cụ thể."
+   },
+   {
+    "line": 153,
+    "current": "**Khuôn mặt:** có thể dùng MetaHuman. MetaHuman nằm trong giấy phép Unreal, miễn phí khi doanh thu dưới 1 triệu USD [7]. Da vùng mũi và mụn vẫn phải tự làm thêm vì mẫu có sẵn không đủ chi tiết ở cự ly này. Không dùng ảnh người thật khi chưa có đồng ý bằng văn bản.",
+    "proposed": "**Khuôn mặt:** lấy hình khối từ Google GNM Head, giấy phép Apache 2.0, được dùng trong game bán ra [18]. Dự phòng là ICT-FaceKit, giấy phép MIT [19]. Cả hai chỉ cho hình khối, màu da và lỗ chân lông vẫn phải tự làm. Không dùng MetaHuman: giấy phép nay cho dùng ngoài Unreal [7], nhưng Epic khuyến nghị 32 GB RAM và card RTX 3070 để tạo nhân vật [25], máy của bạn không đạt. Tóc và mắt khó làm thật khi không có họa sĩ, nên đề xuất cho khách nhắm mắt và đeo băng đô lúc điều trị. Không dùng ảnh người thật khi chưa có đồng ý bằng văn bản."
+   },
+   {
+    "line": 155,
+    "current": "**Mục tiêu hiệu năng đề xuất:** 60 khung hình/giây ở 1080p trên máy có card RTX 3060, có mức thấp cho card cũ hơn. Steam Deck là mục tiêu phụ: muốn đạt Verified thì cần 30 khung hình/giây ở 800p và chơi được hoàn toàn bằng tay cầm [11].",
+    "proposed": "**Mục tiêu hiệu năng đề xuất:**\n\n- **Mức thấp**, đo ngay trên máy của bạn (Intel UHD 770, không có card rời): 60 khung hình/giây khi dựng 720p rồi phóng lên 1080p. Không giữ được thì khóa 30.\n- **Mức cao** cho card rời, lấy RTX 3060 làm mốc: 60 khung hình/giây ở 1080p. Máy của bạn xem được hình mức này nhưng ước chỉ khoảng 25 khung hình/giây, nên tốc độ phải đo trên máy khác.\n- **Steam Deck** là mục tiêu phụ: muốn đạt Verified thì cần 30 khung hình/giây ở 800p và chơi được hoàn toàn bằng tay cầm [11]. Hiện chưa có máy để thử."
+   },
+   {
+    "line": 159,
+    "current": "| | Unreal Engine 5 (chọn) | Unity 6 HDRP |",
+    "proposed": "| | Three.js và Electron (chọn) | Godot 4.8 (dự phòng) | Unity 6.7 URP | Unreal Engine 5.9 |"
+   },
+   {
+    "line": 160,
+    "current": "|---|---|---|",
+    "proposed": "|---|---|---|---|---|"
+   },
+   {
+    "line": 161,
+    "current": "| Da và khuôn mặt | Shader da và MetaHuman có sẵn, dùng chung một hệ | Có shader da, phải tự đưa mặt vào |",
+    "proposed": "| Da cận cảnh | Phải tự viết shader; game trong ảnh đã làm được theo cách này [17] | Có sẵn tán xạ dưới da, nhưng chỉ ở chế độ Forward+ [23] | Không có sẵn, phải tự viết shader [24] | Có sẵn, trần chất lượng cao nhất |"
+   },
+   {
+    "line": 162,
+    "current": "| Độ khó | Nặng máy, học lâu hơn | Dễ học hơn, viết bằng C# |",
+    "proposed": "| Chạy trên máy của bạn | Đã đo cảnh thử: 14,8 ms mỗi khung khi dựng 720p | Nhẹ, nhưng chưa đo chế độ có tán xạ dưới da | Chưa đo | Thiếu RAM và card rời so với mức Epic khuyến nghị [22] |\n| AI làm bằng file chữ và dòng lệnh | Toàn bộ | Toàn bộ | Phần lớn, chỉ qua công cụ được Unity duyệt | Nhiều file nhị phân |\n| Lên Steam | Được, nhưng ít tiền lệ game 3D trả phí, overlay còn lỗi [20] | Tốt | Tốt nhất, có gói chính thức | Tốt |"
+   },
+   {
+    "line": 163,
+    "current": "| Phí | 5% phần doanh thu vượt 1 triệu USD của mỗi game [8] | Miễn phí ban đầu, cần gói Pro khi doanh thu hoặc vốn trên 200.000 USD/năm [9] |",
+    "proposed": "| Phí bản quyền | Không có | Không có | Miễn phí ban đầu, cần gói Pro khi doanh thu hoặc vốn trên 200.000 USD/năm [9] | 5% phần doanh thu vượt 1 triệu USD của mỗi game [8] |"
+   },
+   {
+    "line": 165,
+    "current": "Mình chọn Unreal vì độ chân thực là yêu cầu số một của bạn. Nên đổi sang Unity nếu bạn đã quen C# hoặc máy làm game yếu.",
+    "proposed": "Mình chọn Three.js đóng gói bằng Electron vì ba lý do: đã đo được trên máy của bạn, AI làm và kiểm tra được hoàn toàn bằng file chữ, và game trong ảnh cho thấy công nghệ này làm được da cận cảnh đẹp. Điểm yếu là khâu lên Steam. Nếu da ở chặng 1 hoặc bản đóng gói ở chặng 1b không đạt thì đổi sang Godot; bảng lỗ chân lông, công thức da và luật chơi vẫn dùng lại được."
+   },
+   {
+    "line": 167,
+    "current": "Phần luật chơi, gồm chỉ số da, giá, phác đồ và chấm sao, nên để trong bảng dữ liệu riêng. Như vậy có thể cân bằng và kiểm tra tự động mà không cần mở Unreal.",
+    "proposed": "Phần luật chơi, gồm chỉ số da, giá, phác đồ và chấm sao, để trong bảng dữ liệu riêng và chạy được bằng Node. Như vậy AI cân bằng và kiểm tra tự động được mà không cần mở phần hình, và giữ lại được phần này nếu phải đổi engine."
+   },
+   {
+    "line": 171,
+    "current": "Mình chưa ghi ngày hoàn thành vì chưa biết ai cùng làm và làm bao nhiêu giờ mỗi tuần. Mỗi chặng chỉ đi tiếp khi đạt điều kiện.",
+    "proposed": "AI viết code, tạo hình và tự kiểm tra bằng ảnh chụp. Bạn chơi thử, quyết định, lo tài khoản và thanh toán. Mình chưa ghi ngày hoàn thành; sẽ ước lượng sau chặng 1, khi đã biết cần bao nhiêu vòng sửa để da đạt. Mỗi chặng chỉ đi tiếp khi đạt điều kiện."
+   },
+   {
+    "line": 175,
+    "current": "| 1. Vùng mũi mẫu | Một mảng da mũi trong Unreal, cây nặn, máy hút, âm thanh | Đặt cạnh ảnh tham khảo thấy đẹp hơn rõ, chạy mượt trên máy bạn |",
+    "proposed": "| 1. Vùng mũi mẫu | Một mảng da mũi bằng Three.js, mở trong trình duyệt, có cây nặn, máy hút, âm thanh | 5 người xem 6 cặp ảnh không ghi nguồn, ảnh của mình được chọn giống da thật hơn ảnh game tham khảo ít nhất 20/30 lượt. Dựng 720p trên máy của bạn, ít nhất 95% khung hình kịp nhịp 60 Hz |\n| 1b. Thử bản đóng gói | Bản Electron chạy độc lập, tay cầm có rung, nối thử với Steam (bạn cần cài và đăng nhập Steam) | Chơi trọn mảng mũi bằng tay cầm; overlay mở được, hoặc tắt đi mà game không lỗi |"
+   },
+   {
+    "line": 180,
+    "current": "| 6. Phát hành | 25 đến 30 màn, 8 khách, phòng khám, chế độ thư giãn | |",
+    "proposed": "| 6. Phát hành | 25 đến 30 màn, 8 khách, phòng khám, chế độ thư giãn | Chơi trọn bản đóng gói trên ít nhất một máy có card rời, đạt mục tiêu mức cao ở mục 7 |"
+   },
+   {
+    "line": 187,
+    "current": "- Phải khai báo nội dung do AI tạo, kể cả hình ảnh, âm thanh và code [15].",
+    "proposed": "- Phải khai báo nội dung có AI hỗ trợ tạo ra mà người chơi nhìn, nghe hoặc đọc được: hình ảnh, âm thanh, cốt truyện, bản dịch [15]. Trang khai báo hiện không nhắc đến code. Game này do AI làm gần như toàn bộ, nên khai cả texture sinh bằng script, và giữ sổ ghi nguồn cùng giấy phép của từng hình, âm thanh."
+   },
+   {
+    "line": 189,
+    "current": "**Chưa làm trong bản đầu:** chơi nhiều người, quét mặt người chơi, toàn thân, nhiều chi nhánh, bản điện thoại, VR.",
+    "proposed": "**Chưa làm trong bản đầu:** chơi nhiều người, quét mặt người chơi, toàn thân, nhiều chi nhánh, bản điện thoại, bản console, VR. Riêng console nhiều khả năng phải viết lại phần hình bằng engine khác."
+   },
+   {
+    "line": 203,
+    "current": "| Da trông giả ở cự ly gần | Làm chặng 1 trước, chưa làm gì khác |",
+    "proposed": "| Da trông giả ở cự ly gần | Làm chặng 1 trước, chưa làm gì khác. Nếu da tự sinh chưa đạt thì mua một bộ texture da có giấy phép rõ ràng, khoảng 169 USD [21], trước khi tính chuyện đổi engine |"
+   },
+   {
+    "line": 204,
+    "current": "| Unreal quá nặng cho người làm ít kinh nghiệm | Giữ phạm vi nhỏ, chưa làm phòng khám đi lại được cho tới sau chặng 2 |",
+    "proposed": "| AI là người làm duy nhất, không có họa sĩ 3D | Giữ phạm vi nhỏ, chưa làm phòng khám đi lại được cho tới sau chặng 2 |\n| Công nghệ web ít tiền lệ game 3D trả phí trên Steam, Steam overlay trong Electron còn lỗi [20] | Làm chặng 1b trước chặng 2; tách luật chơi khỏi phần hình để còn đổi sang Godot được |\n| Máy của bạn không có card rời | Mượn một máy có card rời để đo ở cuối chặng 1, chặng 4 và trước khi phát hành |\n| Mạng của máy này không vào được trang cửa hàng Steam (thử ngày 25/12/2026) | Bạn tự kiểm tra đăng nhập Steam và Steamworks trước khi đóng phí 100 USD |"
+   },
+   {
+    "line": 220,
+    "current": "10. Unreal, Subsurface Profile: https://dev.epicgames.com/documentation/en-us/unreal-engine/subsurface-profile-shading-model-in-unreal-engine",
+    "proposed": "10. Three.js r188, ghi chú phát hành: https://github.com/mrdoob/three.js/releases/tag/r188"
+   },
+   {
+    "line": 226,
+    "current": "16. AAD, cách làm sạch mụn: https://www.aad.org/public/diseases/acne/skin-care/clearer-skin/acne-how-to-clear",
+    "proposed": "16. AAD, cách làm sạch mụn: https://www.aad.org/public/diseases/acne/skin-care/clearer-skin/acne-how-to-clear\n17. Game tham khảo, trang chơi: https://oichikonnyaku.com/hanakakusen/\n18. Google GNM Head: https://huggingface.co/google/gnm-v4\n19. ICT-FaceKit: https://github.com/ICT-VGL/ICT-FaceKit\n20. Lỗi Steam overlay trong Electron: https://github.com/ceifa/steamworks.js/issues/95\n21. Universal Human, bộ texture đầu: https://sites.google.com/view/universalhuman/products/shaders-textures/head-textures\n22. Epic, cấu hình khuyến nghị cho Unreal: https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-and-software-specifications-for-unreal-engine\n23. Godot, so sánh các chế độ dựng hình: https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html\n24. Unity 6.7, so sánh URP và HDRP: https://docs.unity.com/en-us/engine/6000.7/manual/render-pipelines/choose-a-render-pipeline/feature-comparison\n25. MetaHuman, cấu hình khuyến nghị: https://dev.epicgames.com/documentation/metahuman/metahuman-hardware-requirements-in-unreal-engine"
+   }
+  ]
+ },
+ "challenges": [
+  {
+   "lens": "technical",
+   "result": {
+    "verdict": "holds_with_changes",
+    "claims": [
+     {
+      "claim": "Three.js WebGL 2 chạy được cảnh da cận cảnh trên đúng máy này (UHD 770, một thanh RAM 2133).",
+      "status": "confirmed",
+      "evidence": "Mình tự đo lại ngày 25/12/2026 bằng bộ đếm thời gian GPU trong trình duyệt của app (Chrome 156, ANGLE D3D11), chạy từng khung bằng lệnh. Game tham khảo (Three.js r170, 14 lệnh vẽ), canvas 1552x1080: cả khuôn mặt trung vị 16,4-17,0 ms, p95 21-24 ms; phóng sát, da phủ kín, có dụng cụ: 11,7-12,9 ms, p95 14,0-17,7 ms. Canvas 912x720: 5,1 ms, p95 7,3 ms. CPU khoảng 1 ms mỗi khung. Đây là thời gian GPU, chưa phải nhịp khung hình hiện lên màn hình.",
+      "source": "Đo trực tiếp tại https://oichikonnyaku.com/hanakakusen/"
+     },
+     {
+      "claim": "Khoảng 10 ms mỗi khung không giảm khi hạ độ phân giải, nên xuống 720p chỉ cứu được khoảng 6 ms.",
+      "status": "refuted",
+      "evidence": "Phép tính từ ba số đo cũ thì đúng (phần cố định khoảng 10,2 ms), nhưng đó là đặc điểm của cảnh thử đó, không phải của Three.js hay của máy. Game tham khảo phóng sát giảm từ 11,7 xuống 5,1 ms khi số điểm ảnh giảm từ 1,68 xuống 0,66 triệu, tức phần cố định chỉ khoảng 1 ms (suy từ 2 điểm, khung hình hơi khác nhau). Bóng đổ 2048 với 125 nghìn tam giác chỉ tốn 0,85 ms.",
+      "source": "Đo trực tiếp trên máy này"
+     },
+     {
+      "claim": "Cảnh 14,8 ms ở 720p là đủ để đạt ít nhất 95% khung hình kịp nhịp 60 Hz.",
+      "status": "refuted",
+      "evidence": "Mâu thuẫn với chính số liệu của quyết định: 14,8 ms cộng dao động 15-20% là 17,0-17,8 ms, vượt 16,7 ms. Trong các phép đo của mình, p95 cao hơn trung vị từ khoảng 20% tới hơn 80%. Cảnh thật còn thêm nhân mụn, vẽ vết và khử răng cưa. Muốn đạt 95% thì trung vị nên khoảng 10-11 ms (suy luận).",
+      "source": "Số trong quyết định và đo trực tiếp"
+     },
+     {
+      "claim": "Tán xạ dưới da trên cả khung hình tốn thêm 16-20 ms ở 1080p trên máy này, nên chỉ bật cho card rời.",
+      "status": "refuted",
+      "evidence": "Số 16-20 ms là có thật, nhưng do định dạng ảnh RGBA16F ăn băng thông. Chỉ riêng 2 lượt làm nhòe: 1080p RGBA16F 11/17/25 mẫu là 10,4/12,7/16,4 ms; cùng việc với R11F_G11F_B10F là 3,8 ms (11 mẫu) và 5,9 ms (17 mẫu); ở 720p R11F là 1,7-2,6 ms. Cả chuỗi da đơn giản, tán xạ 17 mẫu, chỉnh màu, phóng lên 1080p: dựng 720p R11F trung vị 6,5-6,7 ms (p95 9-12); dựng 1080p R11F 11,9-12,6 ms; dựng 1080p RGBA16F 19,4-19,8 ms. Đây là tấm phẳng, 4 map 2K, 3 đèn, chưa có đầu người và nhân mụn. Kết luận: mức thấp có thể có tán xạ thật ở 720p.",
+      "source": "Đo trực tiếp trên máy này; mã đo viết bằng WebGL 2 thuần"
+     },
+     {
+      "claim": "Three.js r188 không có sẵn shader da hoàn chỉnh, phải tự viết.",
+      "status": "confirmed",
+      "evidence": "Đúng, và nặng hơn quyết định đã ghi. r188 (21/12/2026, mới 4 ngày) vừa gỡ khỏi nhánh WebGL: SubsurfaceScatteringShader, GTAOPass, SAOPass, SSAOPass, SSRPass, TAARenderPass; tài liệu chỉ sang WebGPURenderer cho phần lớn. Mình đã kiểm tra: ba file (SubsurfaceScatteringShader, GTAOPass, TAARenderPass) còn trong gói 0.187.0 và mất trong 0.188.0. SSSNode trong thư viện là bóng tiếp xúc (Screen-Space Shadows), không phải tán xạ. MeshSSSNodeMaterial là vật liệu node ghi rõ là thử nghiệm, chỉ mô phỏng ánh sáng xuyên qua.",
+      "source": "https://github.com/mrdoob/three.js/wiki/Migration-Guide ; https://github.com/mrdoob/three.js/releases/tag/r188 ; gói npm three 0.187.0 và 0.188.0"
+     },
+     {
+      "claim": "Chọn WebGL 2 là hướng an toàn lâu dài trong Three.js.",
+      "status": "uncertain",
+      "evidence": "Tài liệu chính thức nói WebGLRenderer vẫn được bảo trì và là lựa chọn khuyên dùng cho ứng dụng WebGL 2 thuần, nhưng không có kế hoạch thêm tính năng lớn. WebGPURenderer vẫn được ghi là thử nghiệm và không nhận ShaderMaterial hay onBeforeCompile, nên đổi sau này phải viết lại shader. Máy này có WebGPU (kiến trúc gen-12lp, có đếm thời gian GPU), nhưng mình chưa đo tốc độ WebGPU.",
+      "source": "https://threejs.org/manual/pages/webgpurenderer.html"
+     },
+     {
+      "claim": "Da lõm và căng dưới dụng cụ làm được trong WebGL 2 trên máy này.",
+      "status": "confirmed",
+      "evidence": "Lưới dịch đỉnh bằng texture trong vertex shader, dựng 720p: 125 nghìn tam giác 1,9 ms, 500 nghìn tam giác 3,6 ms. Mới chứng minh tốc độ, chưa chứng minh nhìn giống da thật.",
+      "source": "Đo trực tiếp trên máy này"
+     },
+     {
+      "claim": "Vẽ vết lưu lại trên da bằng texture 2K, hoặc 4K cho card rời, là ổn.",
+      "status": "uncertain",
+      "evidence": "2K được nếu cẩn thận: vẽ lại toàn bộ tấm 2K tốn 4,9 ms, tạo lại mipmap 2K tốn 1,2 ms. Tạo lại mipmap 4K tốn 17 ms, tức mất trọn một khung hình trên máy này. Phải chỉ vẽ vùng nhỏ quanh dụng cụ. Chưa đo trên card rời.",
+      "source": "Đo trực tiếp trên máy này"
+     },
+     {
+      "claim": "Khử răng cưa không phải vấn đề (quyết định không nhắc tới).",
+      "status": "refuted",
+      "evidence": "Đốm sáng ở lỗ chân lông cần khử răng cưa (suy luận), mà nhánh WebGL của r188 không còn TAA. MSAA 4x trên cảnh 125 nghìn tam giác: 720p R11F thêm khoảng 2,2 ms, 720p RGBA16F thêm 4,7 ms, 1080p RGBA16F thêm 12 ms (7,1 lên 19,2). EffectComposer mặc định dùng RGBA16F, nên để mặc định là dính mức đắt.",
+      "source": "Đo trực tiếp; EffectComposer.js trong gói three 0.188.0"
+     },
+     {
+      "claim": "AI làm và kiểm tra hình được hoàn toàn bằng file chữ và lệnh, không cần trình biên tập đồ họa.",
+      "status": "confirmed",
+      "evidence": "Trong lượt này mình đã mở trang, đổi kích thước, bấm nút, giả lập chuột, chụp ảnh và đo GPU hoàn toàn bằng lệnh. AI không tự kiểm được cảm giác tay, độ rung thật và âm thanh; phần đó cần bạn.",
+      "source": "Thao tác trực tiếp trong phiên này"
+     },
+     {
+      "claim": "Một lệnh tự động (Playwright) là đủ để chụp ảnh và đo tốc độ tin được.",
+      "status": "uncertain",
+      "evidence": "Có bẫy. Chrome không cửa sổ mặc định ép dựng bằng phần mềm, phải thêm --enable-gpu. Playwright mặc định dùng bản chromium-headless-shell và luôn bật --enable-unsafe-swiftshader, nên có thể âm thầm chạy bằng CPU. Khung trình duyệt ẩn trong app chỉ chạy 7 khung hình trong 8 giây, nên không đo được nhịp 60 Hz ở đó. Phải mở cửa sổ thật và kiểm tra tên GPU trước mỗi lần đo.",
+      "source": "https://chromium.googlesource.com/chromium/src.git/+/main/docs/gpu/using-gpu-hardware-in-headless-chrome.md ; chromiumSwitches.ts và chromium.ts trong mã nguồn Playwright"
+     },
+     {
+      "claim": "Steam overlay trong Electron còn lỗi, nhưng tắt được.",
+      "status": "confirmed",
+      "evidence": "Issue #95 vẫn mở, bình luận mới nhất 26/11/2026 với Electron 44 trên Windows 11: cửa sổ ma khi Alt+Tab. Bỏ cờ disable-direct-composition thì overlay mất hoặc phủ xám. Tài liệu Valve không ghi overlay là bắt buộc. steamworks.js 0.4.0 ra từ 8/2024; steamworks-ffi-node 0.13.0 ra 21/12/2026, chỉ một người duy trì, overlay ghi là thử nghiệm và Steam Input mới thử với tay cầm ảo.",
+      "source": "https://github.com/ceifa/steamworks.js/issues/95 ; https://partner.steamgames.com/doc/features/overlay ; https://github.com/ArtyProf/steamworks-ffi-node"
+     },
+     {
+      "claim": "Tốc độ đo trong trình duyệt sẽ giữ nguyên khi đóng gói Electron.",
+      "status": "uncertain",
+      "evidence": "Chưa ai đo. Để bật overlay, steamworks.js thêm cờ in-process-gpu và disable-direct-composition, rồi ép vẽ lại 60 lần/giây. Các cờ này đổi đường đưa hình ra màn hình, nên phải đo lại với đúng cờ đó.",
+      "source": "https://cdn.jsdelivr.net/npm/steamworks.js/index.js"
+     },
+     {
+      "claim": "GPU Steam Deck mạnh hơn máy này khoảng 2 lần nên tốc độ ít lo; Electron trên Deck vẫn phải thử.",
+      "status": "confirmed",
+      "evidence": "Deck 1,6 TFLOPS. UHD 770 có 32 EU, tối đa 1,5 GHz, tính ra khoảng 0,77 TFLOPS, tức chênh khoảng 2,1 lần (số lý thuyết). Về Electron trên Deck chỉ tìm được một báo cáo: bản Linux lỗi khi thêm vào Steam, chạy được khi thêm --no-sandbox. Chưa kiểm chứng tay cầm và rung.",
+      "source": "https://www.steamdeck.com/en/tech ; thông số Intel Core i7-12700; https://steamcommunity.com/app/1675200/discussions/1/4826187053916237100"
+     },
+     {
+      "claim": "Bật XMP đưa RAM từ 2133 lên 3200, băng thông tăng khoảng 50%.",
+      "status": "confirmed",
+      "evidence": "Đọc từ Windows: một thanh CMK16GX4M1E3200C16 đang chạy 2133, bo Z690M AORUS ELITE DDR4 có 4 khe. Lý thuyết 17,1 lên 25,6 GB/s. Các phép đo RGBA16F chậm đi nhanh hơn mức tăng điểm ảnh (gấp 3,6 lần khi điểm ảnh gấp 2,25), cho thấy máy nghẽn băng thông. Thêm một thanh nữa để chạy kênh đôi có lợi hơn trên lý thuyết, nhưng tốn tiền.",
+      "source": "Đọc cấu hình máy và đo trực tiếp"
+     },
+     {
+      "claim": "GPU này không chạy được Lumen, Nanite và Virtual Shadow Maps nên Unreal không hợp máy.",
+      "status": "confirmed",
+      "evidence": "Epic (bản 5.9) khuyến nghị 32 GB RAM, card từ 8 GB. Lumen yêu cầu RTX 2000, RX 6000 hoặc Intel Arc trở lên. Nanite và VSM cần atomics của Shader Model 6.6. Một người dùng UHD 730, cùng thế hệ, driver 32.0.101.7084 (máy này là 7085), báo UE5 lỗi không hỗ trợ SM6, phải mở bằng D3D11. Riêng Nanite và VSM là bằng chứng gián tiếp: không có tuyên bố chính thức cho UHD 770.",
+      "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-and-software-specifications-for-unreal-engine ; https://forums.unrealengine.com/t/2706494"
+     },
+     {
+      "claim": "Driver Intel không phải rủi ro đáng kể cho Three.js.",
+      "status": "uncertain",
+      "evidence": "Từ 19/9/2025, Intel chỉ sửa lỗi nghiêm trọng và bảo mật cho đồ họa đời 11-14, nên đừng trông chờ bản vá riêng cho game. Danh sách lỗi driver của Chromium cho Intel trên Windows chủ yếu về video; hai mục liên quan là giới hạn MSAA ở 4x và lỗi tạo texture kèm dữ liệu, cả hai đã có cách né sẵn. Mình không gặp lỗi khi đo. Điểm này nghiêng về Three.js hơn các engine dựa vào D3D12 hay Vulkan (suy luận).",
+      "source": "https://www.intel.com/content/www/us/en/support/articles/000101986/graphics.html ; gpu_driver_bug_list.json của Chromium"
+     },
+     {
+      "claim": "Godot chỉ có tán xạ dưới da ở Forward+.",
+      "status": "confirmed",
+      "evidence": "Bảng của tài liệu Godot 4.8: Compatibility và Mobile không hỗ trợ, Forward+ có. Cấu hình tối thiểu cho Forward+ là đồ họa tích hợp có Vulkan 1.0, khuyến nghị là card rời GTX 1050. Con số 65-80 khung hình/giây ở chế độ Mobile mình không kiểm lại được.",
+      "source": "https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html ; https://docs.godotengine.org/en/stable/about/system_requirements.html"
+     },
+     {
+      "claim": "Lưới GNM Head dùng làm mũi cận cảnh được.",
+      "status": "uncertain",
+      "evidence": "Giấy phép Apache 2.0, dùng thương mại được. Nhưng cả đầu chỉ có 17.821 đỉnh, tính cả răng, lưỡi và mắt, nên vùng mũi rất thưa, chắc chắn phải chia nhỏ và làm mịn. Chưa ai dựng thử ở cự ly 5-10 cm.",
+      "source": "https://huggingface.co/google/gnm-v4 ; https://arxiv.org/abs/2607.23687"
+     },
+     {
+      "claim": "Da tự sinh bằng code sẽ trông thật ở cự ly gần.",
+      "status": "uncertain",
+      "evidence": "Mình không tìm được bằng chứng. Ảnh game tham khảo phóng sát trên máy này cũng còn hơi giống nhựa: vân da to, nhân mụn là đĩa phẳng. Vậy vượt nó là có thể, nhưng nó không chứng minh công nghệ này đã đạt mức như thật.",
+      "source": "Ảnh chụp trực tiếp trong phiên này"
+     }
+    ],
+    "corrections": [
+     "Giữ Three.js WebGL 2 và Electron. Về kỹ thuật mình không bác được lựa chọn này; số đo mới còn tốt hơn quyết định đã ghi.",
+     "Khóa cứng một phiên bản Three.js, không tự nâng. Ghi vào kế hoạch rằng r188 đã gỡ các bộ hiệu ứng AO, SSR, TAA và shader tán xạ khỏi nhánh WebGL. Chọn một trong hai: dùng r187 còn đủ file, hoặc r188 và tự viết toàn bộ hậu kỳ. Đừng nhầm SSSNode (bóng tiếp xúc) với tán xạ dưới da.",
+     "Sửa dòng 146: bỏ câu bước làm loang ánh sáng 'chỉ nên bật cho card rời'. Thay bằng: mức thấp dùng tán xạ ở 720p với định dạng R11F_G11F_B10F (đo khoảng 6,5 ms cho cả chuỗi đơn giản), mức cao dùng độ phân giải đầy đủ và nhiều mẫu hơn.",
+     "Ghi quy tắc kỹ thuật: trên máy này không dùng RGBA16F cho ảnh trung gian toàn màn hình, trừ khi đo thấy cần. EffectComposer mặc định là RGBA16F nên phải tự truyền render target.",
+     "Đổi ngân sách ở chặng 1: trung vị GPU không quá khoảng 10-11 ms ở 720p, vì p95 mới quyết định 95% khung hình. Mức 14,8 ms của cảnh thử cũ nhiều khả năng trượt chính tiêu chí này.",
+     "Bỏ câu 'khoảng 10 ms không giảm khi hạ độ phân giải' ở phần rủi ro, vì đó là đặc điểm của cảnh thử cũ. Vẫn đo riêng từng phần như đã định.",
+     "Sửa dòng 17: đã đo được GPU của game tham khảo ở canvas 1552x1080 trên máy này: cả mặt 16,4-17,0 ms, phóng sát 11,7-12,9 ms. Vì nó gần 60 khung hình/giây ở chiều cao 1080, hãy thử thêm mức 900p cho cảnh cận, đừng dừng ở 720p.",
+     "Thêm khử răng cưa vào thí nghiệm đầu: MSAA 4x với R11F ở 720p (khoảng 2 ms), làm nhám theo mipmap để lỗ chân lông không lấp lánh, và chụp vài khung liên tiếp khi đèn hoặc máy quay di chuyển. Ảnh tĩnh không lộ lỗi này.",
+     "Vẽ vết trên da: chỉ cập nhật vùng nhỏ quanh dụng cụ, không tạo lại mipmap 4K mỗi khung (17 ms trên máy này).",
+     "Lệnh kiểm thử phải mở cửa sổ thật, hoặc thêm --enable-gpu, đọc tên GPU và dừng ngay nếu thấy SwiftShader hay WARP. Nhịp 60 Hz chỉ đo trong cửa sổ đang hiện, không đo ở khung trình duyệt ẩn.",
+     "Kéo một bản Electron trống lên cuối chặng 1: chạy đúng mảng mũi với cờ của overlay (in-process-gpu, disable-direct-composition), đo lại tốc độ, thử Alt+Tab và tay cầm có rung. Nếu overlay làm chậm hoặc sinh cửa sổ ma thì tắt.",
+     "Thêm cờ force_high_performance_gpu của Electron cho laptop có hai GPU, và thử trên một máy như vậy trước khi phát hành.",
+     "GNM Head cả đầu chỉ có 17.821 đỉnh: ghi rõ phải chia nhỏ và làm mịn vùng mũi, khoảng 125 nghìn tam giác trở lên (đo khoảng 1,9 ms ở 720p).",
+     "Ghi rõ phần AI không tự kiểm được: cảm giác lực, độ rung và âm thanh. Bạn phải thử các phần này ở mỗi chặng.",
+     "Nói rõ giới hạn của số đo: đây là thời gian GPU trong khung trình duyệt ẩn, cảnh tổng hợp đơn giản. Chưa có số nào cho bản Electron, card rời, Steam Deck hay cảnh đầy đủ."
+    ]
+   }
+  },
+  {
+   "lens": "shipping",
+   "result": {
+    "verdict": "holds_with_changes",
+    "claims": [
+     {
+      "claim": "Giấy phép engine: Three.js và Electron đều dùng được cho game bán ra, không có phí bản quyền.",
+      "status": "confirmed",
+      "evidence": "Cả hai là giấy phép MIT. Nghĩa vụ duy nhất là kèm thông báo bản quyền và giấy phép trong bản phát hành. Tài liệu Valve ghi MIT, BSD và Apache 2.0 dùng chung với Steamworks SDK được, còn GPL thì có vấn đề.",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/dev/LICENSE ; https://raw.githubusercontent.com/electron/electron/main/LICENSE ; https://partner.steamgames.com/doc/sdk/uploading/distributing_opensource"
+     },
+     {
+      "claim": "Đóng gói bằng Electron không kéo theo vấn đề giấy phép nào khác (quyết định không nhắc tới).",
+      "status": "refuted",
+      "evidence": "Cấu hình build của Electron bật proprietary_codecs = true và ffmpeg_branding = \"Chrome\", tức mặc định kèm ffmpeg có codec độc quyền. Chú thích trong mã nguồn nói ffmpeg được tách thành thư viện riêng để ai không muốn phát hành codec đó, hoặc cần tuân thủ LGPL, thay được. Bản v45.8.2 (18/12/2026) có sẵn ffmpeg-v45.8.2-win32-x64.zip (762 KB) và bản linux-x64. Suy luận của mình: đây là file để thay, và dùng âm thanh Opus/Ogg hoặc WAV thì game không cần codec độc quyền. Sửa được, không phải lý do bỏ Electron.",
+      "source": "https://raw.githubusercontent.com/electron/electron/main/build/args/release.gn ; https://raw.githubusercontent.com/electron/electron/main/build/args/all.gn ; https://github.com/electron/electron/releases/tag/v45.8.2"
+     },
+     {
+      "claim": "Google GNM Head dùng Apache 2.0, được dùng trong game bán ra, file 54 MB.",
+      "status": "confirmed",
+      "evidence": "Trang mô hình v4.0 và README GitHub đều ghi Apache 2.0, cho dùng thương mại. gnm_head.npz nặng 53,8 MB, không thấy cổng đăng nhập. Điều 4 của Apache 2.0 buộc kèm bản giấy phép và ghi rõ file nào đã sửa. Danh sách file gốc trên GitHub không có NOTICE. Chỉ thấy lưới và UV, không thấy texture. Lưu ý: gói v4 mới đăng khoảng 9 ngày. Báo cáo kỹ thuật nói dữ liệu quét từ hơn 5.000 người, nhưng phần mình đọc không nói gì về sự đồng ý của họ.",
+      "source": "https://huggingface.co/google/gnm-v4 ; https://huggingface.co/google/gnm-v4/tree/main/v4_0 ; https://github.com/google/GNM ; https://arxiv.org/html/2607.23687v3 ; https://www.apache.org/licenses/LICENSE-2.0.txt"
+     },
+     {
+      "claim": "ICT-FaceKit (dự phòng) dùng giấy phép MIT.",
+      "status": "confirmed",
+      "evidence": "File LICENSE là MIT, bản quyền USC ICT 2020, không có điều khoản thêm. Chỉ đúng với bản nhẹ trên GitHub: README ghi bản đầy đủ sẽ theo một giấy phép riêng của USC.",
+      "source": "https://raw.githubusercontent.com/ICT-VGL/ICT-FaceKit/master/LICENSE ; https://github.com/ICT-VGL/ICT-FaceKit"
+     },
+     {
+      "claim": "Đầu quét Lee Perry-Smith chỉ dùng nội bộ, không đưa vào bản bán.",
+      "status": "confirmed",
+      "evidence": "Giấy phép là CC BY 3.0, nên dùng nội bộ là an toàn, thậm chí thận trọng hơn mức cần. Phải ghi tên tác giả nếu đưa ảnh hoặc bản web có đầu này cho người ngoài.",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/LeePerrySmith/LeePerrySmith_License.txt"
+     },
+     {
+      "claim": "Nếu map tự sinh không đạt thì mua Universal Human (169 USD) rồi dùng tiếp trong Three.js/Electron.",
+      "status": "uncertain",
+      "evidence": "Giá 169 USD đúng theo trang sản phẩm. Giấy phép cho dùng trong video game, nhưng buộc có biện pháp hợp lý, ví dụ định dạng riêng không xuất, trích hay dịch ngược được, để người chơi không lấy được file. Gói asar mặc định của Electron khó coi là đạt (suy luận). Quyết định có nêu xung đột này ở phần rủi ro, nhưng phần \"Trượt thì\" lại ghi mua thẳng. Giấy phép tính theo từng người dùng và không nhắc gì đến AI.",
+      "source": "https://sites.google.com/view/universalhuman/products/shaders-textures/head-textures ; https://www.sites.google.com/view/universalhuman/license-agreement"
+     },
+     {
+      "claim": "Bằng sáng chế Disney US12651397B2 còn hiệu lực và cần tránh.",
+      "status": "confirmed",
+      "evidence": "Google Patents ghi còn hiệu lực, cấp ngày 9/6/2026, hết hạn ước tính 6/4/2044. Điều 1 đòi đủ năm bước: đồ thị có nút gắn lỗ chân lông và cạnh gắn nếp nhăn, chia nếp nhăn vào các nhóm, map displacement tính sẵn cho mỗi nhóm, map displacement ghép cho từng khung hình, rồi sửa khung hình. Bảng lỗ chân lông tự nó không có đồ thị nếp nhăn này nên ít đụng (suy luận, không phải ý kiến luật sư).",
+      "source": "https://patents.google.com/patent/US12651397B2/en"
+     },
+     {
+      "claim": "Overlay trong Electron còn lỗi, thư viện Steam mới nhất chỉ một người duy trì.",
+      "status": "confirmed",
+      "evidence": "Đúng, và nặng hơn quyết định mô tả. steamworks-ffi-node 0.13.0 (21/12/2026, SDK 1.65, một tài khoản duy trì trên npm) có overlay ghi là thử nghiệm. Issue #64 còn mở: bật overlay thì game kẹt khoảng 30 khung hình/giây dù overlay đang ẩn; ngày 24/11/2026 tác giả vẫn xác nhận bị giới hạn FPS. PR #78 sửa lỗi này vẫn là bản nháp, chưa gộp. Tài liệu thư viện lại nói bản từ 0.10.5 đã hết, nên phải tự đo. Lựa chọn kia, steamworks.js 0.4.0, phát hành từ 6/8/2024 và còn lỗi cửa sổ ma khi Alt+Tab trên Windows 11 (báo gần nhất 26/11/2026).",
+      "source": "https://github.com/ArtyProf/steamworks-ffi-node/issues/64 ; https://github.com/ArtyProf/steamworks-ffi-node/issues/86 ; https://github.com/ArtyProf/steamworks-ffi-node/pull/78 ; https://github.com/ceifa/steamworks.js/issues/95 ; https://registry.npmjs.org/steamworks.js"
+     },
+     {
+      "claim": "Tài liệu Valve không ghi overlay là bắt buộc, nên có thể tắt.",
+      "status": "uncertain",
+      "evidence": "Vế đầu đúng: trang overlay và trang quy trình duyệt đều không đòi overlay, trang SDK ghi SDK chỉ bắt buộc để tải bản build lên. Vế sau thiếu cái giá phải trả: Valve ghi trên Windows chính overlay móc vào XInput, DirectInput, RawInput, Windows.Gaming.Input rồi tạo tay cầm Xbox giả lập. Vì vậy tắt overlay có thể làm mất Steam Input cho tay cầm không phải Xbox (suy luận, Valve không nói rõ trường hợp thiếu overlay). Chưa tìm được nguồn xác nhận rung hoạt động trong Electron khi chạy qua Steam.",
+      "source": "https://partner.steamgames.com/doc/features/overlay ; https://partner.steamgames.com/doc/store/review_process ; https://partner.steamgames.com/doc/sdk ; https://partner.steamgames.com/doc/features/steam_controller/steam_input_gamepad_emulation_bestpractices"
+     },
+     {
+      "claim": "Steam Deck là mục tiêu phụ khả thi với Electron, chỉ cần thử.",
+      "status": "uncertain",
+      "evidence": "Mốc Verified trong bản kế hoạch đúng: 30 khung hình/giây ở 800p, chơi trọn bằng tay cầm. Còn thiếu: biểu tượng nút phải khớp tay cầm đang dùng, chữ cao tối thiểu 9 px ở 1280x800. Tài liệu thư viện ghi overlay mới thử ở Desktop Mode, chỉ chạy X11; tác giả PR #78 nói overlay không hiện trên Linux. Có một tiền lệ tốt: tác giả Savanna Sam (three.js và Electron) nói bản Steam chạy được trên Deck, nhưng không nói chạy gốc hay qua Proton. Hai chủ đề Steam Community về Electron ở Game Mode mình không mở được, chỉ thấy trích đoạn tìm kiếm.",
+      "source": "https://partner.steamgames.com/doc/steamhardware/compat ; https://raw.githubusercontent.com/ArtyProf/steamworks-ffi-node/main/docs/STEAM_OVERLAY_INTEGRATION.md ; https://discourse.threejs.org/t/3d-action-browser-game-made-with-three-js-savanna-sam/81902"
+     },
+     {
+      "claim": "Khai báo AI: chỉ nội dung người chơi nhìn, nghe hoặc đọc được; trang hiện không nhắc đến code.",
+      "status": "confirmed",
+      "evidence": "Trang khảo sát ghi trọng tâm là nội dung đi kèm game mà người chơi tiếp nhận: hình ảnh, âm thanh, cốt truyện, bản dịch; hiệu suất nhờ công cụ AI không phải trọng tâm. Không thấy nhắc đến code. Dòng 187 của kế hoạch hiện sai ở chữ \"code\" nên sửa là đúng. Trang còn đòi mô tả chi tiết cách dùng AI, và đòi khai mọi nội dung người lớn hoặc nhạy cảm có trong bản build.",
+      "source": "https://partner.steamgames.com/doc/gettingstarted/contentsurvey"
+     },
+     {
+      "claim": "Máy này không vào được trang cửa hàng Steam; chủ dự án chỉ cần kiểm tra đăng nhập trước khi đóng 100 USD.",
+      "status": "uncertain",
+      "evidence": "Thử lại ngày 25/12/2026: store.steampowered.com và steamcommunity.com hết thời gian chờ; partner, login, help, api.steampowered.com và file cài Steam đều phản hồi. checkout.steampowered.com chuyển hướng về trang store nên bước trả phí có thể kẹt (suy luận). Việc cần làm cũng nhiều hơn đăng nhập: tên pháp lý, tài khoản ngân hàng trùng tên, ký NDA và thỏa thuận phân phối, hồ sơ thuế xác minh có thể tới 30 ngày, và chờ 21 ngày từ lúc trả phí mới được phát hành. Phí không hoàn lại, chỉ được bù khi doanh thu đạt 1.000 USD.",
+      "source": "https://partner.steamgames.com/doc/gettingstarted/onboarding ; https://partner.steamgames.com/doc/gettingstarted/appfee ; kiểm tra bằng curl trên máy này ngày 25/12/2026"
+     },
+     {
+      "claim": "Chặng 1b chỉ cần chủ dự án cài và đăng nhập Steam.",
+      "status": "refuted",
+      "evidence": "Chỉ đúng nếu dùng steamworks.js, vì kho mã của nó có sẵn thư mục sdk/redistributable_bin. Với steamworks-ffi-node, người làm phải tự tải Steamworks SDK từ trang đối tác. Trang tải đòi đăng nhập, và README của thư viện nhắc phải tuân theo Steamworks SDK Access Agreement. Đây là một bước tài khoản và điều khoản chủ dự án chưa đồng ý.",
+      "source": "https://raw.githubusercontent.com/ArtyProf/steamworks-ffi-node/main/README.md ; https://github.com/ceifa/steamworks.js ; https://partner.steamgames.com/downloads/list"
+     },
+     {
+      "claim": "Không còn thủ tục pháp lý nào ngoài Steam (quyết định không nhắc tới).",
+      "status": "uncertain",
+      "evidence": "Báo Chính phủ dẫn Điều 37 Nghị định 147/2024/NĐ-CP: doanh nghiệp phải có giấy chứng nhận và giấy xác nhận thông báo phát hành trước khi phát hành game G4 trên mạng. Các trang luật mô tả G4 là game tải về, không tương tác với người chơi khác hay máy chủ. Game này có vẻ rơi vào định nghĩa đó. Chưa xác minh được quy định áp dụng ra sao với cá nhân bán qua Steam; cũng có một dự thảo năm 2026 đề xuất nới thủ tục. Vấn đề này giống nhau với mọi engine.",
+      "source": "https://baochinhphu.vn/dieu-kien-cung-cap-dich-vu-tro-choi-dien-tu-tren-mang-102260928095040248.htm ; https://luatvietnam.vn/linh-vuc-khac/tro-choi-dien-tu-la-gi-883-95390-article.html"
+     },
+     {
+      "claim": "Nội dung do AI làm gần như toàn bộ vẫn được bảo hộ bản quyền như bình thường (quyết định không nhắc tới).",
+      "status": "uncertain",
+      "evidence": "Cục Bản quyền Mỹ (Phần 2, 29/1/2025) kết luận chỉ viết prompt thì chưa đủ để đầu ra của AI được bảo hộ; phải có phần sáng tạo do con người quyết định hoặc chỉnh sửa. Không cản việc bán game, nhưng có thể khó kiện người sao chép texture hay code. Mình chưa tra luật Việt Nam.",
+      "source": "https://www.copyright.gov/newsnet/2025/1060.html"
+     },
+     {
+      "claim": "Godot 4.8 là đường lui hợp lệ, khâu lên Steam tốt hơn Electron.",
+      "status": "confirmed",
+      "evidence": "Godot 4.8 ổn định từ 10/12/2026, giấy phép MIT, chỉ cần kèm thông báo bản quyền. Overlay của Valve hỗ trợ Vulkan, còn trang overlay nói game chạy trên trình duyệt không hợp vì không vẽ khung hình đều. Slay the Spire 2 làm bằng Godot, bán khoảng 3 triệu bản trong tuần đầu. Chưa xác minh được bản GodotSteam mới nhất đã hỗ trợ Godot 4.8 chưa.",
+      "source": "https://godotengine.org/download/windows/ ; https://docs.godotengine.org/en/stable/about/complying_with_licenses.html ; https://partner.steamgames.com/doc/features/overlay ; https://www.gamingonlinux.com/2026/03/the-godot-powered-slay-the-spire-2-has-already-hit-over-3-million-sales"
+     },
+     {
+      "claim": "Unity chỉ cho AI điều khiển qua kênh Unity duyệt và thu hồi được bất cứ lúc nào.",
+      "status": "confirmed",
+      "evidence": "Điều khoản cập nhật 16/11/2026 cấm AI truy cập ngoài \"Authorized Agentic Access\" và cho Unity sửa, đình chỉ hoặc thu hồi phép bất cứ lúc nào. Nhưng agent tự vận hành nay được phép sẵn qua dòng lệnh Unity, nên rào cản nhẹ hơn cách quyết định mô tả. Không đủ để đổi thứ hạng.",
+      "source": "https://unity.com/legal/terms-of-service"
+     },
+     {
+      "claim": "Giấy phép MetaHuman nay cho dùng ngoài Unreal; 3D Scan Store khoảng 253 GBP; Texturing.xyz cấm AI; SkinStretch chỉ cho phi thương mại.",
+      "status": "uncertain",
+      "evidence": "Không mở lại được trang gốc: MetaHuman chuyển sang trang đăng nhập Epic, 3D Scan Store trả lỗi 403, đường dẫn điều khoản Texturing.xyz mình thử báo 404, trang giấy phép SkinStretch không phân giải được tên miền. Riêng MetaHuman, trích đoạn tìm kiếm từ trang chính thức có ghi dùng được với mọi engine. Không điểm nào trong số này chặn phương án đã chọn, vì cả bốn đều không dùng hoặc chỉ là dự phòng.",
+      "source": "https://www.metahuman.com/license ; https://www.3dscanstore.com/licensing ; https://vgl.ict.usc.edu/Research/SkinStretch"
+     }
+    ],
+    "corrections": [
+     "Overlay: ghi rõ tình trạng hiện tại vào rủi ro. Thư viện mới (steamworks-ffi-node 0.13.0) có thể ghìm game ở khoảng 30 khung hình/giây khi bật overlay; thư viện cũ (steamworks.js 0.4.0, từ 8/2024) có lỗi cửa sổ ma khi Alt+Tab. Kế hoạch mặc định nên là phát hành không gắn overlay, chỉ bật khi đo thấy ổn.",
+     "Sửa điều kiện chặng 1b. Hiện \"overlay mở được, hoặc tắt đi mà game không lỗi\" quá dễ đạt. Đề xuất: (a) đo tốc độ khi bật và tắt overlay, bật mà tụt về 30 thì coi là không dùng được; (b) khi tắt overlay, chơi trọn bằng tay cầm Xbox có rung khi mở từ Steam; (c) thử thêm một tay cầm không phải Xbox, hoặc ghi rõ chỉ hỗ trợ Xbox.",
+     "Thêm bước giấy phép cho bản Electron: thay ffmpeg mặc định bằng gói ffmpeg riêng đăng kèm mỗi bản Electron, dùng âm thanh Opus/Ogg hoặc WAV, và có màn hình \"Giấy phép\" gồm Electron, Chromium, Three.js, thư viện Steam, koffi (nếu dùng) và GNM Head.",
+     "GNM Head: ghi nghĩa vụ Apache 2.0 vào sổ nguồn, gồm kèm bản giấy phép và ghi chú đã sửa lưới. Khóa phiên bản v4.0 và lưu mã SHA-256, vì gói này mới đăng khoảng 9 ngày.",
+     "Phần \"Trượt thì\" và dòng 203: đổi \"mua Universal Human\" thành \"hỏi người bán bằng văn bản trước, được đồng ý mới mua\". Cần hỏi hai điều: cách nén và đóng gói nào đủ chống trích xuất trong game Electron, và có cho AI xử lý file không.",
+     "Chặng 1b cần thêm sự đồng ý của chủ dự án: nếu dùng steamworks-ffi-node thì phải đăng nhập trang đối tác, chấp nhận điều khoản và tải Steamworks SDK. Muốn tránh bước này lúc thử thì dùng steamworks.js, đổi lại là thư viện cũ.",
+     "Mục mốc Steam (dòng 184-186): thêm chờ 21 ngày sau khi trả phí, xác minh thuế có thể tới 30 ngày, tài khoản ngân hàng trùng tên pháp lý, và phí 100 USD không hoàn lại. Nên bắt đầu thủ tục trước chặng 3.",
+     "Rủi ro mạng: ghi chính xác là trang store và community bị chặn, còn trang đối tác và đăng nhập vẫn vào được. Trang thanh toán chuyển về store, nên chủ dự án cần thử từ một mạng khác trước khi trả phí.",
+     "Thêm rủi ro pháp lý ở Việt Nam: hỏi Sở quản lý hoặc luật sư xem bán game một người chơi qua Steam có cần giấy chứng nhận và thông báo phát hành G4 theo Nghị định 147/2024 không. Làm trước khi mở trang Steam. Mình chưa kết luận được có áp dụng hay không.",
+     "Thêm một dòng về bản quyền: nội dung chỉ do AI tạo có thể không được bảo hộ ở Mỹ. Sổ nguồn nên ghi cả các quyết định sáng tạo và chỉnh sửa do con người thực hiện.",
+     "Dòng 187 theo bản sửa là đúng, nhưng nên thêm: phải mô tả chi tiết cách dùng AI, và khai cả cảnh máu, lở loét hoặc biến dạng mặt nếu có trong bản build.",
+     "Steam Deck: thêm hai điều kiện còn thiếu là biểu tượng nút khớp tay cầm và chữ cao ít nhất 9 px ở 1280x800. Câu \"tốc độ ít lo\" chỉ là suy luận; chưa ai thử Electron ở Game Mode cho dự án này. Nên thử bản Windows qua Proton trước bản Linux.",
+     "Ảnh chụp game tham khảo và đầu Lee Perry-Smith chỉ dùng cho buổi so ảnh kín, không đăng công khai. Mình không tìm được điều khoản sử dụng của game tham khảo.",
+     "Lý do loại Unity cần nói nhẹ hơn: từ điều khoản 16/11/2026, AI tự vận hành được phép sẵn qua dòng lệnh Unity, dù Unity vẫn giữ quyền thu hồi. Thứ hạng không đổi."
+    ]
+   }
+  }
+ ],
+ "research": [
+  {
+   "key": "unreal",
+   "result": {
+    "option": "Unreal Engine 5 (bản 5.9)",
+    "version": "Unreal Engine 5.9, phát hành 10/12/2026 theo bài công bố của Epic (https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274). Tính đến 25/12/2026 mình chưa thấy bản vá 5.9.1. Bản vá gần nhất của nhánh trước là 5.8.4, ngày 20/10/2026 theo PatchBot (https://patchbot.io/games/unreal-engine/articles/1855-584-hotfix-released).",
+    "criteria": [
+     {
+      "name": "runs_on_this_machine",
+      "score": 2,
+      "finding": "Kết luận: mở và làm được ở chế độ rút gọn, nhưng rất chật.\n\nYêu cầu chính thức: Epic khuyến nghị 32 GB RAM và card từ 8 GB VRAM, máy này thiếu cả hai. Trang đó chỉ ghi mức tối thiểu cho phần mềm, không ghi cho GPU và RAM.\n\nĐo trực tiếp trên máy (hỏi Direct3D 12): shader model 6.7, nhưng không có ray tracing, mesh shader và atomic 64-bit. Đối chiếu yêu cầu của Epic thì Nanite, Virtual Shadow Maps, Lumen và MegaLights đều không chạy, phải dùng SM5.\n\nEditor: kỹ sư Epic Japan chạy UE 5.6 trên laptop Intel UHD (i5-1335U, RAM 16 GB). Project mẫu đi từ 10-15 fps lên khoảng 60 fps sau khi tắt bớt tính năng, RAM cả máy còn khoảng 65%.\n\nGame đóng gói: The Finals (UE5) trên UHD 770 đạt 45,4 fps ở 720p Low và 24 fps ở 1080p Low. S.T.A.L.K.E.R. 2 không khởi động được.\n\nShader: người dùng báo khoảng 8.000 shader cho lần mở đầu. Máy Ryzen 5900X 12 nhân mất 10-20 phút (số liệu 2022, thời UE 5.0).\n\nSuy luận: máy này sẽ thấp hơn các số fps trên. iGPU của laptop kia mạnh hơn khoảng 2 lần trên lý thuyết, còn mẫu laptop chạy The Finals có băng thông RAM gấp khoảng 5 lần. Mục tiêu hợp lý ở đây là render 720p, 30 fps.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/hardware-and-software-specifications-for-unreal-engine",
+       "https://forums.unrealengine.com/t/unreal-engine5-pc/2600261",
+       "https://www.docswell.com/s/EpicGamesJapan/5382MV-EGC2024_IterationTips",
+       "https://www.notebookcheck.net/Intel-UHD-Graphics-770-Alder-Lake-GPU-Benchmarks-and-Specs.633858.0.html",
+       "https://www.notebookcheck.net/Acer-Predator-Helios-Neo-16-2024-review-Gaming-laptop-with-RTX-4070-and-DCI-P3-panel.834996.0.html",
+       "https://en.wikipedia.org/wiki/The_Finals",
+       "https://www.intel.com/content/www/us/en/products/sku/134591/intel-core-i712700-processor-25m-cache-up-to-4-90-ghz/specifications.html",
+       "https://forums.unrealengine.com/t/how-is-this-acceptable-compiling-8000-shaders-on-a-brand-new-installation/501146",
+       "Đo trực tiếp trên máy này ngày 25/12/2026 bằng ID3D12Device::CheckFeatureSupport, chỉ đọc"
+      ]
+     },
+     {
+      "name": "skin_realism",
+      "score": 3.5,
+      "finding": "Có sẵn: shader Subsurface Profile với hai lớp bóng, ánh sáng xuyên vùng mỏng và chế độ Burley (cần TAA).\n\nPhải dùng renderer deferred SM5. Trang Subsurface Profile nói tính năng này không chạy ở renderer mobile, trong khi bảng tính năng mobile lại ghi có. Có người báo mất hiệu ứng trên mobile deferred ở 5.8. Với forward trên PC, người dùng báo không hỗ trợ, tài liệu Epic không nói rõ.\n\nBẫy cần biết: ở mức Low, engine đặt r.SSS.Scale=0, tức tắt hẳn tán xạ da. Số này lấy từ bản trích cấu hình UE 5.4.4 của bên thứ ba. Vì vậy phải tự viết mức chất lượng riêng.\n\nMetaHuman: Epic khuyến nghị 16 nhân vật lý, 32 GB RAM, RTX 3070 8 GB VRAM. Máy có 12 nhân, 16 GB và không có card rời, nên coi như không dùng được ở đây.\n\nSuy luận: trần chất lượng cao khi có card rời, nhưng máy này không xem hay kiểm được phần đó.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/subsurface-profile-shading-model-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/rendering-features-reference",
+       "https://forums.unrealengine.com/t/ue5-8-subsurface-profile-shading-model-produces-no-sss-effect-on-mobile-multi-pass-deferred-shading-works-correctly-on-desktop/2729811",
+       "https://forums.unrealengine.com/t/subsurface-profiles-and-shading-solution-for-forward-renderer/82636",
+       "https://indxzero.github.io/ue544cvarwiki/articles/r.sss.scale",
+       "https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-hardware-requirements-in-unreal-engine"
+      ]
+     },
+     {
+      "name": "deformation_and_painting",
+      "score": 3.5,
+      "finding": "Có sẵn: hàm DrawMaterialToRenderTarget để vẽ vết lên da, và Dynamic Mesh Component đổi được đỉnh lưới lúc chạy.\n\nThiếu: Epic ghi rõ hardware tessellation đã bị gỡ khỏi UE5. Nanite cũng không chạy trên máy này, nên không có cách tự chia nhỏ lưới.\n\nSuy luận: vết lõm phải dựa vào lưới dày có sẵn, đẩy đỉnh theo render target và normal map. Làm được với một mảng mũi, nhưng gần như phải tự viết hết. Người dùng báo vẽ theo UV dễ lệch ở mép UV, nên mảng mẫu cần UV liền một khối.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Engine/UKismetRenderingLibrary/DrawMaterialToRenderTarget",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/geometry-scripting-users-guide-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-migration-guide",
+       "https://forums.unrealengine.com/t/cant-use-absoluteworldposition-with-render-targets-can-you-help-me-find-a-work-around/374860"
+      ]
+     },
+     {
+      "name": "text_and_cli_workflow",
+      "score": 3,
+      "finding": "Dạng văn bản: C++, .ini, HLSL, JSON/CSV. Dạng nhị phân: .uasset và .umap (material, Blueprint, hạt, màn chơi). Trả lời trong mục hỗ trợ của Epic tháng 4/2025: asset dạng text chưa được hỗ trợ, yêu cầu đang bị tồn đọng.\n\nCách bù: Python tạo và nối node material, thêm đầu vào cho node HLSL và trả về lỗi biên dịch. Chạy không cần giao diện bằng -run=pythonscript, đóng gói bằng RunUAT BuildCookRun. Python không chạy trong game đã đóng gói.\n\nMới ở 5.9: máy chủ MCP chính thức tự chạy cùng editor, client mặc định là Claude Code, và agent xem được ảnh viewport. Tuy nhiên cả Python lẫn MCP đều gắn nhãn Experimental. Tháng 10/2026 có người dùng chê MCP còn rất hạn chế, hay phải làm tay.\n\nBộ công cụ C++ trên máy (Visual Studio 2022 17.14, MSVC 14.44, Windows SDK 26100) đạt mức tối thiểu của 5.9.\n\nSuy luận: nên coi .uasset là sản phẩm sinh ra từ script, còn bản gốc luôn là text.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/MaterialEditingLibrary?application_version=5.9",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor",
+       "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274",
+       "https://forums.unrealengine.com/t/how-get-text-based-asset-feature/2525684",
+       "https://forums.unrealengine.com/t/unreal-mcp-feedback-thread/2743365",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes"
+      ]
+     },
+     {
+      "name": "automated_visual_testing",
+      "score": 3.5,
+      "finding": "Tài liệu chính thức có đủ mảnh ghép: chạy test rồi thoát bằng -ExecCmds=\"Automation RunTest ...;Quit\", xuất báo cáo JSON và HTML bằng -ReportExportPath, cờ -unattended và -RenderOffScreen, cùng công cụ so ảnh có ngưỡng sai số. Ảnh chuẩn phải duyệt trong giao diện editor.\n\nSuy luận: agent có thể tự so ảnh bằng Python để né bước duyệt tay. Có hai hạn chế. Mỗi vòng phải mở một editor nặng. Máy này chỉ kiểm được đường SM5, còn hình ở mức cao phải chụp trên máy có card rời.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-command-line-arguments-reference",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/screenshot-comparison-tool-in-unreal-engine"
+      ]
+     },
+     {
+      "name": "steam_shipping",
+      "score": 4,
+      "finding": "Có sẵn plugin OnlineSubsystemSteam với thành tựu, lưu đám mây, bảng xếp hạng và overlay. App ID khai báo trong DefaultEngine.ini. Theo tài liệu, Steamworks SDK phải tự tải từ Valve. Đóng gói chạy được từ dòng lệnh.\n\nRủi ro riêng của máy này là bộ nhớ khi cook: có người cook UE 5.0.3 trên máy 16 GB và bị thoát với mã lỗi thường do hết RAM.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/online-subsystem-steam-interface-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/build-operations-cooking-packaging-deploying-and-running-projects-in-unreal-engine",
+       "https://forums.unrealengine.com/t/exit-code-137-ue5-0-3-cooking/668860"
+      ]
+     },
+     {
+      "name": "gamepad_and_steam_deck",
+      "score": 3.5,
+      "finding": "Rung có sẵn qua Force Feedback Effect, điều khiển được 4 mô-tơ và gọi được từ C++. Tháng 7/2025, nhân viên Epic khuyên dùng XInput kèm plugin WinDualShock. Khi đó plugin GameInput chưa hỗ trợ Steam Deck và rung ở cò.\n\nEpic có hướng dẫn đẩy bản build từ editor Windows sang Steam Deck. Để đạt Verified, Valve yêu cầu 30 fps ở 800p và truy cập được mọi nội dung bằng tay cầm.\n\nChưa có số đo hiệu năng trên Deck, và hiện không có máy Deck để thử.",
+      "sources": [
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/force-feedback-in-unreal-engine",
+       "https://forums.unrealengine.com/t/current-state-of-cross-platform-controller-force-feedback/2640125",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/steam-deck-quick-start-in-unreal-engine",
+       "https://partner.steamgames.com/doc/steamhardware/compat"
+      ]
+     },
+     {
+      "name": "cost_and_licence",
+      "score": 5,
+      "finding": "Phí bản quyền là 5% phần doanh thu trọn đời vượt 1 triệu USD đầu tiên của mỗi sản phẩm, hoặc 3,5% nếu đủ điều kiện Launch Everywhere with Epic. EULA mới hiệu lực 10/12/2026 không đổi mức này.\n\nTrang EULA gốc chặn đọc tự động, nên mình đọc qua trích đoạn bài của Epic và bài của GamingOnLinux.\n\nSuy luận: chi phí thật nằm ở phần cứng, trước hết là RAM, sau đó là card rời để kiểm hình mức cao.",
+      "sources": [
+       "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9",
+       "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula/"
+      ]
+     }
+    ],
+    "blockers": [
+     {
+      "problem": "GPU không chạy được các tính năng nổi bật của UE5 (Nanite, Virtual Shadow Maps, Lumen, MegaLights). Project chỉ bật SM6 có thể không mở được.",
+      "evidence": "Đo trên máy: atomic 64-bit = 0, ray tracing tier 0, mesh shader tier 0. Epic yêu cầu SM6.6 atomics cho Nanite và VSM, và card từ Intel Arc A, RTX 2000 hoặc RX 6000 cho Lumen và MegaLights; project mới mặc định bật SM6. Ngày 16/3/2026 một người dùng UHD 730 với driver 32.0.101.7084 (máy này là .7085) báo đúng lỗi 'SM6 not supported': https://forums.unrealengine.com/t/ue5-launch-error-sm6-shader-format-not-supported-on-intel-uhd-730-driver-32-0-101-7084/2706494",
+      "workaround": "Bật PCD3D_SM5 cho cả D3D12 và D3D11, hoặc chạy với -dx11 hay -sm5. Thiết kế hình ảnh theo đường SM5 ngay từ đầu."
+     },
+     {
+      "problem": "RAM 16 GB quá sát khi vừa mở editor vừa chạy AI agent.",
+      "evidence": "Lúc đo chỉ còn khoảng 3 GB trống trên 15,8 GB, trong đó app agent và node chiếm khoảng 3,6 GB. Bài test của Epic Japan dùng từ khoảng 65% đến 90% của 16 GB cho một project mẫu. Công cụ build của UE giới hạn số tiến trình biên dịch theo RAM trống: một người dùng còn 2,71 GB thì chỉ chạy được 1 tiến trình (https://forums.unrealengine.com/t/limiting-max-parallel-actions-to-1/652574).",
+      "workaround": "Nâng lên 32 GB chạy hai kênh: đạt mức Epic khuyến nghị và tăng băng thông cho iGPU. CPU hỗ trợ tối đa DDR4-3200, 2 kênh; mình chưa kiểm tra mainboard còn khe trống không. Tạm thời thì đóng bớt ứng dụng khi mở editor."
+     },
+     {
+      "problem": "Băng thông RAM quá thấp cho cảnh da cận cảnh phủ kín màn hình.",
+      "evidence": "Mình tính: một thanh DDR4-2133 cho khoảng 17 GB/s, nên ở 1080p60 chỉ còn khoảng 137 byte mỗi pixel mỗi khung hình, lại chia chung với CPU. The Finals trên UHD 770 chỉ đạt 24 fps ở 1080p Low; mẫu laptop đó được ghi dùng DDR5-5600 hai kênh, nhanh hơn khoảng 5 lần.",
+      "workaround": "Render nội bộ khoảng 720p rồi phóng lên, chốt 30 fps trên máy này, và lắp thêm thanh RAM thứ hai."
+     },
+     {
+      "problem": "Ổ C: có thể không đủ chỗ.",
+      "evidence": "C: còn 71 GB. Người dùng báo bản Linux 5.8.1 tải 39 GB, bung ra 70 GB; người khác khuyên chừa 150-200 GB (https://forums.unrealengine.com/t/storage-required-to-install-unreal-engine-5-8-1/2740177). Ổ D: là HDD, mà kỹ sư Epic Japan khuyên dùng NVMe vì HDD rất chậm.",
+      "workaround": "Dọn C: để có khoảng 150 GB trống (ước tính của mình), chỉ cài Core Components và Templates, và chuyển dữ liệu ít dùng sang D:."
+     },
+     {
+      "problem": "Phần lớn nội dung nằm trong file nhị phân, còn công cụ cho AI agent vẫn là bản thử nghiệm.",
+      "evidence": "Asset dạng text chưa được hỗ trợ. Trang MCP và trang Python của 5.9 đều ghi Experimental; trang MCP cảnh báo API và định dạng dữ liệu có thể đổi bất cứ lúc nào.",
+      "workaround": "Viết script Python sinh lại asset từ text, để luật chơi trong C++ và JSON, và chỉ dùng MCP làm công cụ phụ."
+     },
+     {
+      "problem": "Lý do chọn Unreal trong bản kế hoạch (MetaHuman và hình ảnh mức cao) không kiểm chứng được trên máy này.",
+      "evidence": "MetaHuman cần 16 nhân, 32 GB RAM và RTX 3070 theo khuyến nghị của Epic. Mục tiêu 1080p60 trên RTX 3060 trong kế hoạch cũng không đo được ở đây.",
+      "workaround": "Có một máy card rời để duyệt hình ở mỗi mốc, hoặc chọn engine nhẹ hơn để hình trên máy này gần với bản bán ra."
+     }
+    ],
+    "installSize": "Mình không tìm thấy con số chính thức. Tài liệu Epic chỉ nói cửa sổ Installation Options trong launcher sẽ hiện dung lượng cần. Người dùng báo bản Linux 5.8.1 tải 39 GB và bung ra 70 GB; người khác khuyên chừa 150-200 GB. Ước tính của mình: nên chừa khoảng 150 GB trên ổ NVMe cho engine, cache shader và project. Chưa kiểm chứng với bản 5.9 trên Windows.",
+    "ownerMustDo": [
+     "Quyết định phần cứng: nếu chọn Unreal thì nên nâng RAM lên 32 GB hai kênh trước, và xem mainboard còn khe trống không.",
+     "Tạo tài khoản Epic, đọc và đồng ý EULA, rồi đăng nhập Epic Games Launcher để tải engine (bắt buộc đăng nhập).",
+     "Dọn ổ C: để có khoảng 150 GB trống.",
+     "Đóng trình duyệt và ứng dụng nặng mỗi khi editor chạy.",
+     "Chuẩn bị một máy có card rời (mua, mượn hoặc thuê) để duyệt hình mức cao, và một Steam Deck nếu muốn nhãn Verified.",
+     "Lo tài khoản Steamworks, phí đăng ký game và tải Steamworks SDK từ Valve."
+    ],
+    "firstPrototype": "Đây là thiết kế đề xuất, chưa chạy thử.\\n\\n1. Tạo project C++ trên UE 5.9, lùi về 5.8.4 nếu 5.9 lỗi nhiều. Dùng renderer deferred, SM5 cho cả D3D12 và D3D11, TAA, render nội bộ khoảng 720p. Tắt Lumen, Nanite, Virtual Shadow Maps và ray tracing.\\n2. Script Python sinh một mảng lưới mũi dày có UV liền khối, cùng các bản đồ lỗ chân lông, dầu, độ nhám và normal, rồi nhập vào engine bằng dòng lệnh. Bước này không cần Blender.\\n3. Phần chính của shader da viết trong file HLSL. Script Python dựng material quanh nó, gắn Subsurface Profile và đọc lỗi biên dịch trả về. Tự đặt mức chất lượng riêng để hiệu ứng da không bị tắt ở Low.\\n4. C++ giữ 2-3 render target cho vết lõm, độ đỏ và độ ướt. Dụng cụ đóng dấu lên đó; lưới và normal đọc lại để da lõm xuống rồi đỏ dần. Nhân mụn là lưới riêng, chuyển động theo mô hình lò xo đơn giản.\\n5. Luật chơi để trong JSON và C++, test được mà không cần mở editor. Rung gọi từ C++.\\n6. Mỗi vòng lặp: biên dịch, chạy test chụp ảnh bằng dòng lệnh, agent xem ảnh và thời gian GPU.\\n\\nĐiều kiện đi tiếp: đạt 30 fps ở 720p nội bộ trên máy này, RAM không tràn sang ổ cứng, và có ảnh chụp từ một máy card rời để so với ảnh tham khảo.",
+    "unverified": [
+     "Fps thật của UE 5.9 trên đúng cấu hình này: không tìm thấy bài đo nào với UHD 770 và một thanh DDR4-2133.",
+     "Dung lượng cài UE 5.9 trên Windows.",
+     "Thời gian biên dịch shader lần đầu, cook và đóng gói trên máy này. Các số tìm được là của người dùng, từ năm 2022.",
+     "UHD 770 có gặp đúng lỗi SM6 như UHD 730 trong bài báo lỗi hay không. Bài đó không ghi bản UE và chưa có ai trả lời.",
+     "Subsurface Profile trên renderer forward và mobile khi chạy trên PC: tài liệu của Epic mâu thuẫn nhau.",
+     "Giá trị r.SSS.Scale=0 ở mức Low lấy từ UE 5.4.4, có thể đã đổi ở 5.9.",
+     "Bài test của Epic Japan không ghi độ phân giải viewport và không nói RAM chạy một hay hai kênh. Phần dung lượng RAM trước khi chỉnh cũng tự mâu thuẫn (12 GB và khoảng 90%).",
+     "MCP của 5.9 có làm trọn được công việc cho một game như thế này không: chưa thấy đánh giá độc lập.",
+     "Hiệu năng trên Steam Deck, và tình trạng hỗ trợ GameInput ở 5.9.",
+     "Toàn văn EULA hiện hành, vì trang gốc trả về lỗi 403 khi đọc tự động.",
+     "Mainboard còn khe RAM trống và hỗ trợ tốc độ nào."
+    ]
+   }
+  },
+  {
+   "key": "unity",
+   "result": {
+    "option": "Unity 6.7 LTS dùng URP (đã xét HDRP và loại)",
+    "version": "Unity 6.7 LTS, bản vá 6000.7.1f1 phát hành 17/12/2026, được Unity đánh dấu là bản khuyến nghị (API phát hành của Unity: https://services.api.unity.com/unity/editor/release/v1/releases). Bản 6.7 được hỗ trợ hai năm (https://unity.com/blog/unity-6.7-lts-is-now-available). Unity 7 còn là beta (7000.0.0b2, 17/12/2026), chưa nên dùng cho dự án này.",
+    "criteria": [
+     {
+      "name": "runs_on_this_machine",
+      "score": 3,
+      "finding": "Điểm 3 là cho URP; HDRP chỉ đáng 1. Editor 6.7 đáp ứng yêu cầu trên máy này: cần GPU DX10 trở lên và khuyến nghị tối thiểu 8 GB RAM. UHD 770 rất yếu: 32 đơn vị xử lý, Time Spy Graphics trung bình 744 điểm. GPU loại Steam Deck (đo trên Asus ROG Xbox Ally) được 1769, gấp khoảng 2,4 lần. Một dự án Unity 6.7 beta độc lập đo trên Steam Deck ở 1280x800 được 16,9 fps với HDRP, 23,4 fps với URP, và 29,2 fps với URP dựng ở nửa độ phân giải rồi phóng bằng FSR1; hai cảnh không giống hệt nhau. RAM cũng là nút thắt: một thanh 2133 MT/s cho khoảng 17 GB/s. Ở 60 fps, mỗi khung hình chỉ có khoảng 284 MB, bằng chừng 17 lượt đọc hoặc ghi toàn màn hình 1080p loại 8 byte mỗi điểm ảnh (tôi tự tính, chưa trừ phần CPU dùng). Suy luận của tôi: chơi thử được ở mức thấp, dựng hình 720p hoặc thấp hơn rồi phóng lên; không nên hứa 1080p60 trên máy này.",
+      "sources": [
+       "https://docs.unity.com/en-us/engine/6000.7/manual/get-started/install-and-upgrade/getting-started-installing-unity/system-requirements",
+       "https://www.notebookcheck.net/Intel-UHD-Graphics-770-Alder-Lake-GPU-Benchmarks-and-Specs.633858.0.html",
+       "https://www.notebookcheck.com/AMD-Radeon-Steam-Deck-8CU-Grafikkarte-Benchmarks-und-Spezifikationen.806434.0.html",
+       "https://www.dan-malone.com/blog/ai-agents-game-godot-to-unity",
+       "Kiểm tra trực tiếp trên máy này (chỉ đọc)"
+      ]
+     },
+     {
+      "name": "skin_realism",
+      "score": 3,
+      "finding": "HDRP có sẵn đúng thứ cần: SSS (ánh sáng tán xạ dưới da), diffusion profile, xuyên sáng và hai lớp bóng cho da. Nhưng Unity đã xếp HDRP vào diện ngừng phát triển, chỉ hỗ trợ ít nhất đến cuối 2029 rồi gỡ bỏ. URP 6.7 không có SSS lẫn diffusion profile, và tài liệu Unity 7.0 beta vẫn ghi là không. Nhân viên Unity nói ngày 30/9/2026 rằng SSS sẽ đến với URP nhưng không nêu ngày. Vì vậy phải tự viết shader da. Việc này khả thi: có bài hướng dẫn separable SSS cho URP trên Unity 6 (28/4/2026), và IllusionRP đã chuyển SSS của HDRP sang URP. Slide SIGGRAPH 2018 về SSS của HDRP ghi bước làm mờ mất 1,16 ms (theo ngữ cảnh là PS4, 21 mẫu) và tốn nhiều băng thông bộ nhớ, đúng điểm yếu của máy này. Do đó mức thấp phải dùng cách rẻ hơn là tra bảng tính sẵn theo độ cong. Độ chân thật sẽ phụ thuộc vào shader và texture tự làm, không có sẵn.",
+      "sources": [
+       "https://docs.unity.com/en-us/engine/6000.7/manual/render-pipelines/choose-a-render-pipeline/feature-comparison",
+       "https://docs.unity.com/en-us/engine/7000.0/manual/render-pipelines/choose-a-render-pipeline/feature-comparison",
+       "https://unity.com/topics/the-path-to-a-single-render-pipeline-in-unity-7",
+       "https://discussions.unity.com/t/the-path-to-a-single-render-pipeline-in-unity-7/1737908?page=2",
+       "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.7/manual/skin-and-diffusive-surfaces-subsurface-scattering.html",
+       "https://bentobaux.github.io/posts/separable-subsurface-scattering-in-unity-6/",
+       "https://github.com/AkiKurisu/IllusionRP",
+       "https://www.advances.realtimerendering.com/s2018/Efficient%20screen%20space%20subsurface%20scattering%20Siggraph%202018.pdf"
+      ]
+     },
+     {
+      "name": "deformation_and_painting",
+      "score": 4,
+      "finding": "Unity có đủ khối cơ bản: compute shader, RenderTexture và vertex shader tự viết. Vết lõm, vết đỏ, độ ướt và nét cọ có thể lưu trong RenderTexture giữ qua nhiều khung hình; với render graph của URP, texture loại này phải tạo bên ngoài rồi import vào graph. URP không có tessellation dựng sẵn, nhưng ShaderLab cho phép tự viết hull/domain shader; với mảng da cận cảnh thì dùng lưới dày sẵn đơn giản hơn. Nhân mụn trồi ra là mesh riêng do script điều khiển. Độ lõm và độ căng phải tự viết công thức; tôi không thấy hệ mô phỏng da mềm dựng sẵn trong tài liệu đã đọc.",
+      "sources": [
+       "https://docs.unity.com/en-us/engine/6000.7/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/write-render-pass",
+       "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-PragmaDirectives.html",
+       "https://docs.unity.com/en-us/engine/6000.7/manual/render-pipelines/choose-a-render-pipeline/feature-comparison"
+      ]
+     },
+     {
+      "name": "text_and_cli_workflow",
+      "score": 4,
+      "finding": "Đây là điểm mạnh. Scene và prefab lưu dạng văn bản YAML theo mặc định. Unity CLI chính thức (1.0.0 ngày 12/11/2026, mới nhất 1.3.0 ngày 3/12/2026) tạo dự án, build, chạy test ở batch mode và trả mã lỗi riêng cho từng loại hỏng. Gói com.unity.pipeline 1.2.0 (18/12/2026) sửa được scene, prefab, vật liệu và chạy C# từ dòng lệnh. Unity còn có plugin chính thức cho Claude Code. Trừ một điểm vì ba lý do: điều khoản chỉ cho AI agent điều khiển Unity qua kênh được duyệt, chủ dự án phải đăng nhập, và scene nên được tạo bằng script Editor thay vì sửa YAML bằng tay. CI trong container cần giấy phép floating, nên với gói Personal thì build và test sẽ chạy ngay trên máy này.",
+      "sources": [
+       "https://docs.unity3d.com/6000.0/Documentation/Manual/class-EditorManager.html",
+       "https://docs.unity.com/en-us/unity-cli/release-notes/2026",
+       "https://docs.unity.com/en-us/unity-cli/reference/editor-project-commands",
+       "https://docs.unity3d.com/Packages/com.unity.pipeline@1.2/manual/index.html",
+       "https://docs.unity.com/en-us/ai/unity-plugin/about-unity-plugin"
+      ]
+     },
+     {
+      "name": "automated_visual_testing",
+      "score": 5,
+      "finding": "Lệnh capture game_view được làm để agent nhìn thấy hình game mà không cần màn hình. Nó chạy được trong batch mode và chụp cả giao diện, nhưng vẫn cần GPU nên không được thêm -nographics. Lệnh runtime simulate_pointer và simulate_key giả lập chuột và phím; tôi chưa thấy lệnh tương đương cho tay cầm. So ảnh với ảnh chuẩn bằng gói com.unity.testframework.graphics (9.0.0-pre.43, còn là bản thử) hoặc bằng Python. Suy luận của tôi: máy này vẫn chụp được ảnh tĩnh ở chất lượng cao, vì ảnh tĩnh không cần đạt fps.",
+      "sources": [
+       "https://docs.unity3d.com/Packages/com.unity.pipeline@1.2/manual/commands/capture.html",
+       "https://docs.unity3d.com/Packages/com.unity.pipeline@1.2/manual/commands/runtime.html",
+       "https://docs.unity3d.com/Packages/com.unity.testframework.graphics@9.0/manual/index.html",
+       "https://docs.unity.com/en-us/engine/6000.7/manual/unity-editor/command-line-arguments/editor"
+      ]
+     },
+     {
+      "name": "steam_shipping",
+      "score": 5,
+      "finding": "Unity 6.7 có sẵn build profile cho Steam (Windows, macOS, Linux). Gói chính thức com.unity.steamworks-api 1.1.0 (27/11/2026) dùng được với mọi gói thuê bao, kể cả Personal, để làm thành tựu và thống kê; phải tự tải Steamworks SDK. Phương án dự phòng là Steamworks.NET 2025.165.0 (SDK 1.65, giấy phép MIT). Phí Steam là 100 USD mỗi game, được hoàn khi doanh thu điều chỉnh đạt 1.000 USD.",
+      "sources": [
+       "https://docs.unity.com/en-us/engine/6000.7/manual/platform-specific/steam",
+       "https://docs.unity3d.com/Packages/com.unity.steamworks-api@1.0/manual/index.html",
+       "https://github.com/rlabrecque/Steamworks.NET/releases",
+       "https://partner.steamgames.com/doc/gettingstarted/appfee"
+      ]
+     },
+     {
+      "name": "gamepad_and_steam_deck",
+      "score": 4,
+      "finding": "Input System 1.20.2 điều khiển rung bằng hai mô-tơ tần số thấp và cao (SetMotorSpeeds), đủ để rung theo lực. Tài liệu ghi rung chạy với tay cầm Xbox trên Windows và với PS4; DualSense chỉ rung khi cắm USB. Với Steam Deck, nên phát hành bản Windows chạy qua Proton trước, vì Unity chỉ liệt kê Ubuntu là hệ Linux được hỗ trợ cho game. Để đạt nhãn Verified, Valve đòi 30 fps ở 800p và chữ cao tối thiểu 9 điểm ảnh. Số đo URP ở trên (23,4 fps gốc, 29,2 fps khi phóng từ nửa độ phân giải) cho thấy mục tiêu này cần tối ưu, không tự có.",
+      "sources": [
+       "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/Gamepad.html",
+       "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/SupportedDevices.html",
+       "https://partner.steamgames.com/doc/steamhardware/compat",
+       "https://partner.steamgames.com/doc/steamhardware/recommendations",
+       "https://www.dan-malone.com/blog/ai-agents-game-godot-to-unity"
+      ]
+     },
+     {
+      "name": "cost_and_licence",
+      "score": 4,
+      "finding": "Miễn phí với Unity Personal khi doanh thu và vốn không vượt 200.000 USD trong 12 tháng gần nhất; với cá nhân tự làm game, Unity tính số tiền thu được từ việc dùng phần mềm. Runtime fee đã bị hủy từ 12/9/2024. Điều khoản ngày 16/11/2026 (mục 2.2) cho phân phối game làm bằng Unity 6 trở về trước \"without royalty, revenue share, or a runtime fee\". Vượt ngưỡng thì phải mua Pro: 210 USD mỗi tháng hoặc từ 2.310 USD mỗi năm cho một người dùng. Từ Unity 6, bản Personal được bỏ màn hình logo Unity. Máy phải lên mạng khoảng 30 ngày một lần để giữ giấy phép. Trừ một điểm vì phải có tài khoản và vì điều khoản riêng cho AI agent.",
+      "sources": [
+       "https://unity.com/legal/editor-terms-of-service/software",
+       "https://unity.com/blog/unity-is-canceling-the-runtime-fee",
+       "https://unity.com/products/pricing-updates",
+       "https://support.unity.com/hc/en-us/articles/23956583533844-Named-User-licensing-NUL-FAQ"
+      ]
+     }
+    ],
+    "blockers": [
+     {
+      "problem": "HDRP, lựa chọn thay thế đang ghi trong kế hoạch, không còn phù hợp.",
+      "evidence": "Unity ghi rõ HDRP đã ngừng phát triển và sẽ bị gỡ sau Unity 7 LTS đầu tiên. Nó nhắm tới máy mạnh. Số đo gần nhất tìm được trên iGPU Intel là từ 2/2020 (HD 630, Unity 2019.3, cảnh gần như trống): tối đa 10 fps ở 1080p. Lỗi UUM-126588 (shader HDRP có vòng lặp 4096/8192 mẫu làm treo Intel UHD ở DX11) bị đóng với trạng thái Won't Fix. Nguồn: https://unity.com/topics/the-path-to-a-single-render-pipeline-in-unity-7 ; https://discussions.unity.com/t/very-low-performance-on-intel-hd-graphics/775232 ; https://issuetracker.unity.com/issues/19209/crash-when-prewarming-a-shader-with-dx11-while-using-a-uhd-graphics-device",
+      "workaround": "Dùng URP ngay từ đầu. Đừng làm bằng HDRP rồi chuyển sau, vì shader và ánh sáng sẽ phải làm lại."
+     },
+     {
+      "problem": "URP không có sẵn SSS, diffusion profile và tessellation, trong khi da cận cảnh là rủi ro lớn nhất của game.",
+      "evidence": "Bảng so sánh tính năng của Unity 6.7 và 7.0 beta đều ghi không có cho URP. Nguồn: https://docs.unity.com/en-us/engine/6000.7/manual/render-pipelines/choose-a-render-pipeline/feature-comparison",
+      "workaround": "Tự viết shader da hai mức: mức thấp tra bảng tính sẵn, mức cao thêm bước làm mờ separable SSS cho card rời. Tham khảo mã nguồn HDRP công khai và IllusionRP (giấy phép Unity Companion)."
+     },
+     {
+      "problem": "Mặc định Unity 6.7 không cho game chạy DX12 trên iGPU này, nên game sẽ rơi về DX11, là nơi có lỗi treo kể trên.",
+      "evidence": "Bộ lọc mặc định chặn iGPU Intel và AMD có feature level dưới 12.2; UHD 770 trên máy này báo 12.1. Intel cũng chỉ còn sửa lỗi nghiêm trọng và bảo mật cho đồ họa đời 11 đến 14. Nguồn: https://docs.unity.com/en-us/engine/6000.7/manual/introduction-d3d12-device-filtering-asset ; https://www.intel.com/content/www/us/en/support/articles/000101986/graphics.html",
+      "workaround": "Tạo D3D12 Device Filtering Asset để cho phép iGPU này, đo cả DX11 và DX12 rồi chọn. Tránh vòng lặp mẫu lớn trong shader."
+     },
+     {
+      "problem": "Điều khoản Unity giới hạn cách AI agent được điều khiển Unity.",
+      "evidence": "Điều khoản ngày 16/11/2026: mục 17.2 cấm agent truy cập ngoài kênh được duyệt; mục 26 nêu Unity CLI là kênh được duyệt, nhưng Unity có thể đổi hoặc thu hồi bất cứ lúc nào. Chủ tài khoản chịu trách nhiệm cho hành động của agent. Nguồn: https://unity.com/legal/terms-of-service",
+      "workaround": "Mọi thao tác của agent đi qua lệnh unity và gói com.unity.pipeline chính thức. Không gọi thẳng Unity.exe và không dùng MCP server của bên thứ ba. Giữ luật chơi, bảng dữ liệu và công thức shader tách khỏi Unity để còn chuyển engine được."
+     },
+     {
+      "problem": "RAM vừa ít chỗ trống vừa chậm, và iGPU dùng chung RAM này.",
+      "evidence": "Máy có một thanh 16 GB chạy 2133 MT/s dù thanh này hỗ trợ 3200; lúc kiểm tra chỉ còn trống 1,9 GB. Nguồn: kiểm tra trực tiếp trên máy này.",
+      "workaround": "Bật XMP 3200 trong BIOS và thêm một thanh 16 GB cùng loại. Theo phép tính của tôi, băng thông tăng từ khoảng 17 lên 51 GB/s. Chỉ chạy một Unity mỗi lần và đóng ứng dụng nặng khác."
+     },
+     {
+      "problem": "Agent không tự bắt đầu được nếu chủ dự án chưa đăng nhập Unity.",
+      "evidence": "Sổ tay Editor 6.7 nói Personal được kích hoạt bằng cách đăng nhập Unity Hub; build profile Steam cũng đòi đăng nhập và chấp nhận điều khoản. Nguồn: https://docs.unity.com/en-us/engine/6000.7/manual/get-started/install-and-upgrade/licenses-and-activation/managing-your-unity-license ; https://docs.unity.com/en-us/engine/6000.7/manual/platform-specific/steam",
+      "workaround": "Chủ dự án đăng nhập và chấp nhận điều khoản một lần, sau đó agent dùng CLI."
+     }
+    ],
+    "installSize": "Tải khoảng 3,9 GB, sau khi cài khoảng 9,8 GB: Editor 8,57 GB, module Windows IL2CPP 0,98 GB, module Linux IL2CPP 0,23 GB (số của bản 6000.7.1f1 từ API phát hành của Unity). Thư mục Library của dự án tính thêm; một dự án độc lập lớn hơn đo được khoảng 5,7 GB. Ổ C: còn 71 GB là đủ, và nên đặt cả Editor lẫn dự án trên C: vì D: là HDD. Visual Studio C++ và Windows SDK mà IL2CPP cần đã có sẵn.",
+    "ownerMustDo": [
+     "Quyết định có chọn Unity hay không, rồi cho phép agent tải và cài (khoảng 3,9 GB).",
+     "Tạo tài khoản Unity, tự chấp nhận điều khoản, đăng nhập một lần và kích hoạt gói Personal.",
+     "Xác nhận doanh thu và vốn trong 12 tháng gần nhất không vượt 200.000 USD.",
+     "Cho máy lên mạng ít nhất 30 ngày một lần để giữ giấy phép.",
+     "Bật XMP 3200 trong BIOS; nên mua thêm một thanh RAM 16 GB cùng loại.",
+     "Khi chuẩn bị lên Steam: mở tài khoản Steamworks, trả phí 100 USD, tải Steamworks SDK, rồi đăng nhập Unity và chấp nhận điều khoản khi tạo build profile Steam lần đầu.",
+     "Chơi thử bằng tay cầm thật, trên một máy có card rời và trên Steam Deck, vì máy này không đại diện cho các máy đó."
+    ],
+    "firstPrototype": "1) Cài 6000.7.1f1 kèm Windows IL2CPP bằng Unity CLI, tạo dự án URP cục bộ với --no-cloud, thêm gói com.unity.pipeline và đưa dự án vào git. 2) Script C# dựng mảng da mũi bằng lưới dày; vị trí và loại lỗ chân lông đọc từ bảng dữ liệu riêng. 3) Python hoặc compute shader sinh các texture: độ cao, normal, độ dầu, độ đỏ, độ dày da. 4) Viết shader da bằng HLSL với hai mức. Mức thấp dùng SSS tra bảng tính sẵn, hai lớp bóng và xuyên sáng theo độ dày, tắt AO, SSR và GI. Mức cao thêm bước làm mờ separable SSS bằng ScriptableRendererFeature cho card rời. 5) Một RenderTexture lưu độ lõm, độ đỏ, độ ướt và nét cọ; vertex shader đọc nó để da lõm dưới dụng cụ. 6) Nhân mụn là mesh riêng có độ dài, độ cứng và độ sâu. 7) Agent giả lập kéo chuột, chụp bằng capture game_view, so ảnh, đo thời gian khung hình trên UHD 770 ở cả DX11 và DX12, rồi chỉnh tiếp. Điều kiện đạt: ảnh cận cảnh ở mức cao trông như da thật, và mức thấp chơi thử được trên máy này.",
+    "unverified": [
+     "Tôi chưa cài hay chạy Unity trên máy này. Mọi nhận định về tốc độ ở đây là suy luận từ số đo trên máy khác.",
+     "Không tìm thấy số đo Unity 6 (URP hoặc HDRP) trên UHD 770.",
+     "Chưa rõ Editor có áp dụng bộ lọc DX12 giống game đã build hay không.",
+     "Hai trang của Unity nói khác nhau về kích hoạt Personal bằng CLI: ghi chú CLI tháng 6/2026 nói được, sổ tay Editor ngày 29/10/2026 nói chỉ qua đăng nhập Unity Hub.",
+     "Điều khoản không nói rõ agent chạy batch mode trên máy cá nhân với gói Personal có cần Unity Build Server hay không (gói đó không dùng được với Personal). Mục 2.5 chỉ áp dụng cho người mua Build Server nên tôi hiểu là không cần; đây không phải tư vấn pháp lý.",
+     "Chưa có số ms của separable SSS trên iGPU. IllusionRP chỉ ghi hỗ trợ Windows với DX12, nên có thể không chạy ở DX11 trên máy này.",
+     "Chưa xác minh rung tay cầm qua Proton trên Steam Deck.",
+     "Chưa thấy Unity công bố giá Pro cho năm 2027.",
+     "Điều khoản dùng MetaHuman trong Unity chỉ đọc được qua báo, vì trang giấy phép gốc đòi đăng nhập; chưa nên dựa vào phương án này cho giai đoạn cả khuôn mặt."
+    ]
+   }
+  },
+  {
+   "key": "godot",
+   "result": {
+    "option": "Godot 4.8 (GDScript, renderer Forward+ chạy bằng Vulkan)",
+    "version": "4.8-stable, phát hành 10/12/2026 (nguồn: https://godotengine.org/download/archive/ và https://github.com/godotengine/godot/releases). Bản ổn định trước đó: 4.7.2, ngày 18/08/2026. Tra ngày 25/12/2026.",
+    "criteria": [
+     {
+      "name": "runs_on_this_machine",
+      "score": 4,
+      "finding": "Nguồn: cấu hình tối thiểu cho Forward+ và Mobile là Intel HD Graphics 510. Số đo công khai trên đúng UHD 770: một game quán cà phê 3D (Godot 4.6.3, Vulkan, renderer Mobile, 1360x880) đạt khoảng 65-80 FPS. Trên UHD 630, một cảnh demo ở 1719x1263 mất 23-35 ms GPU mỗi khung (nguồn không ghi rõ renderer). Kiểm tra tại máy: driver Intel 32.0.101.7085, vulkaninfo báo Vulkan 1.4.323; RAM là kit DDR4-3200 nhưng chỉ có một thanh và đang chạy 2133. Suy luận: trình biên tập nhẹ, máy này dùng được. Cảnh cận da bằng Forward+ kèm SSS nhiều khả năng phải render nội bộ khoảng 960x540 đến 1286x723 rồi phóng lên 1080p. Không tìm được số đo nào cho Forward+ kèm SSS trên UHD 770, nên phải đo việc này đầu tiên.",
+      "sources": [
+       "https://docs.godotengine.org/en/stable/about/system_requirements.html",
+       "https://github.com/yiyousiow000814/little-leaf/pull/671",
+       "https://github.com/Vortiago/textscene-inspector/pull/2509",
+       "https://docs.godotengine.org/en/stable/tutorials/3d/resolution_scaling.html",
+       "https://www.intel.com/content/www/us/en/products/sku/134591/intel-core-i712700-processor-25m-cache-up-to-4-90-ghz/specifications.html"
+      ]
+     },
+     {
+      "name": "skin_realism",
+      "score": 3.5,
+      "finding": "Nguồn: Forward+ có cả SSS và compute; Mobile có compute nhưng không có SSS; Compatibility không có cả hai. SSS của Godot có kernel riêng cho da, chỉnh độ mạnh theo từng điểm ảnh và có ánh sáng xuyên qua da. Shader viết được hàm light() riêng, nên làm được hai lớp bóng dầu. Tôi đã xem ảnh render. HumanShaders (MIT, Godot 4.5) cho cận mặt rất thuyết phục, thấy rõ vân da và bóng dầu. Nhưng đó là ảnh quảng bá của tác giả, xuất từ Affinity Photo, và project đặt mức rất nặng (shadow 16384, SSAO cao nhất, FSR2 ở 0,9). VitruvianGodot, có AI cùng viết 34/35 commit, trông vẫn như nhựa, tóc và mắt lỗi rõ. Suy luận: engine làm được da thật; giới hạn nằm ở texture quét da và công tinh chỉnh, và máy này chỉ xem được bản giảm mức. Không tìm thấy game Steam nào làm bằng Godot có cận cảnh da thật.",
+      "sources": [
+       "https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html",
+       "https://github.com/matmadness/HumanShaders",
+       "https://raw.githubusercontent.com/matmadness/HumanShaders/main/project.godot",
+       "https://raw.githubusercontent.com/matmadness/HumanShaders/main/splash_screen.png",
+       "https://github.com/ibrews/VitruvianGodot",
+       "https://raw.githubusercontent.com/ibrews/VitruvianGodot/main/docs/audit-2026-06-after/cine_closeup_29.png"
+      ]
+     },
+     {
+      "name": "deformation_and_painting",
+      "score": 4,
+      "finding": "Nguồn: DrawableTexture2D (có từ 4.7) vẽ thẳng lên texture trên GPU bằng shader riêng, có định dạng RGBAH và RGBAF. Compute shader chạy ở Forward+ và Mobile. Shader không có tessellation. SoftBody3D hướng tới vật kiểu vải và cao su. Suy luận: làm da lõm và kéo bằng một bản đồ độ cao vẽ lên DrawableTexture2D, rồi đẩy đỉnh của lưới dày trong vertex(). Vết đỏ, dầu và lỗ hở vẽ vào texture thứ hai và lưu lại được. Không cần vật lý mềm thật. Tôi chưa chạy thử cách này trên Intel.",
+      "sources": [
+       "https://docs.godotengine.org/en/stable/tutorials/rendering/drawable_textures.html",
+       "https://docs.godotengine.org/en/stable/classes/class_drawabletexture2d.html",
+       "https://docs.godotengine.org/en/stable/tutorials/shaders/compute_shaders.html",
+       "https://docs.godotengine.org/en/stable/tutorials/physics/soft_body.html",
+       "https://github.com/godotengine/godot-proposals/issues/5995"
+      ]
+     },
+     {
+      "name": "text_and_cli_workflow",
+      "score": 5,
+      "finding": "Nguồn: project, scene, resource, script, shader và cấu hình export đều là file chữ. CLI có --headless, --import, --script, --check-only, --export-release. VitruvianGodot là ví dụ thật về một AI agent làm dự án Godot chủ yếu bằng script và CLI. Lưu ý: shader baker không hoạt động khi export bằng --headless. C# ở 4.8 cần .NET 10 và Visual Studio 2026, máy đang có .NET 9 và VS 2022, nên dùng GDScript. Về khung test: GUT 9.7.1 ghi hỗ trợ 4.7.x, GdUnit4 bản master ghi 4.8.dev7; chưa bên nào ghi 4.8-stable.",
+      "sources": [
+       "https://docs.godotengine.org/en/stable/engine_details/file_formats/tscn.html",
+       "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html",
+       "https://docs.godotengine.org/en/stable/tutorials/performance/pipeline_compilations.html",
+       "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.8.html",
+       "https://github.com/ibrews/VitruvianGodot",
+       "https://github.com/bitwes/Gut",
+       "https://github.com/MikeSchulze/gdUnit4"
+      ]
+     },
+     {
+      "name": "automated_visual_testing",
+      "score": 4,
+      "finding": "Nguồn: --write-movie kèm --fixed-fps và --quit-after xuất chuỗi PNG theo nhịp cố định. Script cũng lưu được viewport ra PNG. Image.compute_image_metrics cho RMSE và PSNR để so với ảnh chuẩn. --gpu-profile cho thời gian GPU. Điểm trừ: --headless không vẽ hình, và đề xuất render ngoài màn hình (#5790) còn mở. Suy luận: máy này có màn hình thật nên vẫn tự động hoàn toàn được, chỉ là mỗi lần chụp sẽ hiện một cửa sổ.",
+      "sources": [
+       "https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html",
+       "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html",
+       "https://docs.godotengine.org/en/stable/classes/class_image.html",
+       "https://github.com/godotengine/godot-proposals/issues/5790"
+      ]
+     },
+     {
+      "name": "steam_shipping",
+      "score": 4,
+      "finding": "Nguồn: GodotSteam GDExtension 4.24 (07/11/2026), giấy phép MIT, Steamworks SDK 1.65, ghi chạy với Godot 4.4 trở lên, có Windows và Linux. Slay the Spire 2 (Godot, ra Early Access 05/03/2026) bán 3 triệu bản sau khoảng một tuần, có bản Linux gốc. Road to Vostok (FPS tả thực, Godot) vào Early Access ngày 07/04/2026. Hai game này chứng minh đường phát hành, không chứng minh cận cảnh da. Điểm trừ: GodotSteam do bên thứ ba làm, và bản 4.24 ra trước 4.8-stable nên phải thử lại.",
+      "sources": [
+       "https://codeberg.org/godotsteam/godotsteam/releases",
+       "https://www.gamingonlinux.com/2026/03/the-godot-powered-slay-the-spire-2-has-already-hit-over-3-million-sales/",
+       "https://gamingonlinux.com/2026/04/road-to-vostok-is-an-incredibly-impressive-solo-developed-hardcore-survival-shooter"
+      ]
+     },
+     {
+      "name": "gamepad_and_steam_deck",
+      "score": 4,
+      "finding": "Nguồn: Input.start_joy_vibration chỉnh riêng hai motor rung; phần tay cầm dùng SDL3 từ bản 4.5; export được bản Linux gốc. GamingOnLinux ghi Slay the Spire 2 là Deck Verified, còn Road to Vostok ở mức Playable qua Proton. Bản build D3D12 Forward+ bị crash trên Deck qua Proton (#122830, còn mở), Vulkan thì chạy. Suy luận: Deck mạnh hơn máy này (1,6 TFLOPS và 88 GB/s, so với khoảng 0,77 TFLOPS và 17 GB/s theo tính toán của tôi), nên nếu đạt trên máy này thì mục tiêu 30 fps ở 800p trên Deck là hợp lý.",
+      "sources": [
+       "https://docs.godotengine.org/en/stable/classes/class_input.html",
+       "https://github.com/godotengine/godot/issues/122830",
+       "https://www.steamdeck.com/en/tech/deck",
+       "https://partner.steamgames.com/doc/steamhardware/compat",
+       "https://www.gamingonlinux.com/2026/03/the-godot-powered-slay-the-spire-2-has-already-hit-over-3-million-sales/"
+      ]
+     },
+     {
+      "name": "cost_and_licence",
+      "score": 5,
+      "finding": "Nguồn: giấy phép MIT, cho bán thương mại, không có điều khoản chia doanh thu. Chỉ phải kèm nội dung giấy phép của Godot và các thư viện bên thứ ba, ví dụ ở màn hình credits. Với HumanShaders: code là MIT, asset là CC BY 4.0 nên phải ghi công. Không đưa mẫu đầu Digital Emily vào game vì tôi không xác định được giấy phép của nó.",
+      "sources": [
+       "https://godotengine.org/license/",
+       "https://docs.godotengine.org/en/stable/about/complying_with_licenses.html",
+       "https://github.com/matmadness/HumanShaders"
+      ]
+     }
+    ],
+    "blockers": [
+     {
+      "problem": "Project mới trên Windows mặc định chạy D3D12, và D3D12 đang có lỗi crash hoặc giật trên GPU tích hợp Intel.",
+      "evidence": "#126680 (19/12/2026, còn mở): Forward+ và Mobile crash trên Intel Graphics ở cả 4.6 và 4.8, Compatibility vẫn chạy. #119457 (còn mở): Iris Xe crash với D3D12; người báo lỗi bỏ dòng d3d12 thì Forward+ chạy được bằng Vulkan. Không thấy báo cáo nào đúng UHD 770. https://github.com/godotengine/godot/issues/126680 , https://github.com/godotengine/godot/issues/119457",
+      "workaround": "Ghi rõ rendering/rendering_device/driver.windows=\"vulkan\" và tắt fallback_to_d3d12, để khi Vulkan không được hỗ trợ thì lùi về OpenGL (Compatibility). Lưu ý: tài liệu ProjectSettings lại khuyên dùng d3d12; tôi khuyên Vulkan vì các lỗi Intel ở trên."
+     },
+     {
+      "problem": "SSS chỉ có ở Forward+, trong khi chưa có số đo Forward+ kèm SSS trên UHD 770 và băng thông RAM hiện rất thấp.",
+      "evidence": "Bảng so sánh renderer của tài liệu 4.8: https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html . Băng thông khoảng 17 GB/s là phép tính của tôi: 2133 MT/s x 8 byte, một kênh.",
+      "workaround": "Đo ngay trong prototype: render nội bộ 0,5-0,67, SSS mức thấp, bật XMP. Nếu không đạt, mức cấu hình thấp dùng Mobile với hiệu ứng da giả lập trong light(), còn card rời vẫn dùng Forward+."
+     },
+     {
+      "problem": "SSS có sẵn còn lỗi hình ảnh, và engine không có material da chuyên dụng.",
+      "evidence": "#117153 (thêm nhiễu để chống sọc màu) và #118188 (viền sáng khi SSS, MSAA và vật trong suốt đọc depth đi cùng nhau) còn mở. Đề xuất shader da và tóc #6900 cũng còn mở. https://github.com/godotengine/godot/pull/117153 , https://github.com/godotengine/godot/issues/118188 , https://github.com/godotengine/godot-proposals/issues/6900",
+      "workaround": "Lấy shader MIT của HumanShaders làm gốc, giữ phần nhiễu cho SSS, thử TAA thay cho MSAA. Repo này tác giả ghi là không còn bảo trì tích cực, nên phải tự giữ bản riêng."
+     },
+     {
+      "problem": "Da thật cần texture quét và người tinh chỉnh; dự án không có họa sĩ 3D và máy chưa có Blender.",
+      "evidence": "Ảnh VitruvianGodot tôi xem trực tiếp vẫn như nhựa, dù project này có quy trình AI khá đầy đủ. Bản tự đánh giá của họ nói các lỗi chính không phải do Godot không làm được. https://github.com/ibrews/VitruvianGodot",
+      "workaround": "Chỉ làm một mảng mũi thay vì cả đầu, và dùng bản quét da có giấy phép thương mại rõ ràng."
+     },
+     {
+      "problem": "Shader của Godot không có tessellation để tự chia nhỏ lưới khi nhìn gần.",
+      "evidence": "Đề xuất còn mở: https://github.com/godotengine/godot-proposals/issues/5995",
+      "workaround": "Dùng lưới mảng mũi chia dày sẵn và đẩy đỉnh trong vertex(); chi tiết nhỏ hơn để normal map lo."
+     },
+     {
+      "problem": "Chế độ --headless không render được hình.",
+      "evidence": "Tài liệu ghi Godot không truy cập được GPU ở chế độ này. Đề xuất render ngoài màn hình còn mở: https://github.com/godotengine/godot-proposals/issues/5790",
+      "workaround": "Khi chụp ảnh thì chạy cửa sổ nhỏ trên màn hình thật. Phần luật chơi và bảng dữ liệu vẫn test được bằng --headless."
+     },
+     {
+      "problem": "SDFGI và SSIL (hai hiệu ứng ánh sáng gián tiếp) hiển thị sai trên một số GPU Intel.",
+      "evidence": "#86833 (SDFGI, driver Intel trên Windows) và #92866 (SSIL, UHD 620) còn mở. https://github.com/godotengine/godot/issues/86833 , https://github.com/godotengine/godot/issues/92866",
+      "workaround": "Không dùng hai hiệu ứng này. Thay bằng ánh sáng bake, reflection probe và đèn diện tích (AreaLight3D, có từ 4.7)."
+     },
+     {
+      "problem": "Các hàm vẽ của DrawableTexture2D còn được ghi là thử nghiệm.",
+      "evidence": "Trang class 4.8 ghi hàm này có thể đổi hoặc bị bỏ ở bản sau: https://docs.godotengine.org/en/stable/classes/class_drawabletexture2d.html",
+      "workaround": "Khóa phiên bản Godot cho dự án. Đường lui là SubViewport hoặc compute shader."
+     }
+    ],
+    "installSize": "Zip trình biên tập Windows khoảng 70 MB. Gói export template khoảng 1,35 GB cho mọi nền tảng; từ 4.7 có thể tải riêng từng nền tảng. GodotSteam khoảng 26-27 MB. Tôi chưa đo dung lượng sau giải nén. Ổ C còn khoảng 71 GB và D còn 1,8 TB nên không vướng. Blender, nếu cần, tính riêng (chưa tra dung lượng).",
+    "ownerMustDo": [
+     "Đồng ý cho tải Godot 4.8, export template và GodotSteam (miễn phí).",
+     "Vào BIOS bật XMP: RAM là kit 3200 nhưng đang chạy 2133. Theo tính toán, băng thông tăng khoảng 50% mà không tốn tiền.",
+     "Chỉ khi prototype thiếu tốc độ: mua thêm một thanh RAM 16 GB cùng loại để chạy hai kênh.",
+     "Tự mở tài khoản Steamworks và trả phí 100 USD cho mỗi game. Phí không hoàn lại, nhưng được trừ lại sau khi doanh thu đạt ít nhất 1.000 USD (https://partner.steamgames.com/doc/gettingstarted/appfee).",
+     "Khai nội dung tạo bằng AI có trong game khi điền bảng khảo sát của Steam (https://partner.steamgames.com/doc/gettingstarted/contentsurvey).",
+     "Kiểm tra mạng: khi thử từ máy này, store.steampowered.com và steamcommunity.com bị ngắt kết nối, còn partner.steamgames.com vào được. Việc này ảnh hưởng mọi engine.",
+     "Chuẩn bị một tay cầm để thử rung, và mượn máy có card rời hoặc Steam Deck để thử trước khi bán.",
+     "Duyệt asset da và khuôn mặt, cùng giấy phép và phần ghi công."
+    ],
+    "firstPrototype": "1) Viết project.godot bằng tay: Forward+, driver Vulkan, FSR1 với scale 0,5-0,67, xuất 1080p.\n2) Mảng mũi: sinh lưới dày bằng script, hoặc cắt từ đầu mẫu CC0 của VitruvianGodot. Bản đồ lỗ chân lông, độ nhám và dầu sinh bằng Python trước, sau đó thay bằng bản quét có giấy phép.\n3) Shader da: lấy HumanShaders (MIT) làm gốc, giữ hai lớp bóng, normal vi mô và SSS_STRENGTH; thêm nhánh không SSS cho renderer Mobile.\n4) Da lõm và kéo: vẽ lực của dụng cụ vào DrawableTexture2D định dạng RGBAH, chỉ ở vùng quanh đầu dụng cụ, rồi đẩy đỉnh và tính lại normal trong vertex().\n5) Vết đỏ, dầu ướt, lỗ hở: vẽ vào texture thứ hai, phai dần theo thời gian và lưu ra file.\n6) Nhân mụn: mesh nhỏ có độ dài, độ cứng và độ sâu, trồi ra theo lực bóp bằng mô hình lò xo tự viết. Không dùng SoftBody3D.\n7) Điều khiển bằng chuột và tay cầm, rung theo lực.\n8) Tự kiểm: chụp PNG bằng --write-movie, so với ảnh chuẩn bằng compute_image_metrics, đo GPU bằng --gpu-profile.\nĐạt khi có ít nhất 30 fps ở đầu ra 1080p trên UHD 770, và đặt cạnh ảnh da thật vẫn thuyết phục. Ngưỡng 30 fps là đề xuất của tôi. Nên làm bước 1-3 và đo tốc độ trước, rồi mới làm phần còn lại.",
+    "unverified": [
+     "FPS và thời gian GPU của Forward+ kèm SSS trên UHD 770: không tìm được số đo nào.",
+     "Godot 4.8 có chạy ổn với driver Intel 32.0.101.7085 trên máy này không, kể cả bằng Vulkan. Tôi không thấy báo lỗi hiển thị nào riêng cho UHD 770, nhưng điều đó không chứng minh là không có lỗi.",
+     "Lỗi #126680: người báo chỉ thử D3D12 và Compatibility, nên chưa rõ Vulkan có chạy trên máy đó không.",
+     "XMP hoặc chạy hai thanh RAM tăng được bao nhiêu FPS thật; tôi mới tính băng thông lý thuyết.",
+     "Ảnh HumanShaders được chụp trên GPU nào, đạt bao nhiêu FPS và có chỉnh màu sau khi render không.",
+     "Tốc độ của Forward+ kèm SSS trên Steam Deck, và rung tay cầm trên Deck.",
+     "GodotSteam 4.24 với đúng bản 4.8-stable: trang phát hành ghi có hỗ trợ, nhưng bản này ra trước 4.8-stable.",
+     "Phiên bản Godot, renderer và cấu hình yêu cầu của Road to Vostok, vì trang Steam không vào được từ máy này.",
+     "Dung lượng sau giải nén của Godot và export template.",
+     "Ghi chú về quy tắc không tạo file: tôi không cài gì và không sửa gì trong D:\\Game. Tuy nhiên, khi tôi mở 4 ảnh render mẫu để xem, công cụ WebFetch đã lưu 4 file PNG (tổng khoảng 4,2 MB) vào thư mục tool-results của phiên làm việc."
+    ]
+   }
+  },
+  {
+   "key": "web",
+   "result": {
+    "option": "Three.js r188 (WebGL 2) đóng gói bằng Electron. Babylon.js và NW.js là dự phòng, loại Tauri.",
+    "version": "Three.js r188 (npm 0.188.0), 21/12/2026. Babylon.js 9.40.0, 14/12/2026. Electron 45.8.2, 18/12/2026, dùng Chromium 156.0.8078.159. NW.js 0.123.0, 20/12/2026. Tauri CLI 2.13.1, 12/12/2026. Nguồn: GitHub Releases của three.js và Babylon.js, npm registry, releases.electronjs.org, nwjs.io (đọc ngày 25/12/2026).",
+    "criteria": [
+     {
+      "name": "runs_on_this_machine",
+      "score": 4.5,
+      "finding": "Chạy được ngay, không cần cài engine. Mình đã đo trên chính máy này bằng Chromium 156.0.8078.159, đúng bản mà Electron 45.8.2 dùng.\n- WebGL 2 và WebGPU đều chạy trên GPU thật, không phải giả lập.\n- Khung hình thử tự viết gồm da lõm, vẽ vết, bóng đổ, shader da, 400 nhân mụn và hậu kỳ. Thời gian GPU trung vị: 20,5 ms khi dựng ở 1080p (khoảng 49 hình/giây), 17,8 ms ở 900p (khoảng 56), 14,8 ms ở 720p (khoảng 67). Cả ba đều xuất ra 1080p.\n- Cùng một cảnh, WebGPU chậm hơn WebGL 2 một chút: 15,9 so với 13,7 ms.\nNên nhắm 60 hình/giây ở mức dựng 720p đến 900p, hoặc khóa 30 ở 1080p. Lúc đo máy chỉ còn trống 1,9 GB RAM, nên bộ công cụ nhẹ là lợi thế (suy luận). Đây là cảnh thử, chưa phải game.",
+      "sources": [
+       "Đo trực tiếp trên máy này ngày 25/12/2026, chạy code thử trên trang ví dụ của threejs.org",
+       "https://threejs.org/examples/webgpu_materials_sss.html",
+       "https://releases.electronjs.org/releases.json"
+      ]
+     },
+     {
+      "name": "skin_realism",
+      "score": 4,
+      "finding": "Game tham khảo là bằng chứng rõ nhất: mã công khai của nó tải three.js r170, dùng WebGLRenderer và một shader da tự viết. Mình đã mở nó trên máy này ở 1920x1080, hình hiện đúng và da rất thật. Một demo khác của David Lenaerts, cũng làm bằng three.js, hiển thị đầu người có tán xạ dưới da rất thuyết phục trên máy này.\nĐiểm trừ:\n- Phải tự viết shader da. three.js đã gỡ SubsurfaceScatteringShader ở r188. MeshSSSNodeMaterial được ghi là thử nghiệm và chỉ mô phỏng ánh sáng xuyên qua.\n- Babylon.js có sẵn tán xạ dưới da, nhưng tài liệu cảnh báo tốn nhiều GPU.\n- Kiểu tán xạ screen-space mình thử tốn thêm 16 đến 20 ms ở 1080p trên máy này, nên chỉ hợp card rời.\n- Không có bộ tạo mặt người đi kèm như MetaHuman. Trần chất lượng trên card rời có lẽ thấp hơn Unreal (suy luận).",
+      "sources": [
+       "https://oichikonnyaku.com/hanakakusen/",
+       "https://oichikonnyaku.com/common/three.module.min.js",
+       "https://oichikonnyaku.com/common/head/skin.js",
+       "https://www.derschmale.com/lab/doodles/skinsss/build/",
+       "https://github.com/mrdoob/three.js/releases/tag/r188",
+       "https://raw.githubusercontent.com/mrdoob/three.js/r188/src/materials/nodes/MeshSSSNodeMaterial.js",
+       "https://doc.babylonjs.com/features/featuresDeepDive/materials/using/masterPBR/",
+       "Đo trực tiếp trên máy này ngày 25/12/2026"
+      ]
+     },
+     {
+      "name": "deformation_and_painting",
+      "score": 4.5,
+      "finding": "Rất nhẹ với GPU của máy này. Mô phỏng da lõm 512x512, 2 bước mỗi khung, tốn 0,2 ms. Vẽ một vết vào ảnh 2048x2048 rồi dựng lại các mức thu nhỏ tốn khoảng 1 ms. Cảnh thử đã chạy chung vết lõm, vùng đỏ và 400 nhân mụn.\nGame tham khảo cũng có nặn, hút và lau trên cùng công nghệ. Phần phải tự viết là vật lý nhân mụn: trồi, cong, đứt, bật.",
+      "sources": [
+       "Đo trực tiếp trên máy này ngày 25/12/2026",
+       "https://oichikonnyaku.com/hanakakusen/"
+      ]
+     },
+     {
+      "name": "text_and_cli_workflow",
+      "score": 5,
+      "finding": "Toàn bộ dự án là file chữ (TypeScript, GLSL, JSON) và lệnh npm, không cần trình soạn thảo đồ họa. Ngay trong buổi nghiên cứu này, mình tạo được mảng da có lỗ chân lông, vùng đỏ và vết lõm hoàn toàn bằng code rồi xem ảnh chụp ngay.\nLưới mặt có UV lấy được từ ICT-FaceKit (giấy phép MIT), nhưng màu da và lỗ chân lông phải tự tạo. Bảng luật chơi chạy và kiểm tra riêng bằng Node.\nTrong 30 ngày, three.js có khoảng 187 triệu lượt tải npm, Babylon.js khoảng 2 triệu. Vì vậy AI có nhiều mẫu tham khảo hơn với three.js (suy luận).",
+      "sources": [
+       "Thử trực tiếp ngày 25/12/2026",
+       "https://github.com/ICT-VGL/ICT-FaceKit",
+       "https://api.npmjs.org/downloads/point/last-month/three",
+       "https://api.npmjs.org/downloads/point/last-month/@babylonjs/core"
+      ]
+     },
+     {
+      "name": "automated_visual_testing",
+      "score": 4.5,
+      "finding": "Playwright chụp và so ảnh tự động, có ngưỡng sai lệch. Nó điều khiển được Electron từ bản 32, nhưng tài liệu vẫn ghi là thử nghiệm. Tài liệu cũng cảnh báo ảnh khác nhau theo máy và phần cứng, nên ảnh chuẩn phải chụp trên chính máy này.\nThời gian GPU đo được bằng lệnh (máy này hỗ trợ EXT_disjoint_timer_query_webgl2), nên mỗi lần sửa có thể tự kiểm tra cả hình lẫn tốc độ. Cần tự làm chế độ cố định số ngẫu nhiên và thời gian để ảnh lặp lại được.",
+      "sources": [
+       "https://playwright.dev/docs/api/class-electron",
+       "https://playwright.dev/docs/test-snapshots",
+       "Đo trực tiếp trên máy này ngày 25/12/2026"
+      ]
+     },
+     {
+      "name": "steam_shipping",
+      "score": 3,
+      "finding": "Phát hành được, nhưng tiền lệ còn yếu.\n- Game 3D trả phí tìm thấy đều rất nhỏ: Metal Detector Simulator (three.js, Electron, 4,99 USD, ra 27/10/2026, chưa có đánh giá), Crystalline Bliss (Babylon.js, Electron, 4,99 USD, chưa có đánh giá), Savanna Sam (three.js, Electron, 3,99 USD, 2 đánh giá). Lớn nhất là Krunker, khoảng 26.000 đánh giá, nhưng miễn phí và đồ họa đơn giản.\n- steamworks.js có bản npm mới nhất từ 8/2024. steamworks-ffi-node ra bản 0.13.0 ngày 21/12/2026, hỗ trợ SDK 1.65, thành tích, lưu đám mây và overlay, nhưng npm chỉ ghi một người duy trì.\n- Khung Electron nặng 159 MB khi nén, NW.js 227 MB.\n- Laptop hai card: Electron có công tắc ép dùng card rời.\n- Demo trên trình duyệt là lợi thế vì dùng chung mã nguồn. Nhà phát triển Gamblers Table nói bản web là yếu tố lớn giúp họ đạt 10.000 wishlist. Nhưng bài tổng hợp của How To Market A Game không chứng minh được bản web làm tăng doanh số.",
+      "sources": [
+       "https://store.steampowered.com/app/5372570/Metal_Detector_Simulator/",
+       "https://store.steampowered.com/app/2547740/Crystalline_Bliss/",
+       "https://dev.to/lucasdamianjohnson/i-finally-published-my-first-game-to-steam-using-electron-my-own-voxel-engine-2ikc",
+       "https://store.steampowered.com/app/3038250",
+       "https://discourse.threejs.org/t/3d-action-browser-game-made-with-three-js-savanna-sam/81902",
+       "https://steambase.io/games/krunker/steam-charts",
+       "https://www.npmjs.com/package/steamworks.js",
+       "https://github.com/ArtyProf/steamworks-ffi-node",
+       "https://github.com/electron/electron/releases/tag/v45.8.2",
+       "https://www.electronjs.org/docs/latest/api/command-line-switches",
+       "https://greenpixels.itch.io/gamblers-table/devlog/945763/wishlists-0-to-10000-in-just-three-weeks-",
+       "https://howtomarketagame.com/2025/05/22/more-games-that-made-the-itch-io-to-steam-transition/"
+      ]
+     },
+     {
+      "name": "gamepad_and_steam_deck",
+      "score": 3,
+      "finding": "- Rung: Chromium có sẵn rung hai mô-tơ và rung cò. Mỗi lệnh tối đa 5 giây, nên phải gọi lại liên tục để rung theo lực. steamworks-ffi-node có thêm đường rung qua Steam Input.\n- Trên Windows, Steam Input đưa các loại tay cầm vào game dưới dạng tay cầm Xbox giả lập.\n- Steam Deck: tác giả Savanna Sam nói bản Electron chạy được trên Deck. Overlay ở bản Linux gốc có báo lỗi chưa sửa, trong khi có người báo chạy được qua Proton. Nên phát hành bản Windows chạy qua Proton trước.\n- WebGPU chưa bật mặc định trên Linux với card AMD như của Deck, nên bản chính phải là WebGL 2.\n- Muốn đạt Verified cần 30 hình/giây ở 800p, chữ cao ít nhất 9 pixel và chơi trọn bằng tay cầm.\nChưa thử trên tay cầm hay Deck thật.",
+      "sources": [
+       "https://developer.mozilla.org/en-US/docs/Web/API/GamepadHapticActuator/playEffect",
+       "https://chromium.googlesource.com/chromium/src/+/refs/heads/main/device/gamepad/public/cpp/gamepad.h",
+       "https://partner.steamgames.com/doc/features/steam_controller/steam_input_gamepad_emulation_bestpractices",
+       "https://discourse.threejs.org/t/3d-action-browser-game-made-with-three-js-savanna-sam/81902",
+       "https://github.com/ceifa/steamworks.js/issues/195",
+       "https://github.com/ceifa/steamworks.js/issues/102",
+       "https://github.com/gpuweb/gpuweb/wiki/Implementation-Status",
+       "https://partner.steamgames.com/doc/steamhardware/compat"
+      ]
+     },
+     {
+      "name": "cost_and_licence",
+      "score": 5,
+      "finding": "three.js, Electron và hai thư viện Steamworks dùng giấy phép MIT, Babylon.js dùng Apache 2.0. Không phí bản quyền, không chia doanh thu. Chỉ còn phí Steam 100 USD và phần Steam giữ lại, giống mọi phương án khác.\nMột nhà phát triển lưu ý ffmpeg đi kèm Electron có codec độc quyền, nên thay bằng bản ffmpeg không có codec đó.",
+      "sources": [
+       "https://registry.npmjs.org/three",
+       "https://registry.npmjs.org/@babylonjs%2fcore",
+       "https://registry.npmjs.org/electron",
+       "https://registry.npmjs.org/steamworks-ffi-node",
+       "https://forum.babylonjs.com/t/your-experience-with-desktop-runtimes/63031",
+       "https://partner.steamgames.com/doc/gettingstarted/appfee (lấy từ bản kế hoạch, chưa đọc lại)"
+      ]
+     }
+    ],
+    "blockers": [
+     {
+      "problem": "Chưa thấy game 3D chân thực trả phí nào thành công trên Steam bằng công nghệ web.",
+      "evidence": "Các game 3D trả phí tìm thấy chỉ có 0 đến 2 đánh giá. Krunker lớn nhưng miễn phí. Bản đầu của Vampire Survivors gần như là một game trình duyệt, chạy kém ngoài PC, nên nhóm phải làm engine mới cho Xbox (Xbox Wire, 13/4/2023: https://news.xbox.com/en-us/?p=192177).",
+      "workaround": "Làm bản mẫu vùng mũi trước, rồi mở trang Steam sớm để đo số người quan tâm. Coi bản console là ngoài kế hoạch, và tách luật chơi khỏi phần hình để sau này còn chuyển được."
+     },
+     {
+      "problem": "Steam overlay trong Electron còn lỗi.",
+      "evidence": "Issue 95 của steamworks.js vẫn mở. Ngày 26/11/2026 vẫn có người đo được lỗi cửa sổ ma khi Alt+Tab trên Windows 11 với Electron 44.4.3 (https://github.com/ceifa/steamworks.js/issues/95). README của steamworks-ffi-node vẫn ghi overlay là thử nghiệm.",
+      "workaround": "Dùng cửa sổ không viền thay cho toàn màn hình và thử cả hai thư viện. Tài liệu Valve không ghi overlay là bắt buộc (https://partner.steamgames.com/doc/features/overlay). Game bán một lần không cần nó để chơi, nên có thể tắt nếu lỗi."
+     },
+     {
+      "problem": "Tauri không hiện được Steam overlay, nên bị loại dù gói rất nhẹ.",
+      "evidence": "WebView2 vẽ hình ở tiến trình riêng, còn Steam chỉ vẽ overlay ở tiến trình chính. Thảo luận từ 2/2023 đến 7/2026 chưa có bản sửa chính thức, trong khi Electron và NW.js hiện được (https://github.com/MicrosoftEdge/WebView2Feedback/discussions/4019).",
+      "workaround": "Dùng Electron, để NW.js làm dự phòng."
+     },
+     {
+      "problem": "Máy này không đạt 60 hình/giây khi dựng cảnh đầy đủ ở 1080p.",
+      "evidence": "Cảnh thử tốn 20,5 ms, trong khi 60 hình/giây cần dưới 16,7 ms. Riêng shader da ở 1080p tốn gấp khoảng 3 lần 720p dù số điểm ảnh chỉ gấp 2,25 lần, có thể do băng thông RAM một thanh (suy luận).",
+      "workaround": "Dựng ở 720p đến 900p rồi phóng lên 1080p, nén texture, và để tán xạ screen-space cho card rời."
+     },
+     {
+      "problem": "WebGPU chưa nên làm nền chính.",
+      "evidence": "Tài liệu three.js vẫn ghi WebGPURenderer là thử nghiệm, không nhận shader kiểu ShaderMaterial, và khuyên dùng WebGLRenderer cho ứng dụng WebGL 2 (https://threejs.org/manual/pages/webgpurenderer). WebGPU cũng chưa bật mặc định trên Linux với card AMD.",
+      "workaround": "Dùng WebGLRenderer và khóa phiên bản three.js. Nếu sau này chuyển sang WebGPU thì phải viết lại shader."
+     },
+     {
+      "problem": "Mạng của máy này không vào được cửa hàng Steam. Vấn đề này áp dụng cho mọi engine.",
+      "evidence": "Ngày 25/12/2026, store.steampowered.com và steamcommunity.com từ chối kết nối, còn partner.steamgames.com vẫn vào được. VnExpress (1/6/2024) đưa tin một số dịch vụ Steam bị chặn ở Việt Nam. Inven Global đưa tin đợt tháng 10/2026 ảnh hưởng cả đăng nhập, tải game và lưu đám mây, nhưng chưa có thông báo chính thức (https://www.invenglobal.com/articles/26798/steam-effectively-blocked-in-vietnam-issues-extend-to-downloads-and-updates).",
+      "workaround": "Chủ dự án tự kiểm tra đăng nhập Steam và trang Steamworks từ mạng của mình trước khi đóng phí. Bản demo web có thể giúp người chơi trong nước thử được game (suy luận)."
+     },
+     {
+      "problem": "Mã nguồn dễ bị xem và sao chép.",
+      "evidence": "Mã của game tham khảo đọc được ngay trên trang web. Gói Electron cũng chứa JavaScript đọc được (suy luận).",
+      "workaround": "Rút gọn mã khi đóng gói và chỉ đưa vài màn đầu lên bản web. Không chặn được hoàn toàn."
+     }
+    ],
+    "installSize": "Công cụ làm game: Node 24 đã có sẵn, Electron 45.8.2 cho Windows nặng 159 MB khi nén, three.js 19 MB sau khi giải nén. Cả bộ công cụ ước dưới 1 GB (ước tính, chưa cài để đo). Bản cho người chơi: khoảng 160 MB nén cho Electron, cộng dữ liệu game.",
+    "ownerMustDo": [
+     "Chốt công nghệ: Three.js với Electron, hay phương án khác.",
+     "Chơi thử bản mẫu vùng mũi, đặt cạnh game tham khảo, và nói da đã đủ thật chưa.",
+     "Kiểm tra đăng nhập Steam và trang đối tác Steamworks từ mạng của mình trước khi đóng phí.",
+     "Lập tài khoản Steamworks, khai danh tính, thuế, ngân hàng và đóng 100 USD. AI không làm thay được.",
+     "Cài Steam và đăng nhập trên máy này khi đến lúc thử overlay và thành tích.",
+     "Chuẩn bị một tay cầm kiểu Xbox để thử rung. Tìm người có Steam Deck và người có máy card rời để chơi thử.",
+     "Không bắt buộc: cân nhắc lắp thêm một thanh RAM cùng loại. GPU tích hợp dùng chung RAM, nên hai thanh có thể giúp chạy nhanh hơn (suy luận, chưa đo)."
+    ],
+    "firstPrototype": "1. Làm một trang web chạy tại chỗ bằng Vite, Three.js r188 và WebGL 2, mở bằng trình duyệt có sẵn. Chưa cần Electron hay Steam.\n2. Lấy lưới mũi từ ICT-FaceKit (giấy phép MIT) rồi chia nhỏ, hoặc tạo bằng công thức.\n3. Tạo màu da, lỗ chân lông, độ nhám và lớp dầu bằng shader lúc tải. Dùng chính danh sách lỗ chân lông đó để đặt nhân mụn.\n4. Tự viết shader da: ánh sáng loang khác nhau theo từng màu, hai lớp bóng dầu, vân siêu nhỏ, ánh sáng xuyên cánh mũi. Mức cao cho card rời thêm tán xạ screen-space.\n5. Làm da lõm bằng bản đồ độ cao 512x512 cập nhật mỗi khung. Ấn mạnh thì da trắng, thả ra thì đỏ.\n6. Vẽ dấu vết vào một ảnh 2048x2048 có bốn kênh: đỏ, ướt, lỗ hở, khô. Luật chơi đọc bản thu nhỏ của ảnh này để tính ngày hồi phục.\n7. Cho mỗi nhân mụn chiều dài, độ cứng và độ sâu riêng. Nó trồi ra theo lực, cong, đứt hoặc bật.\n8. Mỗi lần sửa, một lệnh mở cảnh cố định, chụp ảnh vài góc và ghi thời gian GPU.\n\nĐạt khi chủ dự án thấy da thật ngang hoặc hơn game tham khảo, và mỗi khung dưới 16,7 ms khi dựng ở 900p trên máy này. Không chép mã hay hình của game tham khảo.",
+    "unverified": [
+     "Tốc độ thật của game tham khảo trên máy này. Mình chỉ xác nhận nó hiện đúng ở 1920x1080, không đo được số hình/giây.",
+     "Các số đo GPU lấy trong tab ẩn, khi chương trình khác cũng dùng GPU, và dao động khoảng 15 đến 20%. Cần đo lại với bản mẫu thật.",
+     "Chưa thử trên card rời, Steam Deck, tay cầm hay Steam overlay, vì máy này không có những thứ đó.",
+     "Chưa tìm thấy tài liệu chính thức về rung của Chromium khi đi qua Steam Input.",
+     "Giá, ngày ra mắt và số đánh giá các game lấy từ kết quả tìm kiếm, vì không mở được cửa hàng Steam. Krunker dùng three.js là theo diễn đàn three.js, không phải nguồn chính thức.",
+     "Số lượng game Electron trên Steam, vì SteamDB chặn đọc tự động.",
+     "Một số báo cáo nói Electron lỗi ở Game Mode của Steam Deck. Mình chỉ thấy chúng trong kết quả tìm kiếm, có bài từ năm 2022, và chưa đọc được bài gốc.",
+     "Demo trình duyệt có làm tăng wishlist hay không. Chỉ có lời kể của từng nhà phát triển.",
+     "Lưới đầu của game tham khảo lấy từ đâu, và tác giả có dùng AI viết code hay không. NOWnews ghi tác giả ra 40 game trong khoảng hai tháng, tổng hơn 8,8 triệu lượt chơi.",
+     "Tốc độ tán xạ dưới da có sẵn của Babylon.js trên máy này."
+    ]
+   }
+  },
+  {
+   "key": "assets",
+   "result": {
+    "options": [
+     {
+      "name": "Tự sinh lỗ chân lông và height map bằng code (khuyến nghị cho vùng mũi)",
+      "licence": "Code và map do dự án tự làm nên không cần giấy phép hay ghi công. Có hai điều phải tránh. Một là chép mã GLSL SkinStretch của USC, vì mã này chỉ cho dùng phi thương mại. Hai là làm đúng quy trình đồ thị lỗ chân lông và nếp nhăn trong bằng sáng chế Disney US12651397B2 (cấp 9/6/2026). Cách chia ô Voronoi/Delaunay đã có trong bài báo năm 1993 và 1996. Đây là cách mình hiểu, không phải tư vấn luật.",
+      "commercialUseInGame": "yes",
+      "usableOutsideUnreal": "yes",
+      "cost": "0 đồng",
+      "needs": "Python 3.12 với NumPy, SciPy, OpenCV đã có sẵn trên máy này. Không cần Blender, card rời hay tài khoản. Đo thử ngay trên máy (chỉ trong RAM, không lưu file): ô da 6 cm có 2.160 lỗ, tính height, normal và cavity mất 1,0 giây ở 2K và 4,5 giây ở 4K.",
+      "closeUpQuality": "Đủ nét ở 5-10 cm. Ô mũi 6 cm ở 4K cho 0,015 mm mỗi điểm map, ở 2K là 0,03 mm. Một điểm màn hình 1080p là 0,025 mm ở 5 cm và 0,05 mm ở 10 cm (mình tính, góc nhìn dọc 30 độ). Hợp gameplay nhất vì mỗi lỗ là một dòng dữ liệu: nhân lấy ra được, lỗ hở và vết đỏ thay đổi được. Rủi ro là da trông như nhựa nếu cách phân bố lỗ và shader chưa tốt. Chưa dựng hình để kiểm.",
+      "sources": [
+       "https://vgl.ict.usc.edu/Research/SkinStretch (Nagano 2015: làm mờ khi giãn, làm sắc khi nén)",
+       "https://vgl.ict.usc.edu/Software/SkinStretchShaderGLSL (giấy phép phi thương mại)",
+       "https://studios.disneyresearch.com/app/uploads/2023/07/GraphBasedSynthesisForSkinMicroWrinkles.pdf (Weiss 2023: map cả mặt 4K khoảng 0,08 mm/điểm, 16K khoảng 0,02 mm/điểm)",
+       "https://patents.google.com/patent/US12651397B2/en",
+       "https://www.dovepress.com/facial-skin-pores-a-multiethnic-study-peer-reviewed-fulltext-article-CCID (Flament 2015, chỉ đo ở má)",
+       "https://pubmed.ncbi.nlm.nih.gov/29393550/ (2018: lỗ to ở mũi và trán rõ hơn ở má)"
+      ]
+     },
+     {
+      "name": "Google GNM Head v4.0 (khuyến nghị cho khung mặt và hình mũi)",
+      "licence": "Apache 2.0 cho cả code lẫn file model, tải không cần đăng ký. Được bán và phát hành trong game. Nên kèm bản Apache 2.0 trong phần ghi công.",
+      "commercialUseInGame": "yes",
+      "usableOutsideUnreal": "yes",
+      "cost": "Miễn phí",
+      "needs": "Python 3.12 trở lên, file đầu 54 MB, xuất OBJ bằng script. Không cần card rời, Blender hay tài khoản. Gói đầy đủ kéo theo TensorFlow; có thể chỉ cần đọc file .npz bằng NumPy (suy luận, chưa thử). Dự phòng cùng loại: ICT-FaceKit (MIT), FLAME 2023 Open (CC BY 4.0).",
+      "closeUpQuality": "Chỉ có hình khối: 17.821 đỉnh, lệch trung bình 0,748 mm so với bản quét. Không có map màu hay lỗ chân lông. Phải chia nhỏ lưới vùng mũi rồi gắn map tự sinh. Có 253 tham số khuôn mặt và 383 tham số biểu cảm, nên một script tạo được nhiều khách khác nhau.",
+      "sources": [
+       "https://huggingface.co/google/gnm-v4 (v4.0, cập nhật 21/12/2026)",
+       "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/README_HEAD.md",
+       "https://arxiv.org/abs/2607.23687 (v3, 11/9/2026)",
+       "https://github.com/ICT-VGL/ICT-FaceKit",
+       "https://flame.is.tue.mpg.de/modellicense.html"
+      ]
+     },
+     {
+      "name": "MPFB2 2.0.18 / MakeHuman (dự phòng cho khung mặt và thân)",
+      "licence": "Code là GPLv3. Asset gốc và model xuất ra là CC0, dùng được trong game đóng mã, không cần ghi công. Gói của bên thứ ba có thể là CC BY, phải xem từng gói.",
+      "commercialUseInGame": "yes",
+      "usableOutsideUnreal": "yes",
+      "cost": "Miễn phí",
+      "needs": "Blender 4.2 trở lên (máy chưa có). Có API Python để agent viết script, nhưng tài liệu không nói rõ về chạy không giao diện.",
+      "closeUpQuality": "Không đủ cho 5-10 cm. Trang chính thức nói da làm tay, không phải người quét. Gói asset gốc 267 MB có 23 bộ da CC0, chỉ hợp làm màu nền ở cự ly xa.",
+      "sources": [
+       "https://extensions.blender.org/add-ons/mpfb/ (2.0.18, 10/10/2026)",
+       "https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md",
+       "https://static.makehumancommunity.org/makehuman/faq/can_i_sell_models_created_with_makehuman.html",
+       "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html"
+      ]
+     },
+     {
+      "name": "MetaHuman (UE 5.6 trở lên)",
+      "licence": "Trang giấy phép MetaHuman nói dùng được với mọi engine và không phải trả royalty khi dùng ngoài Unreal. EULA Unreal bản 23 (10/12/2026) không nhắc tên MetaHuman, nhưng FAQ giấy phép vẫn xếp file nhân vật vào loại không tính royalty. Epic Content License hiện vẫn ghi nhân vật tải từ MetaHuman Creator chỉ dùng với Unreal; mình hiểu điều này áp cho bản web cũ (UE 5.5 trở xuống).",
+      "commercialUseInGame": "yes",
+      "usableOutsideUnreal": "yes",
+      "cost": "Miễn phí dưới ngưỡng. Dùng ngoài Unreal: có phí seat khi doanh thu trên 10 triệu USD trong 12 tháng. Game chạy bằng Unreal: 5% phần vượt 1 triệu USD mỗi sản phẩm (EULA 23).",
+      "needs": "Khuyến nghị chính thức: CPU từ 16 nhân, 32 GB RAM, GPU ít nhất RTX 3070 hoặc RX 6800 XT, 8 GB VRAM. Tải texture và gắn xương tự động phải đăng nhập Epic. Epic đã thông báo đóng bản web từ 5/11/2026, nên hết đường tạo trên máy yếu. Máy này không đạt (UHD 770, 16 GB RAM).",
+      "closeUpQuality": "Tốt cho cả khuôn mặt ở cự ly thường (nhận định của mình). Ở 5 cm vẫn mềm: map tối đa 8K trải cả mặt chỉ được 0,04-0,06 mm mỗi điểm, nên vẫn phải tự làm da mũi. Tài liệu 5.8 còn ghi lỗi DCC Export bỏ qua độ phân giải texture đã chọn.",
+      "sources": [
+       "https://www.metahuman.com/license (xem 25/12/2026)",
+       "https://www.unrealengine.com/eula/unrealengine (bản 23, 10/12/2026)",
+       "https://www.unrealengine.com/license",
+       "https://www.unrealengine.com/eula/content (phụ lục MetaHuman Content)",
+       "https://dev.epicgames.com/documentation/metahuman/metahuman-hardware-requirements-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/metahuman/metahuman-creator-export-tool-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/unreal-engine/metahuman-known-issues-5-8-in-unreal-engine",
+       "https://forums.unrealengine.com/t/metahuman-creator-web-application-is-being-discontinued/2695297 (5/3/2026)"
+      ]
+     },
+     {
+      "name": "Universal Human - Head Textures (Chris Jones), lựa chọn mua số 1",
+      "licence": "Dùng được trong game bán ra, không royalty, với điều kiện có biện pháp hợp lý chống lấy lại file gốc. Cấp theo từng người dùng. Không thấy điều khoản nào về AI.",
+      "commercialUseInGame": "conditional",
+      "usableOutsideUnreal": "yes",
+      "cost": "169 USD bộ texture, thêm 12 USD nếu lấy lưới đầu (giá xem 25/12/2026)",
+      "needs": "Chủ dự án mua. Agent viết script chuyển map sang UV của game. Shader bán kèm chỉ chạy Cycles nên không cần.",
+      "closeUpQuality": "Height 8K 16-bit cho mặt, vẽ tay chứ không phải quét. Lỗ chân lông là lớp riêng nên có thể tắt để thay bằng lỗ của game. Phải cắt ô mũi và thêm vi chi tiết mới đủ nét ở 5 cm (suy luận, chưa thử).",
+      "sources": [
+       "https://sites.google.com/view/universalhuman/license-agreement",
+       "https://sites.google.com/view/universalhuman/products/shaders-textures/head-textures"
+      ]
+     },
+     {
+      "name": "3D Scan Store - HD Male Head 01, lựa chọn mua số 2",
+      "licence": "Phải mua gói Business Commercial Single Project, mỗi gói cho một game bán ra. Gói Personal và R&D không được phát hành. Cấm bán lại dữ liệu thô, làm bộ dữ liệu huấn luyện AI hoặc làm công cụ tạo nhân vật.",
+      "commercialUseInGame": "conditional",
+      "usableOutsideUnreal": "yes",
+      "cost": "Khoảng 253 GBP: 28 GBP (đang giảm từ 69,99) cộng 224,99 GBP phần thương mại (mình cộng, giá 25/12/2026)",
+      "needs": "Chủ dự án mua, gói 2,6 GB. Agent nên cắt riêng vùng mũi, vì một map 16K nén BC7 đã tốn khoảng 341 MiB VRAM (mình tính).",
+      "closeUpQuality": "Dữ liệu người thật tốt nhất trong nhóm có giấy phép rõ: albedo, normal, displacement 16K, trải cả mặt khoảng 0,02-0,03 mm mỗi điểm. Nhược điểm là lỗ và đầu đen đã in sẵn trong map, phải xóa ở những chỗ người chơi nặn được.",
+      "sources": [
+       "https://www.3dscanstore.com/terms-and-conditions-licensing",
+       "https://www.3dscanstore.com/hd-head-scans/hd-head-models/hd-male-head-model-01"
+      ]
+     },
+     {
+      "name": "deep3dstudio - đầu quét RAW (bán trên CGTrader và TurboSquid)",
+      "licence": "Giấy phép của hai sàn cho dùng trong game nếu chống trích xuất, thường không bắt ghi công. Nhưng cả hai trang bán đều ghi chỉ dành cho mục đích không dùng AI. Phải hỏi người bán bằng văn bản trước khi để AI agent xử lý file.",
+      "commercialUseInGame": "conditional",
+      "usableOutsideUnreal": "yes",
+      "cost": "13,99-19,99 USD mỗi đầu (25/12/2026)",
+      "needs": "Chủ dự án hỏi phép rồi mua. Mở một ảnh 16K 16-bit tốn khoảng 1,5 GB RAM, máy này làm được.",
+      "closeUpQuality": "Màu da thật rẻ nhất mình tìm được: ảnh 16K 16-bit chụp phân cực chéo và song song, lưới 15 triệu tam giác. Không kèm displacement, phải suy lỗ chân lông từ ảnh.",
+      "sources": [
+       "https://www.cgtrader.com/3d-models/character/man/european-male-20s-head-scan-001",
+       "https://www.turbosquid.com/3d-models/european-female-60s-head-scan-002-2045507",
+       "https://www.cgtrader.com/pages/terms-and-conditions (mục 21A, 21B)",
+       "https://blog.turbosquid.com/turbosquid-3d-model-license/"
+      ]
+     },
+     {
+      "name": "Texturing.xyz - VFACE",
+      "licence": "Được dùng trong game; công ty phải mua bản Commercial. Điều khoản cập nhật 29/8/2026 cấm dùng vật liệu với AI/ML hoặc hệ thống tương tự khi chưa có phép bằng văn bản.",
+      "commercialUseInGame": "conditional",
+      "usableOutsideUnreal": "yes",
+      "cost": "299,90 USD bản Commercial, 39,90 USD bản Personal (VFACE Gennady 30)",
+      "needs": "Chủ dự án xin phép trước rồi mới mua. Chưa có phép thì agent không được đụng vào file.",
+      "closeUpQuality": "Rất cao: albedo, normal, displacement 16K và cavity 8K. Phải chiếu map sang UV của game.",
+      "sources": [
+       "https://texturing.xyz/pages/terms-of-service (29/8/2026)",
+       "https://texturing.xyz/collections/vface/products/vface-gennady-30"
+      ]
+     },
+     {
+      "name": "Đầu quét Lee Perry-Smith (Infinite-Realities)",
+      "licence": "CC BY 3.0: được dùng trong game bán ra, bắt buộc ghi công kèm link giấy phép. Không được dùng DRM cản quyền của người nhận, không được sửa theo cách làm hại danh dự tác giả. Đây là mặt một người có thật, nên gắn mụn và mủ lên rồi bán là rủi ro (suy luận).",
+      "commercialUseInGame": "conditional",
+      "usableOutsideUnreal": "yes",
+      "cost": "Miễn phí",
+      "needs": "Gói 42 MB, máy này chạy được.",
+      "closeUpQuality": "Không đủ. Bản McGuire có 9.923 tam giác, bản three.js có displacement 4K, tức khoảng 0,08-0,12 mm mỗi điểm. Chỉ nên dùng nội bộ để chỉnh shader da, không phát hành.",
+      "sources": [
+       "https://casual-effects.com/g3d/data10/index.html",
+       "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/LeePerrySmith/LeePerrySmith_License.txt",
+       "https://creativecommons.org/licenses/by/3.0/legalcode.en"
+      ]
+     },
+     {
+      "name": "Bản quét miễn phí nhưng không được bán: Digital Emily 2, Gawain của Unity, đầu HD miễn phí của 3D Scan Store",
+      "licence": "Digital Emily 2: chỉ cho nghiên cứu, cấm phát hành lại. Gawain: chỉ cho giáo dục hoặc phi thương mại. Đầu HD miễn phí: chỉ dùng cá nhân.",
+      "commercialUseInGame": "no",
+      "usableOutsideUnreal": "conditional",
+      "cost": "Miễn phí",
+      "needs": "Không nên tải vào dự án, tránh lẫn với asset phát hành.",
+      "closeUpQuality": "Chi tiết cao nhưng không dùng được cho game bán ra.",
+      "sources": [
+       "https://vgl.ict.usc.edu/Data/DigitalEmily2/",
+       "https://github.com/Unity-Technologies/com.unity.demoteam.digital-human.sample (LICENSE.md, nhánh master)",
+       "https://www.3dscanstore.com/blog/Free-3D-Head-Model"
+      ]
+     },
+     {
+      "name": "Vật liệu da CC0",
+      "licence": "CC0: bán được, không cần ghi công.",
+      "commercialUseInGame": "yes",
+      "usableOutsideUnreal": "yes",
+      "cost": "Miễn phí",
+      "needs": "Chỉ cần tải file, máy này dùng được. Tránh kho da do AI tạo, vì sẽ phải khai báo với Steam.",
+      "closeUpQuality": "Không tìm thấy nguồn đủ tốt. Poly Haven không có da người. ambientCG chỉ có một mẫu da thuộc vân bò sát. Mẫu da người của 3dtextures.me chỉ 1024 x 1024. Chỉ dùng cho vùng xa như cổ.",
+      "sources": [
+       "https://api.polyhaven.com/assets (xem 25/12/2026)",
+       "https://ambientcg.com (xem 25/12/2026)",
+       "https://3dtextures.me/about/",
+       "https://3dtextures.me/tag/skin/"
+      ]
+     }
+    ],
+    "recommendedRoute": "Tự làm da mũi bằng code, lấy hình mặt từ Google GNM Head. Chưa mua gì và chưa dùng MetaHuman.\n\n1. Da mũi trước. Script Python sinh một bảng lỗ chân lông (vị trí, đường kính, độ sâu; độ dài, độ cứng và màu của nhân). Từ bảng đó xuất height, normal, cavity, độ dầu, độ đỏ và sắc tố cho một ô mũi 6 cm: 2K cho máy này, 4K cho card rời. Bắt đầu từ số liệu ở má (lỗ 0,25-0,5 mm, khoảng 10-90 lỗ/cm2), rồi tăng cho mũi và so với ảnh tham khảo.\n\n2. Khung mặt. Xuất OBJ từ GNM Head, chia nhỏ lưới vùng mũi, cho mũi một UV riêng. Phần mặt còn lại dùng map 2K. GNM không có map màu, nên thử chiếu da CC0 của MakeHuman sang cho cự ly xa (chưa thử). Nếu GNM không hợp thì chuyển sang MPFB2 trong Blender.\n\n3. Ấn và kéo da. Tự viết lại ý tưởng của Nagano 2015: làm mờ chi tiết theo hướng giãn, làm sắc theo hướng nén.\n\n4. Cổng kiểm tra. Chụp màn hình ở 5 cm và 10 cm, đặt cạnh ảnh macro tham khảo. Dùng đầu Lee Perry-Smith để chỉnh shader, không đưa vào bản bán.\n\n5. Nếu chưa đạt, chủ dự án mua một bộ theo thứ tự: Universal Human (169 USD), rồi 3D Scan Store (khoảng 253 GBP). deep3dstudio (14-20 USD) và Texturing.xyz chỉ mua sau khi người bán đồng ý bằng văn bản cho AI agent xử lý file.\n\n6. MetaHuman chỉ xem lại khi có máy RTX 3070 trở lên và 32 GB RAM. Khi đó vẫn giữ da mũi tự làm.\n\nKhai báo AI với Steam (trang Content Survey, đọc trực tiếp ngày 25/12/2026):\n- Phải mô tả chi tiết nội dung có AI hỗ trợ tạo ra, đi kèm game và người chơi tiếp nhận: hình, âm thanh, cốt truyện, bản dịch...\n- Công cụ AI giúp làm nhanh hơn không phải trọng tâm. Mục này hiện không nhắc đến code. Báo chí ghi nhận cách viết mới từ giữa tháng 1/2026.\n- Texture sinh từ script do AI viết là vùng chưa rõ. Mình đề nghị khai luôn, và giữ sổ ghi nguồn cùng giấy phép của từng asset.\n- Nguồn: https://partner.steamgames.com/doc/gettingstarted/contentsurvey ; https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/ (16/1/2026)\n\nCần sửa trong kế hoạch:\n- Dòng 187: bỏ chữ \"code\" trong phần phải khai báo AI.\n- Dòng 153: ghi thêm rằng MetaHuman dùng được ngoài Unreal nhưng máy này không tạo được, nên bỏ khỏi chặng 1.",
+    "unverified": [
+     "Chưa dựng hình để xem da tự sinh có giống thật không, mới đo tốc độ tính map. Các nhận xét về độ nét ở 5-10 cm là phép tính, với góc nhìn dọc 30 độ và da mặt trải rộng khoảng 330-500 mm trên map.",
+     "Không tìm được mật độ và kích thước lỗ chân lông riêng cho mũi. Chỉ có số liệu ở má, cộng một nghiên cứu 2018 nói lỗ to ở mũi và trán rõ hơn ở má.",
+     "EULA Unreal bản 23 không nhắc MetaHuman, và Epic chưa trả lời câu hỏi công khai ngày 24/11/2026 của một studio Unity. Việc điều khoản chỉ dùng với Unreal trong Epic Content License áp cho nhân vật từ bản web cũ là cách mình hiểu, chưa có xác nhận của Epic.",
+     "Chưa rõ lỗi DCC Export bỏ qua độ phân giải texture đã được sửa ở UE 5.9 hay chưa.",
+     "Chưa rõ điều khoản cấm AI của Texturing.xyz và ghi chú không dùng AI của deep3dstudio có áp cho một AI agent chỉ viết script hay không. 3D Scan Store và Universal Human không nói về trường hợp này.",
+     "Báo cáo GNM không nhắc đến sự đồng ý của khoảng 5.000 người được quét. Cũng chưa thử xem lỗ mũi và cánh mũi trên lưới GNM có đẹp ở cự ly gần không.",
+     "Chưa xác minh được từ trang chính thức việc MPFB2 chạy không giao diện và cấu hình tối thiểu của Blender, vì blender.org chặn công cụ đọc.",
+     "Phạm vi bằng sáng chế của Disney và quyền hình ảnh với đầu Lee Perry-Smith cần luật sư xem trước khi phát hành. Trang gốc ir-ltd.net của đầu này đã 404, giấy phép lấy từ kho McGuire và three.js.",
+     "Việc Steam hiện phần khai báo AI trên trang cửa hàng và tính cả ảnh quảng bá chỉ thấy trên GamingOnLinux (17/1/2026), không thấy trong trang tài liệu hiện tại của Valve.",
+     "Không tìm thấy điều khoản sử dụng của SKAP, dịch vụ nâng map da lên 16K của Texturing.xyz (gói gốc 40 credit, khoảng 1 USD mỗi credit), nên chưa đưa vào phương án."
+    ]
+   }
+  }
+ ]
+}
